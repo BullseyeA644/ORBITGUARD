@@ -1,0 +1,440 @@
+{
+  "schema_version": "orbitguard_socrates_reference_import_v1",
+  "status": "reference_imported_not_reproduced",
+  "source": "CelesTrak SOCRATES Plus",
+  "source_url": "https://celestrak.org/SOCRATES/sort-minRange.csv",
+  "capture_utc": "2026-11-14T22:52:18.148545+00:00",
+  "raw_sha256": "53f6fa639083579e65921cd3058ec2370f537eecb05d77398ec9d0989e22edec",
+  "raw_rows": 198115,
+  "selected_rows": 25,
+  "input_gp_snapshot": "NOT_SUPPLIED",
+  "comparison_status": "NOT_VALIDATED",
+  "reason": "SOCRATES predictions must be reproduced using GP orbital elements from the same source run; current GP is not a matched historical snapshot.",
+  "rows": [
+    {
+      "norad_ids": [
+        68607,
+        100324
+      ],
+      "objects": [
+        "STARLINK-37246 [+]",
+        "STARLINK-38298 [+]"
+      ],
+      "tca_utc": "2026-11-16 19:18:50.998",
+      "reference_miss_distance_km": 0.005,
+      "reference_relative_speed_km_s": 3.549,
+      "days_since_epoch": [
+        "3.344",
+        "2.888"
+      ]
+    },
+    {
+      "norad_ids": [
+        69555,
+        100158
+      ],
+      "objects": [
+        "STARLINK-37858 [+]",
+        "STARLINK-38192 [+]"
+      ],
+      "tca_utc": "2026-11-19 11:31:40.939",
+      "reference_miss_distance_km": 0.014,
+      "reference_relative_speed_km_s": 0.635,
+      "days_since_epoch": [
+        "5.595",
+        "5.661"
+      ]
+    },
+    {
+      "norad_ids": [
+        56770,
+        100442
+      ],
+      "objects": [
+        "STARLINK-6342 [+]",
+        "STARLINK-38297 [+]"
+      ],
+      "tca_utc": "2026-11-19 16:13:14.847",
+      "reference_miss_distance_km": 0.02,
+      "reference_relative_speed_km_s": 14.113,
+      "days_since_epoch": [
+        "5.985",
+        "5.746"
+      ]
+    },
+    {
+      "norad_ids": [
+        55299,
+        101066
+      ],
+      "objects": [
+        "STARLINK-5270 [+]",
+        "OBJECT G [+]"
+      ],
+      "tca_utc": "2026-11-14 14:16:42.303",
+      "reference_miss_distance_km": 0.029,
+      "reference_relative_speed_km_s": 5.23,
+      "days_since_epoch": [
+        "0.678",
+        "0.637"
+      ]
+    },
+    {
+      "norad_ids": [
+        61705,
+        100420
+      ],
+      "objects": [
+        "STARLINK-32515 [+]",
+        "STARLINK-37692 [+]"
+      ],
+      "tca_utc": "2026-11-19 05:53:53.050",
+      "reference_miss_distance_km": 0.029,
+      "reference_relative_speed_km_s": 2.505,
+      "days_since_epoch": [
+        "5.551",
+        "5.749"
+      ]
+    },
+    {
+      "norad_ids": [
+        59213,
+        100284
+      ],
+      "objects": [
+        "STARLINK-31517 [+]",
+        "STARLINK-37944 [+]"
+      ],
+      "tca_utc": "2026-11-16 10:38:30.641",
+      "reference_miss_distance_km": 0.03,
+      "reference_relative_speed_km_s": 6.859,
+      "days_since_epoch": [
+        "3.106",
+        "2.593"
+      ]
+    },
+    {
+      "norad_ids": [
+        68152,
+        100378
+      ],
+      "objects": [
+        "STARLINK-37049 [+]",
+        "STARLINK-38302 [+]"
+      ],
+      "tca_utc": "2026-11-16 14:38:03.710",
+      "reference_miss_distance_km": 0.03,
+      "reference_relative_speed_km_s": 15.028,
+      "days_since_epoch": [
+        "4.005",
+        "2.684"
+      ]
+    },
+    {
+      "norad_ids": [
+        65975,
+        22007
+      ],
+      "objects": [
+        "SDA_1665 [+]",
+        "SL-8 R/B [-]"
+      ],
+      "tca_utc": "2026-11-15 05:05:37.312",
+      "reference_miss_distance_km": 0.032,
+      "reference_relative_speed_km_s": 14.59,
+      "days_since_epoch": [
+        "1.271",
+        "1.376"
+      ]
+    },
+    {
+      "norad_ids": [
+        68907,
+        100220
+      ],
+      "objects": [
+        "STARLINK-37551 [+]",
+        "STARLINK-37721 [+]"
+      ],
+      "tca_utc": "2026-11-20 18:23:01.001",
+      "reference_miss_distance_km": 0.032,
+      "reference_relative_speed_km_s": 14.371,
+      "days_since_epoch": [
+        "6.936",
+        "6.864"
+      ]
+    },
+    {
+      "norad_ids": [
+        66229,
+        12586
+      ],
+      "objects": [
+        "STARLINK-35758 [+]",
+        "SL-3 R/B [-]"
+      ],
+      "tca_utc": "2026-11-14 23:09:02.324",
+      "reference_miss_distance_km": 0.033,
+      "reference_relative_speed_km_s": 13.714,
+      "days_since_epoch": [
+        "1.152",
+        "1.033"
+      ]
+    },
+    {
+      "norad_ids": [
+        100027,
+        100444
+      ],
+      "objects": [
+        "STARLINK-38094 [+]",
+        "STARLINK-38332 [+]"
+      ],
+      "tca_utc": "2026-11-19 09:09:08.320",
+      "reference_miss_distance_km": 0.035,
+      "reference_relative_speed_km_s": 12.426,
+      "days_since_epoch": [
+        "5.697",
+        "6.035"
+      ]
+    },
+    {
+      "norad_ids": [
+        27848,
+        22394
+      ],
+      "objects": [
+        "CUBESAT XI-IV (CO-57) [+]",
+        "SL-16 DEB [-]"
+      ],
+      "tca_utc": "2026-11-14 14:24:33.354",
+      "reference_miss_distance_km": 0.039,
+      "reference_relative_speed_km_s": 3.698,
+      "days_since_epoch": [
+        "1.156",
+        "0.812"
+      ]
+    },
+    {
+      "norad_ids": [
+        63091,
+        100004
+      ],
+      "objects": [
+        "STARLINK-32925 [+]",
+        "STARLINK-38107 [+]"
+      ],
+      "tca_utc": "2026-11-20 19:52:41.588",
+      "reference_miss_distance_km": 0.041,
+      "reference_relative_speed_km_s": 3.275,
+      "days_since_epoch": [
+        "7.139",
+        "7.141"
+      ]
+    },
+    {
+      "norad_ids": [
+        43074,
+        44528
+      ],
+      "objects": [
+        "IRIDIUM 151 [+]",
+        "ZY-1 02D [+]"
+      ],
+      "tca_utc": "2026-11-15 07:01:02.438",
+      "reference_miss_distance_km": 0.043,
+      "reference_relative_speed_km_s": 13.098,
+      "days_since_epoch": [
+        "1.411",
+        "1.342"
+      ]
+    },
+    {
+      "norad_ids": [
+        69189,
+        100474
+      ],
+      "objects": [
+        "STARLINK-37440 [+]",
+        "STARLINK-37694 [+]"
+      ],
+      "tca_utc": "2026-11-20 13:20:10.849",
+      "reference_miss_distance_km": 0.045,
+      "reference_relative_speed_km_s": 10.969,
+      "days_since_epoch": [
+        "8.100",
+        "7.171"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 16:04:44.601",
+      "reference_miss_distance_km": 0.046,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.182",
+        "8.050"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 17:39:34.294",
+      "reference_miss_distance_km": 0.046,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.248",
+        "8.116"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 12:55:04.917",
+      "reference_miss_distance_km": 0.047,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.050",
+        "7.919"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 14:29:54.813",
+      "reference_miss_distance_km": 0.047,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.116",
+        "7.985"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 19:14:23.896",
+      "reference_miss_distance_km": 0.047,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.314",
+        "8.182"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 20:49:13.406",
+      "reference_miss_distance_km": 0.047,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.380",
+        "8.248"
+      ]
+    },
+    {
+      "norad_ids": [
+        65746,
+        100034
+      ],
+      "objects": [
+        "STARLINK-34704 [+]",
+        "STARLINK-37917 [+]"
+      ],
+      "tca_utc": "2026-11-15 08:54:00.111",
+      "reference_miss_distance_km": 0.047,
+      "reference_relative_speed_km_s": 11.757,
+      "days_since_epoch": [
+        "3.228",
+        "1.689"
+      ]
+    },
+    {
+      "norad_ids": [
+        45747,
+        54082
+      ],
+      "objects": [
+        "STARLINK-1506 [P]",
+        "STARLINK-5210 [+]"
+      ],
+      "tca_utc": "2026-11-18 23:36:55.884",
+      "reference_miss_distance_km": 0.048,
+      "reference_relative_speed_km_s": 12.063,
+      "days_since_epoch": [
+        "5.209",
+        "5.572"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 11:20:14.927",
+      "reference_miss_distance_km": 0.048,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "7.984",
+        "7.853"
+      ]
+    },
+    {
+      "norad_ids": [
+        62079,
+        62080
+      ],
+      "objects": [
+        "SUPERVIEW NEO-2 03 [+]",
+        "SUPERVIEW NEO-2 04 [+]"
+      ],
+      "tca_utc": "2026-11-18 22:24:02.808",
+      "reference_miss_distance_km": 0.048,
+      "reference_relative_speed_km_s": 0.0,
+      "days_since_epoch": [
+        "8.445",
+        "8.314"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+{
+  "analysis_name": "analysis_20261201T124237_077567Z",
+  "catalog_sha256": "bbcce0e0af640c3279c7cf50977e192592ff8fa79a7bd0032a17541798eeb1d6",
+  "iers_sha256": "341b52348ea8ce02ca137744a7072c60504fc27d69a2a57b02d891daaa8ccfe4",
+  "model": "SGP4 plus differential J2 displacement",
+  "comparison_frame": "TEME",
+  "window_seconds": [
+    0,
+    9000
+  ],
+  "step_seconds": 10,
+  "alternative_count": 20,
+  "results": [
+    {
+      "cluster_id": "cluster-1",
+      "alternative_id": "plan-1",
+      "originally_selected": true,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            61750,
+            101235
+          ],
+          "required": true,
+          "j2_before_km": 0.10020455386359453,
+          "j2_after_km": 6.36576625223246,
+          "sgp4_before_km": 0.11380115294297717,
+          "hybrid_after_km": 6.350072227251524,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-1",
+      "alternative_id": "plan-2",
+      "originally_selected": false,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            61750,
+            101235
+          ],
+          "required": true,
+          "j2_before_km": 0.10020455386359453,
+          "j2_after_km": 6.52802229927136,
+          "sgp4_before_km": 0.11380115294297717,
+          "hybrid_after_km": 6.54285236343474,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-1",
+      "alternative_id": "plan-3",
+      "originally_selected": false,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            61750,
+            101235
+          ],
+          "required": true,
+          "j2_before_km": 0.10020455386359453,
+          "j2_after_km": 6.530728735027924,
+          "sgp4_before_km": 0.11380115294297717,
+          "hybrid_after_km": 6.545577362359351,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-1",
+      "alternative_id": "plan-4",
+      "originally_selected": false,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            61750,
+            101235
+          ],
+          "required": true,
+          "j2_before_km": 0.10020455386359453,
+          "j2_after_km": 6.363550960264008,
+          "sgp4_before_km": 0.11380115294297717,
+          "hybrid_after_km": 6.347870084559579,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-1",
+      "alternative_id": "plan-5",
+      "originally_selected": false,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            61750,
+            101235
+          ],
+          "required": true,
+          "j2_before_km": 0.10020455386359453,
+          "j2_after_km": 6.533440091970506,
+          "sgp4_before_km": 0.11380115294297717,
+          "hybrid_after_km": 6.548369482958408,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2",
+      "alternative_id": "plan-1",
+      "originally_selected": true,
+      "delta_v_m_s": 1.0,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            47508,
+            64916
+          ],
+          "required": true,
+          "j2_before_km": 0.3156031247033058,
+          "j2_after_km": 5.561172707709019,
+          "sgp4_before_km": 0.2812387022604855,
+          "hybrid_after_km": 5.528065764557792,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            47508,
+            65860
+          ],
+          "required": true,
+          "j2_before_km": 2.5292407801731356,
+          "j2_after_km": 5.535053579966356,
+          "sgp4_before_km": 2.6220322156223017,
+          "hybrid_after_km": 5.442474417594015,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            64916,
+            65860
+          ],
+          "required": false,
+          "j2_before_km": 3944.8334884024166,
+          "j2_after_km": 3944.8334884024166,
+          "sgp4_before_km": 3944.8130541923915,
+          "hybrid_after_km": 3944.8130541923915,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2",
+      "alternative_id": "plan-2",
+      "originally_selected": false,
+      "delta_v_m_s": 1.25,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            47508,
+            64916
+          ],
+          "required": true,
+          "j2_before_km": 0.3156031247033058,
+          "j2_after_km": 5.561172707709019,
+          "sgp4_before_km": 0.2812387022604855,
+          "hybrid_after_km": 5.528065764557792,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            47508,
+            65860
+          ],
+          "required": true,
+          "j2_before_km": 2.5292407801731356,
+          "j2_after_km": 5.402724950568709,
+          "sgp4_before_km": 2.6220322156223017,
+          "hybrid_after_km": 5.310271597109015,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            64916,
+            65860
+          ],
+          "required": false,
+          "j2_before_km": 3944.8334884024166,
+          "j2_after_km": 3944.900857593404,
+          "sgp4_before_km": 3944.8130541923915,
+          "hybrid_after_km": 3944.8804231463173,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2",
+      "alternative_id": "plan-3",
+      "originally_selected": false,
+      "delta_v_m_s": 1.25,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            47508,
+            64916
+          ],
+          "required": true,
+          "j2_before_km": 0.3156031247033058,
+          "j2_after_km": 5.561172707709019,
+          "sgp4_before_km": 0.2812387022604855,
+          "hybrid_after_km": 5.528065764557792,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            47508,
+            65860
+          ],
+          "required": true,
+          "j2_before_km": 2.5292407801731356,
+          "j2_after_km": 5.702019452287051,
+          "sgp4_before_km": 2.6220322156223017,
+          "hybrid_after_km": 5.609313417206956,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            64916,
+            65860
+          ],
+          "required": false,
+          "j2_before_km": 3944.8334884024166,
+          "j2_after_km": 3944.8334884024166,
+          "sgp4_before_km": 3944.8130541923915,
+          "hybrid_after_km": 3944.8130541923915,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2",
+      "alternative_id": "plan-4",
+      "originally_selected": false,
+      "delta_v_m_s": 1.25,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            47508,
+            64916
+          ],
+          "required": true,
+          "j2_before_km": 0.3156031247033058,
+          "j2_after_km": 5.561172707709019,
+          "sgp4_before_km": 0.2812387022604855,
+          "hybrid_after_km": 5.528065764557792,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            47508,
+            65860
+          ],
+          "required": true,
+          "j2_before_km": 2.5292407801731356,
+          "j2_after_km": 5.667923228948539,
+          "sgp4_before_km": 2.6220322156223017,
+          "hybrid_after_km": 5.575233734551708,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            64916,
+            65860
+          ],
+          "required": false,
+          "j2_before_km": 3944.8334884024166,
+          "j2_after_km": 3944.766117688582,
+          "sgp4_before_km": 3944.8130541923915,
+          "hybrid_after_km": 3944.745683715666,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-2",
+      "alternative_id": "plan-5",
+      "originally_selected": false,
+      "delta_v_m_s": 1.25,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            47508,
+            64916
+          ],
+          "required": true,
+          "j2_before_km": 0.3156031247033058,
+          "j2_after_km": 5.561172707709019,
+          "sgp4_before_km": 0.2812387022604855,
+          "hybrid_after_km": 5.528065764557792,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            47508,
+            65860
+          ],
+          "required": true,
+          "j2_before_km": 2.5292407801731356,
+          "j2_after_km": 5.3690437783194875,
+          "sgp4_before_km": 2.6220322156223017,
+          "hybrid_after_km": 5.27661605798864,
+          "hybrid_target_met": true
+        },
+        {
+          "objects": [
+            64916,
+            65860
+          ],
+          "required": false,
+          "j2_before_km": 3944.8334884024166,
+          "j2_after_km": 3944.8334884024166,
+          "sgp4_before_km": 3944.8130541923915,
+          "hybrid_after_km": 3944.8130541923915,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-3",
+      "alternative_id": "plan-1",
+      "originally_selected": true,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            55406,
+            66810
+          ],
+          "required": true,
+          "j2_before_km": 2.4905602573958996,
+          "j2_after_km": 7.301923379352443,
+          "sgp4_before_km": 2.5078038867050285,
+          "hybrid_after_km": 7.344557387616986,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-3",
+      "alternative_id": "plan-2",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            55406,
+            66810
+          ],
+          "required": true,
+          "j2_before_km": 2.4905602573958996,
+          "j2_after_km": 5.8560851933669795,
+          "sgp4_before_km": 2.5078038867050285,
+          "hybrid_after_km": 5.816831145968884,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-3",
+      "alternative_id": "plan-3",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            55406,
+            66810
+          ],
+          "required": true,
+          "j2_before_km": 2.4905602573958996,
+          "j2_after_km": 5.854699716035562,
+          "sgp4_before_km": 2.5078038867050285,
+          "hybrid_after_km": 5.8154467492522075,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-3",
+      "alternative_id": "plan-4",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            55406,
+            66810
+          ],
+          "required": true,
+          "j2_before_km": 2.4905602573958996,
+          "j2_after_km": 7.297058576646366,
+          "sgp4_before_km": 2.5078038867050285,
+          "hybrid_after_km": 7.339656950472082,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-3",
+      "alternative_id": "plan-5",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            55406,
+            66810
+          ],
+          "required": true,
+          "j2_before_km": 2.4905602573958996,
+          "j2_after_km": 5.853315415229691,
+          "sgp4_before_km": 2.5078038867050285,
+          "hybrid_after_km": 5.814063228822588,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-4",
+      "alternative_id": "plan-1",
+      "originally_selected": true,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            53843,
+            68081
+          ],
+          "required": true,
+          "j2_before_km": 2.50611785260745,
+          "j2_after_km": 5.525364531270539,
+          "sgp4_before_km": 2.514738806302223,
+          "hybrid_after_km": 5.207167357236453,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-4",
+      "alternative_id": "plan-2",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            53843,
+            68081
+          ],
+          "required": true,
+          "j2_before_km": 2.50611785260745,
+          "j2_after_km": 5.522895001739392,
+          "sgp4_before_km": 2.514738806302223,
+          "hybrid_after_km": 5.204950051490187,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-4",
+      "alternative_id": "plan-3",
+      "originally_selected": false,
+      "delta_v_m_s": 0.5,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            53843,
+            68081
+          ],
+          "required": true,
+          "j2_before_km": 2.50611785260745,
+          "j2_after_km": 5.520426922923272,
+          "sgp4_before_km": 2.514738806302223,
+          "hybrid_after_km": 5.202748754782253,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-4",
+      "alternative_id": "plan-4",
+      "originally_selected": false,
+      "delta_v_m_s": 0.75,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            53843,
+            68081
+          ],
+          "required": true,
+          "j2_before_km": 2.50611785260745,
+          "j2_after_km": 5.622377864870064,
+          "sgp4_before_km": 2.514738806302223,
+          "hybrid_after_km": 5.299800474135685,
+          "hybrid_target_met": true
+        }
+      ]
+    },
+    {
+      "cluster_id": "cluster-4",
+      "alternative_id": "plan-5",
+      "originally_selected": false,
+      "delta_v_m_s": 0.75,
+      "hybrid_qualified": true,
+      "pairs": [
+        {
+          "objects": [
+            53843,
+            68081
+          ],
+          "required": true,
+          "j2_before_km": 2.50611785260745,
+          "j2_after_km": 5.406854107556202,
+          "sgp4_before_km": 2.514738806302223,
+          "hybrid_after_km": 5.094444855444293,
+          "hybrid_target_met": true
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "cluster_id": "cluster-1",
+      "total_alternatives": 5,
+      "qualified_alternatives": 5,
+      "minimum_qualifying_delta_v": 1.0
+    },
+    {
+      "cluster_id": "cluster-2",
+      "total_alternatives": 5,
+      "qualified_alternatives": 5,
+      "minimum_qualifying_delta_v": 1.0
+    },
+    {
+      "cluster_id": "cluster-3",
+      "total_alternatives": 5,
+      "qualified_alternatives": 5,
+      "minimum_qualifying_delta_v": 0.5
+    },
+    {
+      "cluster_id": "cluster-4",
+      "total_alternatives": 5,
+      "qualified_alternatives": 5,
+      "minimum_qualifying_delta_v": 0.5
+    }
+  ],
+  "failures": [],
+  "global_hybrid_screening": "NOT_PERFORMED",
+  "absolute_accuracy_validated": false,
+  "maneuver_authorized": false,
+  "elapsed_seconds": 15.298965599999065
+}

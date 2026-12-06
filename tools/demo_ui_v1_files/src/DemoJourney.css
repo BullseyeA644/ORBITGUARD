@@ -1,0 +1,27 @@
+.demo-journey { border:1px solid #2c5660; background:linear-gradient(125deg,#102832,#11202c); border-radius:14px; padding:21px 23px; margin-bottom:20px; }
+.demo-journey-top { display:flex; justify-content:space-between; align-items:center; gap:15px; flex-wrap:wrap; }
+.demo-journey-eyebrow { color:#72d4c8; font-size:10px; letter-spacing:1.5px; font-weight:800; }
+.demo-journey h2 { font-size:19px; margin:8px 0 5px; }
+.demo-journey-top p { font-size:12px; line-height:1.5; color:#a5bdc7; margin:0; }
+.demo-journey-status { display:flex; flex-direction:column; gap:5px; background:#0c222c; border:1px solid #31545e; border-radius:9px; padding:11px 13px; font-size:11px; }
+.demo-journey-status strong { color:#a5eee3; }
+.demo-journey-status span { color:#9ab1bb; }
+.demo-journey-stops { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:9px; margin-top:18px; }
+.demo-stop { background:#0e202c; border:1px solid #304854; border-radius:10px; display:flex; align-items:flex-start; gap:9px; padding:13px 10px; min-height:120px; text-decoration:none; color:#e7f7f8; transition:border-color .15s,background .15s; }
+a.demo-stop:hover,a.demo-stop:focus-visible { background:#16343e; border-color:#57c9bd; outline-offset:3px; }
+.demo-stop-disabled { opacity:.55; cursor:default; }
+.demo-stop-number { flex:none; color:#82e6db; border:1px solid #2d6465; border-radius:6px; font-size:10px; font-weight:800; padding:5px; }
+.demo-stop-body { display:flex; flex-direction:column; min-width:0; gap:6px; }
+.demo-stop-kind { color:#8aafbd; font-size:9px; letter-spacing:1px; font-weight:800; }
+.demo-stop-body strong { font-size:12px; line-height:1.35; }
+.demo-stop-body small { font-size:10px; line-height:1.5; color:#92aab5; }
+.demo-stop-arrow { margin-left:auto; font-size:14px; color:#7accc7; }
+.demo-journey-boundary { margin:14px 0 0; color:#a9bbc3; font-size:11px; line-height:1.6; }
+.demo-section-intro { margin:29px 0 12px; padding:12px 3px 10px; border-bottom:1px solid #29454f; }
+.demo-section-intro span { display:inline-block; padding:4px 7px; border-radius:4px; border:1px solid #416e70; color:#83d9d1; font-size:9px; font-weight:800; letter-spacing:1px; }
+.demo-section-intro h2 { margin:9px 0 4px; font-size:19px; }
+.demo-section-intro p { margin:0; color:#9db5c0; font-size:12px; line-height:1.6; }
+#real-gp-section, #coordination-demo, #maneuver-planning, #four-case-results, #research-pc-section, #shared-plans { scroll-margin-top:18px; }
+@media(max-width:1320px) { .demo-journey-stops { grid-template-columns:repeat(3,minmax(0,1fr)); } .demo-stop { min-height:100px; } }
+@media(max-width:760px) { .demo-journey-stops { grid-template-columns:repeat(2,minmax(0,1fr)); } .demo-journey { padding:15px; } }
+@media(max-width:470px) { .demo-journey-stops { grid-template-columns:1fr; } .demo-stop { min-height:0; } }

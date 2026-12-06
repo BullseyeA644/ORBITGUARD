@@ -1,0 +1,75 @@
+from fastapi import FastAPI
+
+from app.api.objects import router as objects_router
+from app.api.conjunctions import router as conjunctions_router    
+from app.api.maneuvers import router as maneuvers_router
+from app.api.coordination import router as coordination_router
+
+from app.api.coordination_analysis import router as coordination_analysis_router
+from app.api.orbit_viewer import router as orbit_viewer_router
+
+from app.api.demo_events import router as demo_events_router
+from app.api.simulation_reruns import router as simulation_reruns_router
+
+from app.api.traffic_overview import router as traffic_overview_router
+
+from app.api.secondary_screening import router as secondary_screening_router
+
+from app.api.adaptive_secondary_screening import router as adaptive_secondary_router
+from app.api.multi_source_assessment import router as multi_source_router
+
+
+
+
+
+
+app = FastAPI(
+    title="ORBITGUARD API",
+    version="0.1.0",
+    description="Backend API for autonomous space traffic management."
+)
+
+
+app.include_router(objects_router)
+app.include_router(conjunctions_router)
+app.include_router(maneuvers_router)
+app.include_router(coordination_router)
+
+app.include_router(coordination_analysis_router)
+
+app.include_router(orbit_viewer_router)
+
+app.include_router(demo_events_router)
+app.include_router(simulation_reruns_router)
+
+app.include_router(traffic_overview_router)
+
+app.include_router(secondary_screening_router)
+
+app.include_router(adaptive_secondary_router)
+app.include_router(multi_source_router)
+
+
+
+
+
+
+
+@app.get("/")
+def root():
+    return {
+        "system": "ORBITGUARD",
+        "status": "online",
+        "version": "0.1.0"
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy"
+    }
+
+# Step 43: cached real GP catalogue, separate from synthetic event analysis.
+from app.api.real_gp_catalog import router as real_gp_router
+app.include_router(real_gp_router)

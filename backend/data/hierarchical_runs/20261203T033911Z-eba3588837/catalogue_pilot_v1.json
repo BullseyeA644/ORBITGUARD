@@ -1,0 +1,487 @@
+{
+  "analysis_name": "analysis_20261201T124237_077567Z",
+  "catalog_sha256": "bbcce0e0af640c3279c7cf50977e192592ff8fa79a7bd0032a17541798eeb1d6",
+  "window_seconds": [
+    0,
+    9000
+  ],
+  "outside_object_count": 16872,
+  "unique_maneuver_candidates": 25,
+  "previous_global_result": {
+    "status": "NOT_RUN"
+  },
+  "result": {
+    "status": "OPTIMAL_RETAINED_SPACE",
+    "stop_reason": "SEARCH_COMPLETE",
+    "total_delta_v_m_s": 3.0,
+    "selection": {
+      "cluster-1": "plan-1",
+      "cluster-2": "plan-1",
+      "cluster-3": "plan-1",
+      "cluster-4": "plan-1"
+    },
+    "statistics": {
+      "nodes": 37,
+      "fixed_checks": 12,
+      "compatibility_checks": 38,
+      "cache_hits": 44,
+      "conflict_prunes": 0,
+      "cost_prunes": 144,
+      "unknown_branches": 0
+    }
+  },
+  "unresolved_clusters": [],
+  "outside_screening": [
+    {
+      "candidate": {
+        "norad_id": 47508,
+        "direction": "prograde",
+        "dv_mm_s": 1000,
+        "burn_s": 4609
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 248,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 68238,
+        "distance_km": 4.6708704254932005,
+        "tca_seconds": 8204.15279788022
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 53843,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 2664
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 184,
+      "refined_pairs": 2,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 68517,
+        "distance_km": 3.374025944558504,
+        "tca_seconds": 2845.9228255540975
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 53843,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 5064
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 184,
+      "refined_pairs": 2,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 58170,
+        "distance_km": 3.318389073299928,
+        "tca_seconds": 3940.0280496489686
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 53843,
+        "direction": "retrograde",
+        "dv_mm_s": 250,
+        "burn_s": 2664
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 184,
+      "refined_pairs": 3,
+      "refined_intervals": 5,
+      "closest_refined": {
+        "outside_norad_id": 68517,
+        "distance_km": 3.3823328340881202,
+        "tca_seconds": 2845.923389528914
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 53843,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 2664
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 185,
+      "refined_pairs": 3,
+      "refined_intervals": 5,
+      "closest_refined": {
+        "outside_norad_id": 60137,
+        "distance_km": 3.3429429896732588,
+        "tca_seconds": 7350.186490643992
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 55406,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 218,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 55454,
+        "distance_km": 2.640834541820693,
+        "tca_seconds": 4062.936132333956
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 55406,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 218,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 55454,
+        "distance_km": 2.205039797529412,
+        "tca_seconds": 4063.044722201572
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 55406,
+        "direction": "retrograde",
+        "dv_mm_s": 250,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 216,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 59684,
+        "distance_km": 4.031336611928096,
+        "tca_seconds": 2088.951821969842
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 61750,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 266,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 61750,
+        "direction": "prograde",
+        "dv_mm_s": 1000,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 270,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 61750,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 258,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 65860,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 4609
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 178,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 65860,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 7009
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 178,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 65860,
+        "direction": "normal_plus",
+        "dv_mm_s": 250,
+        "burn_s": 4609
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 178,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 65860,
+        "direction": "normal_plus",
+        "dv_mm_s": 250,
+        "burn_s": 7009
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 178,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 66810,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 182,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 66810,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 181,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 66810,
+        "direction": "retrograde",
+        "dv_mm_s": 250,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 179,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 66810,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 1502
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 175,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 68081,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 2664
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 176,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 64939,
+        "distance_km": 4.474330273454599,
+        "tca_seconds": 3739.626178931477
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 68081,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 2664
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 176,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 64939,
+        "distance_km": 4.198046514165804,
+        "tca_seconds": 3739.6241141337
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 101235,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 236,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 101235,
+        "direction": "prograde",
+        "dv_mm_s": 1000,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 237,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 101235,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 226,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 101235,
+        "direction": "retrograde",
+        "dv_mm_s": 1000,
+        "burn_s": 2078
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 223,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    }
+  ],
+  "invalid_catalogue_records": [],
+  "screening_method": {
+    "moving": "J2 GCRS converted to TEME",
+    "outside": "SGP4 TEME",
+    "step_seconds": 10.0,
+    "broad_radius_km": 150.0,
+    "refinement_margin_km": 5.0,
+    "continuous_guarantee": false
+  },
+  "maneuver_authorized": false,
+  "collision_probability": false
+}

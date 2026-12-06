@@ -1,0 +1,288 @@
+{
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "catalog_sha256": "22f0b8492a178273bf71ba769ecb04e41eb0bb7ddc544a97df3efcb20cca788f",
+  "window_seconds": [
+    0,
+    9000
+  ],
+  "outside_object_count": 16843,
+  "unique_maneuver_candidates": 13,
+  "previous_global_result": {
+    "status": "NOT_RUN"
+  },
+  "result": {
+    "status": "OPTIMAL_RETAINED_SPACE",
+    "stop_reason": "SEARCH_COMPLETE",
+    "total_delta_v_m_s": 1.0,
+    "selection": {
+      "cluster-3": "plan-1",
+      "cluster-4": "plan-1"
+    },
+    "statistics": {
+      "nodes": 5,
+      "fixed_checks": 4,
+      "compatibility_checks": 1,
+      "cache_hits": 0,
+      "conflict_prunes": 0,
+      "cost_prunes": 16,
+      "unknown_branches": 0
+    }
+  },
+  "unresolved_clusters": [
+    "cluster-1",
+    "cluster-2"
+  ],
+  "outside_screening": [
+    {
+      "candidate": {
+        "norad_id": 52270,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 180,
+      "refined_pairs": 3,
+      "refined_intervals": 3,
+      "closest_refined": {
+        "outside_norad_id": 64942,
+        "distance_km": 3.898561383407837,
+        "tca_seconds": 7816.87845380208
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 52270,
+        "direction": "radial_in",
+        "dv_mm_s": 250,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 181,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 64942,
+        "distance_km": 4.857387040210828,
+        "tca_seconds": 7816.624192743322
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 52270,
+        "direction": "radial_in",
+        "dv_mm_s": 250,
+        "burn_s": 6822
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 181,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 64942,
+        "distance_km": 5.108281718935404,
+        "tca_seconds": 7816.661134751746
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 64534,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 2434
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 237,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 64534,
+        "direction": "normal_minus",
+        "dv_mm_s": 250,
+        "burn_s": 4834
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 237,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 64534,
+        "direction": "retrograde",
+        "dv_mm_s": 250,
+        "burn_s": 2434
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 236,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 64534,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 2434
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 236,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 64622,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 2434
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 294,
+      "refined_pairs": 0,
+      "refined_intervals": 0,
+      "closest_refined": null
+    },
+    {
+      "candidate": {
+        "norad_id": 64622,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 2434
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 295,
+      "refined_pairs": 2,
+      "refined_intervals": 4,
+      "closest_refined": {
+        "outside_norad_id": 68378,
+        "distance_km": 5.728923234369721,
+        "tca_seconds": 6209.899925987122
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 65834,
+        "direction": "prograde",
+        "dv_mm_s": 250,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 186,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 68398,
+        "distance_km": 5.071711254990044,
+        "tca_seconds": 6701.610671880186
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 65834,
+        "direction": "prograde",
+        "dv_mm_s": 500,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 186,
+      "refined_pairs": 1,
+      "refined_intervals": 1,
+      "closest_refined": {
+        "outside_norad_id": 68398,
+        "distance_km": 4.396799518720968,
+        "tca_seconds": 6701.689913123542
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 65834,
+        "direction": "retrograde",
+        "dv_mm_s": 250,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 187,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 69963,
+        "distance_km": 2.032872449432049,
+        "tca_seconds": 8167.35839493588
+      }
+    },
+    {
+      "candidate": {
+        "norad_id": 65834,
+        "direction": "retrograde",
+        "dv_mm_s": 500,
+        "burn_s": 4422
+      },
+      "outside_status": true,
+      "conflicts": [],
+      "invalid_objects": [],
+      "refinement_errors": [],
+      "broad_pairs": 188,
+      "refined_pairs": 2,
+      "refined_intervals": 2,
+      "closest_refined": {
+        "outside_norad_id": 54810,
+        "distance_km": 3.3686426208808142,
+        "tca_seconds": 7586.678849099379
+      }
+    }
+  ],
+  "invalid_catalogue_records": [],
+  "screening_method": {
+    "moving": "J2 GCRS converted to TEME",
+    "outside": "SGP4 TEME",
+    "step_seconds": 10.0,
+    "broad_radius_km": 150.0,
+    "refinement_margin_km": 5.0,
+    "continuous_guarantee": false
+  },
+  "maneuver_authorized": false,
+  "collision_probability": false
+}

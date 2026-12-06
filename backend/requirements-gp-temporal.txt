@@ -1,0 +1,5 @@
+# Existing OrbitGuard stack: import checks only, no automatic package upgrades.
+numpy
+scipy
+sgp4
+scikit-learn>=1.3

@@ -1,0 +1,68 @@
+/* Step 41B only. Existing Earth viewer, event selector and secondary panel untouched. */
+.msa-panel { margin-top: 22px; padding: 24px; }
+.msa-heading { align-items: center; }
+.msa-refresh { flex: none; display: inline-flex; gap: 8px; align-items: center; padding: 10px 13px; border: 1px solid #385564; color: #d8eaf0; background: #172c36; border-radius: 8px; font-size: 11px; font-weight: 720; }
+.msa-refresh:disabled { opacity: .6; cursor: wait; }
+.msa-provenance { display: flex; gap: 10px; align-items: flex-start; margin-top: 19px; padding: 13px 14px; border-radius: 9px; border: 1px solid #6c5938; background: #302a23; color: #eacb99; }
+.msa-provenance svg { flex: none; margin-top: 2px; }
+.msa-provenance strong, .msa-provenance span { display: block; }
+.msa-provenance strong { font-size: 12px; font-weight: 740; }
+.msa-provenance span { margin-top: 5px; font-size: 11px; color: #c7b49b; line-height: 1.55; }
+.msa-stats { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; margin: 17px 0; }
+.msa-stats > div { padding: 14px; border: 1px solid #29414c; border-radius: 9px; background: #0e202b; display: flex; flex-direction: column; gap: 10px; }
+.msa-stats small { color: #8fa6b1; font-size: 9px; font-weight: 780; letter-spacing: .7px; }
+.msa-stats strong { color: #eef7f9; font-size: 19px; font-weight: 780; font-variant-numeric: tabular-nums; }
+.msa-stats strong.msa-caution { color: #f0be84; }
+.msa-cases { display: flex; flex-wrap: wrap; gap: 8px; margin: 20px 0 15px; }
+.msa-cases button { padding: 9px 12px; border-radius: 8px; background: #162936; border: 1px solid #344958; color: #b9ced8; font-size: 11px; font-weight: 720; }
+.msa-cases button[aria-pressed='true'] { background: #183d42; color: #90eee3; border-color: #55bdb5; }
+.msa-loading, .msa-error { border-radius: 9px; border: 1px solid #3b5360; padding: 15px; margin-top: 18px; color: #c5d6df; background: #132630; font-size: 12px; line-height: 1.6; }
+.msa-error { display:flex; gap: 9px; align-items: flex-start; color: #ffc3b7; background: #342428; border-color: #825450; }
+.msa-status { display: flex; align-items: flex-start; gap: 11px; padding: 14px; border: 1px solid #3b6961; border-radius: 9px; background: #16342f; color: #b4e7dc; margin-bottom: 13px; }
+.msa-status-review { color: #eecba0; border-color: #826342; background: #352b22; }
+.msa-status svg { flex: none; margin-top: 2px; }
+.msa-status strong { display: block; font-size: 12px; }
+.msa-status span { display: block; margin-top: 6px; font-size: 11px; line-height: 1.5; }
+.msa-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 13px; }
+.msa-source { border-radius: 11px; background: #0d202b; border: 1px solid #2e4650; padding: 18px; min-width: 0; }
+.msa-source-title { display: flex; gap: 8px; align-items: center; color: #a8c3cb; font-size: 11px; font-weight: 720; }
+.msa-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.msa-dot-nominal { background: #62dbcf; }
+.msa-dot-alternative { background: #f2bf7d; }
+.msa-distance { display: block; color: #f0f8fa; font-size: clamp(18px,2vw,28px); margin-top: 13px; font-variant-numeric: tabular-nums; }
+.msa-class { display: inline-block; color: #b6d5cd; font-size: 10px; margin-top: 8px; }
+.msa-class-below { color: #f5c38a; }
+.msa-bar-track { height: 6px; border-radius: 50px; background: #243744; margin: 16px 0 10px; overflow: hidden; }
+.msa-bar-track span { display: block; height: 100%; background: #62dbcf; border-radius: 50px; }
+.msa-source-alternative .msa-bar-track span { background: #f2bf7d; }
+.msa-source small { color: #8fa7b3; font-size: 10px; }
+.msa-differences { display: flex; gap: 10px; flex-wrap: wrap; margin: 13px 0 20px; }
+.msa-differences > div { display: flex; gap: 8px; align-items: center; background: #142934; border: 1px solid #314750; border-radius: 8px; padding: 10px 12px; font-size: 11px; }
+.msa-differences span { color: #9fbbc5; }
+.msa-differences strong { color: #e9f5f7; margin-left: 6px; font-variant-numeric: tabular-nums; }
+.msa-all-heading { color: #deedf0; font-size: 13px; font-weight: 750; margin-bottom: 12px; }
+.msa-table-scroll { width: 100%; overflow-x: auto; border: 1px solid #2b404c; border-radius: 9px; }
+.msa-table { min-width: 660px; width: 100%; border-collapse: collapse; font-size: 11px; }
+.msa-table th { color: #99aebb; text-align: left; padding: 13px; font-size: 9px; background: #11242e; letter-spacing: .6px; }
+.msa-table td { color: #dae8ec; padding: 13px; border-top: 1px solid #243b46; font-variant-numeric: tabular-nums; }
+.msa-table-state { border-radius: 6px; background: #184036; color: #a4e8da; padding: 5px 8px; white-space: nowrap; font-size: 10px; }
+.msa-table-review { background: #463727; color: #f1c88b; }
+.msa-muted { color: #7c99a7; }
+.msa-footnote { color: #879eaa; font-size: 11px; line-height: 1.65; margin: 16px 0 0; }
+@media (max-width: 760px) { .msa-panel { padding: 17px; } .msa-heading { flex-wrap: wrap; } .msa-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } .msa-source-grid { grid-template-columns: 1fr; } }
+
+/* Step 42 source provenance and uncertainty gate. */
+.msa-quality { margin: 17px 0 18px; padding: 16px; border-radius: 10px; border: 1px solid #775d3c; background: #272923; }
+.msa-quality-title { color: #f4d8ab; font-size: 13px; font-weight: 760; margin-bottom: 12px; }
+.msa-quality-metrics { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 9px; }
+.msa-quality-metrics > div { min-width: 0; display: flex; flex-direction: column; gap: 7px; background: #332e27; border: 1px solid #63513d; border-radius: 8px; padding: 11px; }
+.msa-quality-metrics small { color: #d0b58a; font-size: 9px; font-weight: 730; letter-spacing: .55px; }
+.msa-quality-metrics strong { color: #f8ead2; font-size: 11px; overflow-wrap: anywhere; line-height: 1.45; }
+.msa-quality-note { color: #ccbd9f; font-size: 11px; line-height: 1.6; margin: 13px 0; }
+.msa-quality-details { color: #f0d6aa; margin: 13px 0; }
+.msa-quality-details summary { cursor: pointer; font-size: 11px; font-weight: 700; padding: 8px 2px; }
+.msa-quality-details .msa-table-scroll { margin-top: 7px; }
+.msa-quality-gate { display: flex; align-items: flex-start; gap: 8px; color: #f1c997; font-size: 11px; line-height: 1.6; border-top: 1px solid #634c35; padding-top: 12px; }
+.msa-quality-gate svg { flex: none; margin-top: 1px; }
+.msa-quality-missing { color: #f0d2a1; font-size: 11px; line-height: 1.6; }
+@media (max-width: 700px) { .msa-quality-metrics { grid-template-columns: 1fr; } }

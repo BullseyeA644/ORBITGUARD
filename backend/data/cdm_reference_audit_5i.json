@@ -1,0 +1,40 @@
+{
+  "audit_version": "orbitguard_5d_offline_v1",
+  "file_count": 2,
+  "counts": {
+    "parsed_unverified": 2
+  },
+  "all_sources_authenticated": false,
+  "independent_provider_verification_completed": false,
+  "collision_probability_computed": false,
+  "notes": [
+    "CDM 1.0 and CDM 2.0 KVN are supported as strict subsets. XML/JSON and other versions are unsupported.",
+    "A SHA256 match proves a file matches a manifest entry, not that a provider issued it.",
+    "Provider-reported Pc is not recomputed. The report omits confidential CDM contents.",
+    "Published screening answer-key CSV files are NOT raw CDM KVN documents."
+  ],
+  "files": [
+    {
+      "filename": "deep_space.txt",
+      "format": "CDM_KVN_v1.0",
+      "sha256": "a7ec8c4323d98688875026f55cd7d54ad33097e86799ba0a84e57593d781e038",
+      "manifest_hash_matches": null,
+      "status": "parsed_unverified",
+      "geometry_consistent": true,
+      "source_authenticated": false,
+      "computed_collision_probability": null,
+      "reported_pc_present": false
+    },
+    {
+      "filename": "near_earth.txt",
+      "format": "CDM_KVN_v1.0",
+      "sha256": "8f6c450b48dc5f9f75311c64e08949abc2fdfb985a1dff1b78c6fdba04ff3b61",
+      "manifest_hash_matches": null,
+      "status": "parsed_unverified",
+      "geometry_consistent": true,
+      "source_authenticated": false,
+      "computed_collision_probability": null,
+      "reported_pc_present": true
+    }
+  ]
+}

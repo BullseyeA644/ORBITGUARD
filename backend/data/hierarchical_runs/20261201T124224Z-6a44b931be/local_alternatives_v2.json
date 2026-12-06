@@ -1,0 +1,458 @@
+{
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "analysis_epoch_utc": "2026-12-01T10:28:39.714075+00:00",
+  "catalog_sha256": "22f0b8492a178273bf71ba769ecb04e41eb0bb7ddc544a97df3efcb20cca788f",
+  "window_seconds": [
+    0,
+    9000
+  ],
+  "review_km": 3.0,
+  "target_km": 5.0,
+  "secondary_km": 1.0,
+  "discovered_cluster_count": 388,
+  "clusters": [
+    {
+      "members": [
+        69113,
+        69866
+      ],
+      "required_pairs": [
+        [
+          69113,
+          69866
+        ]
+      ],
+      "candidate_counts": {
+        "69113": 145,
+        "69866": 145
+      },
+      "status": "UNRESOLVED",
+      "stop_reason": "TIME_LIMIT",
+      "search_nodes": 2580,
+      "alternatives": [],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 126,
+        "trajectory_cache_hits": 3696,
+        "pair_evaluations": 1848,
+        "pair_cache_hits": 0,
+        "segment_evaluations": 4526
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    },
+    {
+      "members": [
+        57180,
+        64429,
+        65280
+      ],
+      "required_pairs": [
+        [
+          57180,
+          64429
+        ],
+        [
+          57180,
+          65280
+        ]
+      ],
+      "candidate_counts": {
+        "57180": 145,
+        "64429": 97,
+        "65280": 49
+      },
+      "status": "UNRESOLVED",
+      "stop_reason": "TIME_LIMIT",
+      "search_nodes": 2750,
+      "alternatives": [],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 144,
+        "trajectory_cache_hits": 3932,
+        "pair_evaluations": 1966,
+        "pair_cache_hits": 611,
+        "segment_evaluations": 4930
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    },
+    {
+      "members": [
+        64534,
+        64622
+      ],
+      "required_pairs": [
+        [
+          64534,
+          64622
+        ]
+      ],
+      "candidate_counts": {
+        "64534": 49,
+        "64622": 49
+      },
+      "status": "TOP_ALTERNATIVES_PROVEN",
+      "stop_reason": "TOP_K_FOUND",
+      "search_nodes": 236,
+      "alternatives": [
+        {
+          "alternative_id": "plan-1",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 64534,
+              "direction": "none",
+              "dv_mm_s": 0,
+              "burn_s": 0
+            },
+            {
+              "norad_id": 64622,
+              "direction": "prograde",
+              "dv_mm_s": 500,
+              "burn_s": 2434
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                64534,
+                64622
+              ],
+              "distance": 5.2519776616071505,
+              "tca": 6035.080895449945,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-2",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 64534,
+              "direction": "retrograde",
+              "dv_mm_s": 250,
+              "burn_s": 2434
+            },
+            {
+              "norad_id": 64622,
+              "direction": "prograde",
+              "dv_mm_s": 250,
+              "burn_s": 2434
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                64534,
+                64622
+              ],
+              "distance": 5.2495397175895295,
+              "tca": 6034.637904598291,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-3",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 64534,
+              "direction": "retrograde",
+              "dv_mm_s": 500,
+              "burn_s": 2434
+            },
+            {
+              "norad_id": 64622,
+              "direction": "none",
+              "dv_mm_s": 0,
+              "burn_s": 0
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                64534,
+                64622
+              ],
+              "distance": 5.247103826694661,
+              "tca": 6034.195001451478,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-4",
+          "total_delta_v_m_s": 0.75,
+          "maneuvers": [
+            {
+              "norad_id": 64534,
+              "direction": "normal_minus",
+              "dv_mm_s": 250,
+              "burn_s": 2434
+            },
+            {
+              "norad_id": 64622,
+              "direction": "prograde",
+              "dv_mm_s": 500,
+              "burn_s": 2434
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                64534,
+                64622
+              ],
+              "distance": 5.343418336787553,
+              "tca": 6035.088479072379,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-5",
+          "total_delta_v_m_s": 0.75,
+          "maneuvers": [
+            {
+              "norad_id": 64534,
+              "direction": "normal_minus",
+              "dv_mm_s": 250,
+              "burn_s": 4834
+            },
+            {
+              "norad_id": 64622,
+              "direction": "prograde",
+              "dv_mm_s": 500,
+              "burn_s": 2434
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                64534,
+                64622
+              ],
+              "distance": 5.135703965099183,
+              "tca": 6035.071044885159,
+              "edge": false,
+              "segments": 3
+            }
+          ]
+        }
+      ],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 48,
+        "trajectory_cache_hits": 418,
+        "pair_evaluations": 209,
+        "pair_cache_hits": 10,
+        "segment_evaluations": 499
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    },
+    {
+      "members": [
+        52270,
+        65834
+      ],
+      "required_pairs": [
+        [
+          52270,
+          65834
+        ]
+      ],
+      "candidate_counts": {
+        "52270": 49,
+        "65834": 49
+      },
+      "status": "TOP_ALTERNATIVES_PROVEN",
+      "stop_reason": "TOP_K_FOUND",
+      "search_nodes": 140,
+      "alternatives": [
+        {
+          "alternative_id": "plan-1",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 52270,
+              "direction": "none",
+              "dv_mm_s": 0,
+              "burn_s": 0
+            },
+            {
+              "norad_id": 65834,
+              "direction": "prograde",
+              "dv_mm_s": 500,
+              "burn_s": 4422
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                52270,
+                65834
+              ],
+              "distance": 5.1589416101161865,
+              "tca": 2395.0019473642715,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-2",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 52270,
+              "direction": "none",
+              "dv_mm_s": 0,
+              "burn_s": 0
+            },
+            {
+              "norad_id": 65834,
+              "direction": "retrograde",
+              "dv_mm_s": 500,
+              "burn_s": 4422
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                52270,
+                65834
+              ],
+              "distance": 5.1589416101161865,
+              "tca": 2395.0019473642715,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-3",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 52270,
+              "direction": "prograde",
+              "dv_mm_s": 250,
+              "burn_s": 4422
+            },
+            {
+              "norad_id": 65834,
+              "direction": "retrograde",
+              "dv_mm_s": 250,
+              "burn_s": 4422
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                52270,
+                65834
+              ],
+              "distance": 5.1589416101161865,
+              "tca": 2395.0019473642715,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-4",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 52270,
+              "direction": "radial_in",
+              "dv_mm_s": 250,
+              "burn_s": 4422
+            },
+            {
+              "norad_id": 65834,
+              "direction": "prograde",
+              "dv_mm_s": 250,
+              "burn_s": 4422
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                52270,
+                65834
+              ],
+              "distance": 5.1589416101161865,
+              "tca": 2395.0019473642715,
+              "edge": false,
+              "segments": 2
+            }
+          ]
+        },
+        {
+          "alternative_id": "plan-5",
+          "total_delta_v_m_s": 0.5,
+          "maneuvers": [
+            {
+              "norad_id": 52270,
+              "direction": "radial_in",
+              "dv_mm_s": 250,
+              "burn_s": 6822
+            },
+            {
+              "norad_id": 65834,
+              "direction": "prograde",
+              "dv_mm_s": 250,
+              "burn_s": 4422
+            }
+          ],
+          "internal_pair_results": [
+            {
+              "objects": [
+                52270,
+                65834
+              ],
+              "distance": 5.1589416101161865,
+              "tca": 2395.0019473642715,
+              "edge": false,
+              "segments": 3
+            }
+          ]
+        }
+      ],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 36,
+        "trajectory_cache_hits": 250,
+        "pair_evaluations": 125,
+        "pair_cache_hits": 10,
+        "segment_evaluations": 295
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    }
+  ],
+  "statistics": {
+    "baseline_propagations": 9,
+    "maneuver_propagations": 354,
+    "trajectory_cache_hits": 8309,
+    "pair_evaluations": 4154,
+    "pair_cache_hits": 636,
+    "segment_evaluations": 10256
+  },
+  "hypothetical": true,
+  "global_verification": "PENDING",
+  "collision_probability": false
+}

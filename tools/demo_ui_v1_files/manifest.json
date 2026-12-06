@@ -1,0 +1,35 @@
+{
+  "version": "orbitguard_demo_ui_v1",
+  "files": [
+    {
+      "path": "src/App.jsx",
+      "sha256_before": "eb07955b116b9d580b87a2c2f8c803a9969a4a46a147b78b54426e098babaf81",
+      "sha256_after": "f122a576c1e36dec3367c87e934310f7b3643d3b4c5d9547ad9ae8d4ad181f97"
+    },
+    {
+      "path": "src/EventManager.jsx",
+      "sha256_before": "6896bf84e78d0e495e05bef55d991e627d0887f3ddfb52bb0363e83816841388",
+      "sha256_after": "9099ce7e4e5e569da0d154d25b994a57ddc1d68cb74e9a0a7c0f0dc7a90385b0"
+    },
+    {
+      "path": "src/ManeuverPlanner.jsx",
+      "sha256_before": "248c02aa05c9ad51066621035fd543b8139cfb0f58fd3eb7350eea5a38e14f71",
+      "sha256_after": "17e4b34eb27e2f85f70a92eea7ca4fb5bc8a040870ab9442956599d49a042ba6"
+    },
+    {
+      "path": "src/styles.css",
+      "sha256_before": "89d3e56629db19e875d42148f23b0f369e0b129ccd11ee98b18ab6578fd0bd5a",
+      "sha256_after": "69e77bba0cf9a67b2045c404292abd9563e4b2c05bdab04f4f51f669bdc00198"
+    },
+    {
+      "path": "src/DemoJourney.jsx",
+      "sha256_before": null,
+      "sha256_after": "7649ec767518d9e8d297420b48a564cf5c802123efe36ce067708a21590a6401"
+    },
+    {
+      "path": "src/DemoJourney.css",
+      "sha256_before": null,
+      "sha256_after": "d268c164281073db633dfec5026fdd827552151f43776dcd9aa7958002112a1e"
+    }
+  ]
+}

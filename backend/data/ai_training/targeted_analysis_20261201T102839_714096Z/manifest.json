@@ -1,0 +1,4948 @@
+{
+  "signature": "f4a7f9d68063de10d0f8a05fecabc2222d4a2669906f1c1eff59c174a65aad6e",
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "analysis_epoch_utc": "2026-12-01T10:28:39.714075+00:00",
+  "families": [
+    {
+      "scenario_id": "targeted-0001",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 3274.8050718402014,
+        "association_verification": "not_assessed",
+        "object_a": 47807,
+        "object_b": 49414,
+        "object_a_name": "STARLINK-2388",
+        "object_b_name": "STARLINK-3146",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5472.005126029177,
+        "tca_utc": "2026-12-01T11:59:51.719201+00:00",
+        "miss_distance_km": 0.9479215152989396,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 65825
+        },
+        {
+          "norad_id": 53933
+        },
+        {
+          "norad_id": 55110
+        },
+        {
+          "norad_id": 52454
+        },
+        {
+          "norad_id": 66009
+        },
+        {
+          "norad_id": 100216
+        },
+        {
+          "norad_id": 61700
+        },
+        {
+          "norad_id": 100620
+        },
+        {
+          "norad_id": 56964
+        },
+        {
+          "norad_id": 52598
+        },
+        {
+          "norad_id": 66333
+        },
+        {
+          "norad_id": 64045
+        }
+      ],
+      "window_start_seconds": 1870,
+      "window_end_seconds": 6380,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0002",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14726.70624182673,
+        "association_verification": "not_assessed",
+        "object_a": 43023,
+        "object_b": 60020,
+        "object_a_name": "JILIN-1 05",
+        "object_b_name": "STARLINK-31883",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4346.121101210598,
+        "tca_utc": "2026-12-01T11:41:05.835176+00:00",
+        "miss_distance_km": 0.9525673345779421,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 63506
+        },
+        {
+          "norad_id": 54804
+        },
+        {
+          "norad_id": 66798
+        },
+        {
+          "norad_id": 66615
+        },
+        {
+          "norad_id": 61980
+        },
+        {
+          "norad_id": 68071
+        },
+        {
+          "norad_id": 67501
+        },
+        {
+          "norad_id": 59404
+        },
+        {
+          "norad_id": 57476
+        },
+        {
+          "norad_id": 66562
+        },
+        {
+          "norad_id": 59607
+        },
+        {
+          "norad_id": 58550
+        }
+      ],
+      "window_start_seconds": 740,
+      "window_end_seconds": 5250,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0003",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13841.529549891738,
+        "association_verification": "not_assessed",
+        "object_a": 44233,
+        "object_b": 66820,
+        "object_a_name": "RISAT-2B",
+        "object_b_name": "KOMPSAT-7",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6107.606716044936,
+        "tca_utc": "2026-12-01T12:10:27.320791+00:00",
+        "miss_distance_km": 0.66101402594273,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2500,
+      "window_end_seconds": 7010,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0004",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13496.613094332954,
+        "association_verification": "not_assessed",
+        "object_a": 62650,
+        "object_b": 65683,
+        "object_a_name": "FLOCK 4G-34",
+        "object_b_name": "STARLINK-34886",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6081.169986958782,
+        "tca_utc": "2026-12-01T12:10:00.884062+00:00",
+        "miss_distance_km": 0.6372754608100957,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 69953
+        },
+        {
+          "norad_id": 69522
+        },
+        {
+          "norad_id": 100504
+        },
+        {
+          "norad_id": 64307
+        },
+        {
+          "norad_id": 52356
+        },
+        {
+          "norad_id": 67863
+        },
+        {
+          "norad_id": 57999
+        },
+        {
+          "norad_id": 55789
+        },
+        {
+          "norad_id": 52263
+        },
+        {
+          "norad_id": 55370
+        },
+        {
+          "norad_id": 66844
+        },
+        {
+          "norad_id": 55481
+        }
+      ],
+      "window_start_seconds": 2480,
+      "window_end_seconds": 6990,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0005",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 1298.3197841671586,
+        "association_verification": "not_assessed",
+        "object_a": 63651,
+        "object_b": 66512,
+        "object_a_name": "STARLINK-33705",
+        "object_b_name": "STARLINK-35366",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4283.166121208736,
+        "tca_utc": "2026-12-01T11:40:02.880196+00:00",
+        "miss_distance_km": 0.530603363611878,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 55332
+        },
+        {
+          "norad_id": 58491
+        },
+        {
+          "norad_id": 67598
+        },
+        {
+          "norad_id": 64864
+        },
+        {
+          "norad_id": 100046
+        },
+        {
+          "norad_id": 58107
+        },
+        {
+          "norad_id": 64671
+        },
+        {
+          "norad_id": 68337
+        },
+        {
+          "norad_id": 66927
+        },
+        {
+          "norad_id": 54795
+        },
+        {
+          "norad_id": 69266
+        },
+        {
+          "norad_id": 56457
+        }
+      ],
+      "window_start_seconds": 680,
+      "window_end_seconds": 5190,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0006",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14557.545205109473,
+        "association_verification": "not_assessed",
+        "object_a": 43711,
+        "object_b": 58932,
+        "object_a_name": "SHIYAN-6 01 (SY-6 01)",
+        "object_b_name": "STARLINK-31378",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3992.382123806263,
+        "tca_utc": "2026-12-01T11:35:12.096199+00:00",
+        "miss_distance_km": 0.6686503907855517,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 68816
+        },
+        {
+          "norad_id": 52602
+        },
+        {
+          "norad_id": 66353
+        },
+        {
+          "norad_id": 66818
+        },
+        {
+          "norad_id": 63697
+        },
+        {
+          "norad_id": 56748
+        },
+        {
+          "norad_id": 68623
+        },
+        {
+          "norad_id": 69206
+        },
+        {
+          "norad_id": 69745
+        },
+        {
+          "norad_id": 49424
+        },
+        {
+          "norad_id": 65750
+        },
+        {
+          "norad_id": 63285
+        }
+      ],
+      "window_start_seconds": 390,
+      "window_end_seconds": 4900,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0007",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9667.085985576146,
+        "association_verification": "not_assessed",
+        "object_a": 63970,
+        "object_b": 63984,
+        "object_a_name": "STARLINK-34084",
+        "object_b_name": "SCS-01 C",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5732.333988497163,
+        "tca_utc": "2026-12-01T12:04:12.048063+00:00",
+        "miss_distance_km": 0.3052680499829115,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 67211
+        },
+        {
+          "norad_id": 67976
+        },
+        {
+          "norad_id": 68896
+        },
+        {
+          "norad_id": 100277
+        },
+        {
+          "norad_id": 52879
+        },
+        {
+          "norad_id": 64211
+        },
+        {
+          "norad_id": 68775
+        },
+        {
+          "norad_id": 101488
+        },
+        {
+          "norad_id": 49143
+        },
+        {
+          "norad_id": 59473
+        },
+        {
+          "norad_id": 59463
+        },
+        {
+          "norad_id": 69309
+        }
+      ],
+      "window_start_seconds": 2130,
+      "window_end_seconds": 6640,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0008",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14394.733612249966,
+        "association_verification": "not_assessed",
+        "object_a": 59123,
+        "object_b": 62872,
+        "object_a_name": "LYNK TOWER 6",
+        "object_b_name": "STARLINK-32849",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5432.422824959405,
+        "tca_utc": "2026-12-01T11:59:12.136900+00:00",
+        "miss_distance_km": 0.8527860590078946,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 56353
+        },
+        {
+          "norad_id": 67963
+        },
+        {
+          "norad_id": 55467
+        },
+        {
+          "norad_id": 53489
+        },
+        {
+          "norad_id": 59531
+        },
+        {
+          "norad_id": 62854
+        },
+        {
+          "norad_id": 62202
+        },
+        {
+          "norad_id": 66254
+        },
+        {
+          "norad_id": 57068
+        },
+        {
+          "norad_id": 66876
+        },
+        {
+          "norad_id": 63926
+        },
+        {
+          "norad_id": 56698
+        }
+      ],
+      "window_start_seconds": 1830,
+      "window_end_seconds": 6340,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0009",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 4778.483451223432,
+        "association_verification": "not_assessed",
+        "object_a": 58721,
+        "object_b": 100056,
+        "object_a_name": "STARLINK-30972",
+        "object_b_name": "STARLINK-37650",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7354.2929961684495,
+        "tca_utc": "2026-12-01T12:31:14.007071+00:00",
+        "miss_distance_km": 0.37206517844748027,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 68229
+        },
+        {
+          "norad_id": 100318
+        },
+        {
+          "norad_id": 57182
+        },
+        {
+          "norad_id": 69231
+        },
+        {
+          "norad_id": 64863
+        },
+        {
+          "norad_id": 56345
+        },
+        {
+          "norad_id": 100554
+        },
+        {
+          "norad_id": 65179
+        },
+        {
+          "norad_id": 67328
+        },
+        {
+          "norad_id": 57063
+        },
+        {
+          "norad_id": 69717
+        },
+        {
+          "norad_id": 63872
+        }
+      ],
+      "window_start_seconds": 3750,
+      "window_end_seconds": 8260,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0010",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8693.714228897508,
+        "association_verification": "not_assessed",
+        "object_a": 56462,
+        "object_b": 62124,
+        "object_a_name": "STARLINK-6045",
+        "object_b_name": "STARLINK-32608",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8734.89070378659,
+        "tca_utc": "2026-12-01T12:54:14.604779+00:00",
+        "miss_distance_km": 0.872201884887189,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 57717
+        },
+        {
+          "norad_id": 61851
+        },
+        {
+          "norad_id": 57496
+        },
+        {
+          "norad_id": 56021
+        },
+        {
+          "norad_id": 66844
+        },
+        {
+          "norad_id": 56343
+        },
+        {
+          "norad_id": 66471
+        },
+        {
+          "norad_id": 53050
+        },
+        {
+          "norad_id": 53823
+        },
+        {
+          "norad_id": 69036
+        },
+        {
+          "norad_id": 65236
+        },
+        {
+          "norad_id": 100415
+        }
+      ],
+      "window_start_seconds": 5130,
+      "window_end_seconds": 9640,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0011",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8031.358208282237,
+        "association_verification": "not_assessed",
+        "object_a": 53088,
+        "object_b": 60464,
+        "object_a_name": "STARLINK-4333",
+        "object_b_name": "YAOGAN-43 01G",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3970.410682636263,
+        "tca_utc": "2026-12-01T11:34:50.124758+00:00",
+        "miss_distance_km": 0.694026293273889,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 63513
+        },
+        {
+          "norad_id": 55935
+        },
+        {
+          "norad_id": 58405
+        },
+        {
+          "norad_id": 56411
+        },
+        {
+          "norad_id": 68522
+        },
+        {
+          "norad_id": 54840
+        },
+        {
+          "norad_id": 59687
+        },
+        {
+          "norad_id": 59180
+        },
+        {
+          "norad_id": 66620
+        },
+        {
+          "norad_id": 68337
+        },
+        {
+          "norad_id": 62114
+        }
+      ],
+      "window_start_seconds": 370,
+      "window_end_seconds": 4880,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0012",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12863.898397814723,
+        "association_verification": "not_assessed",
+        "object_a": 59867,
+        "object_b": 64542,
+        "object_a_name": "STARLINK-31952",
+        "object_b_name": "T1DES 1 (DRAGOON 1)",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6046.060670525272,
+        "tca_utc": "2026-12-01T12:09:25.774746+00:00",
+        "miss_distance_km": 0.9572309594914286,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 68604
+        },
+        {
+          "norad_id": 65282
+        },
+        {
+          "norad_id": 64762
+        },
+        {
+          "norad_id": 52648
+        },
+        {
+          "norad_id": 64281
+        },
+        {
+          "norad_id": 69846
+        },
+        {
+          "norad_id": 53019
+        },
+        {
+          "norad_id": 64555
+        },
+        {
+          "norad_id": 54203
+        },
+        {
+          "norad_id": 100304
+        },
+        {
+          "norad_id": 55046
+        },
+        {
+          "norad_id": 52339
+        }
+      ],
+      "window_start_seconds": 2440,
+      "window_end_seconds": 6950,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0013",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 4754.666621853327,
+        "association_verification": "not_assessed",
+        "object_a": 64475,
+        "object_b": 69819,
+        "object_a_name": "STARLINK-34523",
+        "object_b_name": "STARLINK-37520",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8540.362647481787,
+        "tca_utc": "2026-12-01T12:51:00.076722+00:00",
+        "miss_distance_km": 0.8351751397558416,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4940,
+      "window_end_seconds": 9450,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0014",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8921.623496043097,
+        "association_verification": "not_assessed",
+        "object_a": 55410,
+        "object_b": 62660,
+        "object_a_name": "STARLINK-5633",
+        "object_b_name": "FLOCK 4G-6",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7798.4570202397235,
+        "tca_utc": "2026-12-01T12:38:38.171095+00:00",
+        "miss_distance_km": 0.9458638079103422,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4190,
+      "window_end_seconds": 8700,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0015",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8239.621062174945,
+        "association_verification": "not_assessed",
+        "object_a": 56295,
+        "object_b": 62505,
+        "object_a_name": "STARLINK-30083",
+        "object_b_name": "STARLINK-32725",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4619.432547004851,
+        "tca_utc": "2026-12-01T11:45:39.146622+00:00",
+        "miss_distance_km": 0.2789552398984176,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1010,
+      "window_end_seconds": 5520,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0016",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14651.63480505515,
+        "association_verification": "not_assessed",
+        "object_a": 53674,
+        "object_b": 62675,
+        "object_a_name": "STARLINK-4620",
+        "object_b_name": "FLOCK 4G-36",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6121.271696241772,
+        "tca_utc": "2026-12-01T12:10:40.985771+00:00",
+        "miss_distance_km": 0.3773880254312122,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2520,
+      "window_end_seconds": 7030,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0017",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11872.86296892094,
+        "association_verification": "not_assessed",
+        "object_a": 57196,
+        "object_b": 60600,
+        "object_a_name": "HORS 2",
+        "object_b_name": "STARLINK-31923",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4948.058121451067,
+        "tca_utc": "2026-12-01T11:51:07.772196+00:00",
+        "miss_distance_km": 0.9714525251768377,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1340,
+      "window_end_seconds": 5850,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0018",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12660.791459387718,
+        "association_verification": "not_assessed",
+        "object_a": 57334,
+        "object_b": 66847,
+        "object_a_name": "STARLINK-5589",
+        "object_b_name": "STARLINK-36061",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4462.689215077903,
+        "tca_utc": "2026-12-01T11:43:02.403290+00:00",
+        "miss_distance_km": 0.5386114111595043,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 860,
+      "window_end_seconds": 5370,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0019",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11666.717840350237,
+        "association_verification": "not_assessed",
+        "object_a": 56777,
+        "object_b": 68450,
+        "object_a_name": "STARLINK-5582",
+        "object_b_name": "IRIDE-MS1-EAGLET 2-13",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6858.317198188254,
+        "tca_utc": "2026-12-01T12:22:58.031273+00:00",
+        "miss_distance_km": 0.6632920686220021,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3250,
+      "window_end_seconds": 7760,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0020",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14662.013989379315,
+        "association_verification": "not_assessed",
+        "object_a": 60295,
+        "object_b": 62623,
+        "object_a_name": "STARLINK-32126",
+        "object_b_name": "OTTER",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8037.55238531174,
+        "tca_utc": "2026-12-01T12:42:37.266460+00:00",
+        "miss_distance_km": 0.7127640432761208,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4430,
+      "window_end_seconds": 8940,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0021",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7886.233669230181,
+        "association_verification": "not_assessed",
+        "object_a": 58232,
+        "object_b": 66960,
+        "object_a_name": "STARLINK-30880",
+        "object_b_name": "STARLINK-35879",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4542.510146846854,
+        "tca_utc": "2026-12-01T11:44:22.224222+00:00",
+        "miss_distance_km": 0.4212826473170964,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 940,
+      "window_end_seconds": 5450,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0022",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14449.480966338326,
+        "association_verification": "not_assessed",
+        "object_a": 55612,
+        "object_b": 31877,
+        "object_a_name": "STARLINK-5734",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 7734.565846237284,
+        "tca_utc": "2026-12-01T12:37:34.279921+00:00",
+        "miss_distance_km": 0.9205272459823538,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4130,
+      "window_end_seconds": 8640,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0023",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14789.978582035656,
+        "association_verification": "not_assessed",
+        "object_a": 45535,
+        "object_b": 46277,
+        "object_a_name": "STARLINK-1350",
+        "object_b_name": "NEMO-HD",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7863.371108404289,
+        "tca_utc": "2026-12-01T12:39:43.085183+00:00",
+        "miss_distance_km": 0.7453525853809774,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4260,
+      "window_end_seconds": 8770,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0024",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 632.1766218125396,
+        "association_verification": "not_assessed",
+        "object_a": 68612,
+        "object_b": 100200,
+        "object_a_name": "STARLINK-36386",
+        "object_b_name": "STARLINK-38196",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7940.880284403949,
+        "tca_utc": "2026-12-01T12:41:00.594359+00:00",
+        "miss_distance_km": 0.9596982897497172,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4340,
+      "window_end_seconds": 8850,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0025",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13111.388401174861,
+        "association_verification": "not_assessed",
+        "object_a": 53909,
+        "object_b": 58299,
+        "object_a_name": "STARLINK-4796",
+        "object_b_name": "AETHER-2",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6727.542689114672,
+        "tca_utc": "2026-12-01T12:20:47.256764+00:00",
+        "miss_distance_km": 2.897249261489996,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 63237
+        },
+        {
+          "norad_id": 68847
+        },
+        {
+          "norad_id": 69484
+        },
+        {
+          "norad_id": 67610
+        },
+        {
+          "norad_id": 65522
+        },
+        {
+          "norad_id": 66670
+        },
+        {
+          "norad_id": 66612
+        },
+        {
+          "norad_id": 66873
+        },
+        {
+          "norad_id": 67834
+        },
+        {
+          "norad_id": 54838
+        },
+        {
+          "norad_id": 67980
+        },
+        {
+          "norad_id": 67657
+        }
+      ],
+      "window_start_seconds": 3120,
+      "window_end_seconds": 7630,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0026",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14364.42265928257,
+        "association_verification": "not_assessed",
+        "object_a": 56756,
+        "object_b": 63430,
+        "object_a_name": "KONDOR-FKA NO. 1",
+        "object_b_name": "HULIANWANG JISHU SHIYAN 6C",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5741.426987773299,
+        "tca_utc": "2026-12-01T12:04:21.141063+00:00",
+        "miss_distance_km": 2.5608429146470626,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 68831
+        },
+        {
+          "norad_id": 67749
+        },
+        {
+          "norad_id": 62336
+        },
+        {
+          "norad_id": 61618
+        },
+        {
+          "norad_id": 55932
+        },
+        {
+          "norad_id": 55927
+        },
+        {
+          "norad_id": 53130
+        },
+        {
+          "norad_id": 66566
+        },
+        {
+          "norad_id": 57970
+        },
+        {
+          "norad_id": 62045
+        },
+        {
+          "norad_id": 100303
+        },
+        {
+          "norad_id": 61525
+        }
+      ],
+      "window_start_seconds": 2140,
+      "window_end_seconds": 6650,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0027",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 1671.7141722739573,
+        "association_verification": "not_assessed",
+        "object_a": 55425,
+        "object_b": 67007,
+        "object_a_name": "STARLINK-5615",
+        "object_b_name": "STARLINK-36123",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4532.584663427341,
+        "tca_utc": "2026-12-01T11:44:12.298738+00:00",
+        "miss_distance_km": 2.304262509039007,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 55054
+        },
+        {
+          "norad_id": 68029
+        },
+        {
+          "norad_id": 53474
+        },
+        {
+          "norad_id": 100223
+        },
+        {
+          "norad_id": 66284
+        },
+        {
+          "norad_id": 68816
+        },
+        {
+          "norad_id": 57070
+        },
+        {
+          "norad_id": 68288
+        },
+        {
+          "norad_id": 100101
+        },
+        {
+          "norad_id": 64614
+        },
+        {
+          "norad_id": 68456
+        },
+        {
+          "norad_id": 65593
+        }
+      ],
+      "window_start_seconds": 930,
+      "window_end_seconds": 5440,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0028",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7250.243401165273,
+        "association_verification": "not_assessed",
+        "object_a": 57178,
+        "object_b": 66078,
+        "object_a_name": "CUBESX-HSE 3 (RS42S)",
+        "object_b_name": "STARLINK-35116",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4226.033464156193,
+        "tca_utc": "2026-12-01T11:39:05.747539+00:00",
+        "miss_distance_km": 2.0826200381661266,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 64229
+        },
+        {
+          "norad_id": 58865
+        },
+        {
+          "norad_id": 63957
+        },
+        {
+          "norad_id": 61626
+        },
+        {
+          "norad_id": 67912
+        },
+        {
+          "norad_id": 63217
+        },
+        {
+          "norad_id": 56414
+        }
+      ],
+      "window_start_seconds": 620,
+      "window_end_seconds": 5130,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0029",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14675.13475883679,
+        "association_verification": "not_assessed",
+        "object_a": 67681,
+        "object_b": 68602,
+        "object_a_name": "COSMOS 2607",
+        "object_b_name": "STARLINK-37135",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4827.611559216861,
+        "tca_utc": "2026-12-01T11:49:07.325634+00:00",
+        "miss_distance_km": 2.6350706235855514,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 54801
+        },
+        {
+          "norad_id": 64439
+        },
+        {
+          "norad_id": 66472
+        },
+        {
+          "norad_id": 63592
+        },
+        {
+          "norad_id": 54182
+        },
+        {
+          "norad_id": 67495
+        },
+        {
+          "norad_id": 68719
+        },
+        {
+          "norad_id": 66025
+        },
+        {
+          "norad_id": 66890
+        },
+        {
+          "norad_id": 67193
+        },
+        {
+          "norad_id": 56329
+        },
+        {
+          "norad_id": 57145
+        }
+      ],
+      "window_start_seconds": 1220,
+      "window_end_seconds": 5730,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0030",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14324.80656815265,
+        "association_verification": "not_assessed",
+        "object_a": 58703,
+        "object_b": 66600,
+        "object_a_name": "TIANMU-1 18",
+        "object_b_name": "STARLINK-35980",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8715.099215167746,
+        "tca_utc": "2026-12-01T12:53:54.813290+00:00",
+        "miss_distance_km": 1.9529320723253152,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 59187
+        },
+        {
+          "norad_id": 64253
+        },
+        {
+          "norad_id": 56843
+        },
+        {
+          "norad_id": 62475
+        },
+        {
+          "norad_id": 67905
+        },
+        {
+          "norad_id": 57192
+        },
+        {
+          "norad_id": 63766
+        },
+        {
+          "norad_id": 57735
+        },
+        {
+          "norad_id": 67264
+        },
+        {
+          "norad_id": 58061
+        },
+        {
+          "norad_id": 63995
+        },
+        {
+          "norad_id": 41772
+        }
+      ],
+      "window_start_seconds": 5110,
+      "window_end_seconds": 9620,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0031",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 7053.5489139753345,
+        "association_verification": "not_assessed",
+        "object_a": 61894,
+        "object_b": 33655,
+        "object_a_name": "2024-205A",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 8674.589713301286,
+        "tca_utc": "2026-12-01T12:53:14.303788+00:00",
+        "miss_distance_km": 2.4153613394571787,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 66734
+        },
+        {
+          "norad_id": 57172
+        },
+        {
+          "norad_id": 63235
+        },
+        {
+          "norad_id": 43172
+        },
+        {
+          "norad_id": 42986
+        },
+        {
+          "norad_id": 68506
+        },
+        {
+          "norad_id": 57604
+        },
+        {
+          "norad_id": 66768
+        },
+        {
+          "norad_id": 55936
+        },
+        {
+          "norad_id": 56030
+        },
+        {
+          "norad_id": 56692
+        },
+        {
+          "norad_id": 67058
+        }
+      ],
+      "window_start_seconds": 5070,
+      "window_end_seconds": 9580,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0032",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12673.914125792273,
+        "association_verification": "not_assessed",
+        "object_a": 66807,
+        "object_b": 67196,
+        "object_a_name": "STARLINK-36000",
+        "object_b_name": "STARLINK-36239",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6933.08363758377,
+        "tca_utc": "2026-12-01T12:24:12.797713+00:00",
+        "miss_distance_km": 2.2523420362900213,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 64353
+        },
+        {
+          "norad_id": 67005
+        },
+        {
+          "norad_id": 60296
+        },
+        {
+          "norad_id": 67737
+        },
+        {
+          "norad_id": 69009
+        },
+        {
+          "norad_id": 64416
+        },
+        {
+          "norad_id": 66702
+        },
+        {
+          "norad_id": 68324
+        },
+        {
+          "norad_id": 53575
+        },
+        {
+          "norad_id": 65637
+        },
+        {
+          "norad_id": 48405
+        },
+        {
+          "norad_id": 52463
+        }
+      ],
+      "window_start_seconds": 3330,
+      "window_end_seconds": 7840,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0033",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13291.81778987965,
+        "association_verification": "not_assessed",
+        "object_a": 43784,
+        "object_b": 62424,
+        "object_a_name": "SNUGLITE",
+        "object_b_name": "STARLINK-32638",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3998.805313831502,
+        "tca_utc": "2026-12-01T11:35:18.519389+00:00",
+        "miss_distance_km": 1.3348464128784667,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 56031
+        },
+        {
+          "norad_id": 68674
+        },
+        {
+          "norad_id": 100318
+        },
+        {
+          "norad_id": 52133
+        },
+        {
+          "norad_id": 69977
+        },
+        {
+          "norad_id": 65401
+        },
+        {
+          "norad_id": 64212
+        },
+        {
+          "norad_id": 68365
+        },
+        {
+          "norad_id": 61787
+        },
+        {
+          "norad_id": 66749
+        },
+        {
+          "norad_id": 63657
+        },
+        {
+          "norad_id": 55386
+        }
+      ],
+      "window_start_seconds": 390,
+      "window_end_seconds": 4900,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0034",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12068.132070636944,
+        "association_verification": "not_assessed",
+        "object_a": 46913,
+        "object_b": 63936,
+        "object_a_name": "R2",
+        "object_b_name": "STARLINK-34027",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8040.880529733875,
+        "tca_utc": "2026-12-01T12:42:40.594605+00:00",
+        "miss_distance_km": 2.619114869091681,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 58403
+        },
+        {
+          "norad_id": 63405
+        },
+        {
+          "norad_id": 55365
+        },
+        {
+          "norad_id": 57349
+        },
+        {
+          "norad_id": 56882
+        },
+        {
+          "norad_id": 49264
+        },
+        {
+          "norad_id": 67306
+        },
+        {
+          "norad_id": 100041
+        },
+        {
+          "norad_id": 63022
+        },
+        {
+          "norad_id": 100486
+        },
+        {
+          "norad_id": 53128
+        },
+        {
+          "norad_id": 100516
+        }
+      ],
+      "window_start_seconds": 4440,
+      "window_end_seconds": 8950,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0035",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 11713.80321172551,
+        "association_verification": "not_assessed",
+        "object_a": 52792,
+        "object_b": 29927,
+        "object_a_name": "GEESAT-1 08",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5732.042623808765,
+        "tca_utc": "2026-12-01T12:04:11.756699+00:00",
+        "miss_distance_km": 1.2653433519447297,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 69767
+        }
+      ],
+      "window_start_seconds": 2130,
+      "window_end_seconds": 6640,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0036",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14573.70350977893,
+        "association_verification": "not_assessed",
+        "object_a": 47505,
+        "object_b": 69244,
+        "object_a_name": "HAWK-2A",
+        "object_b_name": "STARLINK-37757",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7318.6091887751445,
+        "tca_utc": "2026-12-01T12:30:38.323264+00:00",
+        "miss_distance_km": 2.345450886514077,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 66202
+        },
+        {
+          "norad_id": 53871
+        },
+        {
+          "norad_id": 65183
+        },
+        {
+          "norad_id": 56844
+        },
+        {
+          "norad_id": 58539
+        },
+        {
+          "norad_id": 53591
+        },
+        {
+          "norad_id": 67656
+        },
+        {
+          "norad_id": 57854
+        },
+        {
+          "norad_id": 65808
+        },
+        {
+          "norad_id": 64953
+        },
+        {
+          "norad_id": 55982
+        },
+        {
+          "norad_id": 64862
+        }
+      ],
+      "window_start_seconds": 3710,
+      "window_end_seconds": 8220,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0037",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14531.608200275505,
+        "association_verification": "not_assessed",
+        "object_a": 65676,
+        "object_b": 67985,
+        "object_a_name": "STARLINK-35189",
+        "object_b_name": "STARLINK-36802",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3621.1942281037204,
+        "tca_utc": "2026-12-01T11:29:00.908303+00:00",
+        "miss_distance_km": 2.9972494232616755,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 20,
+      "window_end_seconds": 4530,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0038",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11568.145522369237,
+        "association_verification": "not_assessed",
+        "object_a": 57333,
+        "object_b": 67094,
+        "object_a_name": "STARLINK-5585",
+        "object_b_name": "STARLINK-36202",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7198.761165658821,
+        "tca_utc": "2026-12-01T12:28:38.475241+00:00",
+        "miss_distance_km": 1.7908782706200481,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3590,
+      "window_end_seconds": 8100,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0039",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7888.133711108956,
+        "association_verification": "not_assessed",
+        "object_a": 52129,
+        "object_b": 64104,
+        "object_a_name": "STARLINK-3661",
+        "object_b_name": "STARLINK-34176",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4326.538035930682,
+        "tca_utc": "2026-12-01T11:40:46.252111+00:00",
+        "miss_distance_km": 2.7452303810782905,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 720,
+      "window_end_seconds": 5230,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0040",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8085.285587490082,
+        "association_verification": "not_assessed",
+        "object_a": 58380,
+        "object_b": 60469,
+        "object_a_name": "STARLINK-30915",
+        "object_b_name": "WARATAH SEED-1",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7003.327184018038,
+        "tca_utc": "2026-12-01T12:25:23.041259+00:00",
+        "miss_distance_km": 2.1514024709169424,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3400,
+      "window_end_seconds": 7910,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0041",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14516.92676541553,
+        "association_verification": "not_assessed",
+        "object_a": 65127,
+        "object_b": 67380,
+        "object_a_name": "GEESAT-4 09",
+        "object_b_name": "AETHER-9",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4554.365340843766,
+        "tca_utc": "2026-12-01T11:44:34.079416+00:00",
+        "miss_distance_km": 1.793123330820807,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 950,
+      "window_end_seconds": 5460,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0042",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14379.452722097265,
+        "association_verification": "not_assessed",
+        "object_a": 61230,
+        "object_b": 65882,
+        "object_a_name": "2024-173D",
+        "object_b_name": "STARLINK-35270",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7375.897436446056,
+        "tca_utc": "2026-12-01T12:31:35.611511+00:00",
+        "miss_distance_km": 1.944652127542512,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3770,
+      "window_end_seconds": 8280,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0043",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 5517.4596852159375,
+        "association_verification": "not_assessed",
+        "object_a": 62661,
+        "object_b": 68298,
+        "object_a_name": "FLOCK 4G-2",
+        "object_b_name": "STARLINK-36355",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6632.065816474555,
+        "tca_utc": "2026-12-01T12:19:11.779891+00:00",
+        "miss_distance_km": 1.6957405176627427,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3030,
+      "window_end_seconds": 7540,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0044",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8650.205429649592,
+        "association_verification": "not_assessed",
+        "object_a": 63293,
+        "object_b": 66719,
+        "object_a_name": "2025-055C",
+        "object_b_name": "FLOCK 4H-16",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8207.932988786877,
+        "tca_utc": "2026-12-01T12:45:27.647064+00:00",
+        "miss_distance_km": 2.2289311286273548,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4600,
+      "window_end_seconds": 9110,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0045",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14022.550065275027,
+        "association_verification": "not_assessed",
+        "object_a": 61895,
+        "object_b": 66942,
+        "object_a_name": "2024-205B",
+        "object_b_name": "STARLINK-36100",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8707.926442645576,
+        "tca_utc": "2026-12-01T12:53:47.640518+00:00",
+        "miss_distance_km": 2.4009516076033797,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5100,
+      "window_end_seconds": 9610,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0046",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14145.748469588814,
+        "association_verification": "not_assessed",
+        "object_a": 59136,
+        "object_b": 59497,
+        "object_a_name": "VSP RF C1",
+        "object_b_name": "STARLINK-31720",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5042.96589335531,
+        "tca_utc": "2026-12-01T11:52:42.679968+00:00",
+        "miss_distance_km": 1.0716012725004225,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1440,
+      "window_end_seconds": 5950,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0047",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14861.910109760327,
+        "association_verification": "not_assessed",
+        "object_a": 43077,
+        "object_b": 30707,
+        "object_a_name": "IRIDIUM 141",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 7113.497326638961,
+        "tca_utc": "2026-12-01T12:27:13.211402+00:00",
+        "miss_distance_km": 1.9345968444528108,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3510,
+      "window_end_seconds": 8020,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0048",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 3916.2097948365845,
+        "association_verification": "not_assessed",
+        "object_a": 69350,
+        "object_b": 30082,
+        "object_a_name": "STARLINK-37779",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 8149.74164871232,
+        "tca_utc": "2026-12-01T12:44:29.455724+00:00",
+        "miss_distance_km": 2.9208991021705195,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4540,
+      "window_end_seconds": 9050,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0049",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14715.49111518442,
+        "association_verification": "not_assessed",
+        "object_a": 65571,
+        "object_b": 29922,
+        "object_a_name": "PRAETORIAN SDA_608",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5318.492803684342,
+        "tca_utc": "2026-12-01T11:57:18.206879+00:00",
+        "miss_distance_km": 3.6978704645539207,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 30012
+        }
+      ],
+      "window_start_seconds": 1710,
+      "window_end_seconds": 6220,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0050",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14822.218519682487,
+        "association_verification": "not_assessed",
+        "object_a": 61712,
+        "object_b": 33679,
+        "object_a_name": "STARLINK-32343",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 6796.711272775221,
+        "tca_utc": "2026-12-01T12:21:56.425348+00:00",
+        "miss_distance_km": 4.59588580754137,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 66323
+        },
+        {
+          "norad_id": 57918
+        },
+        {
+          "norad_id": 66450
+        },
+        {
+          "norad_id": 69978
+        },
+        {
+          "norad_id": 55477
+        },
+        {
+          "norad_id": 62286
+        },
+        {
+          "norad_id": 59494
+        },
+        {
+          "norad_id": 51859
+        },
+        {
+          "norad_id": 53046
+        },
+        {
+          "norad_id": 53835
+        },
+        {
+          "norad_id": 63932
+        },
+        {
+          "norad_id": 101493
+        }
+      ],
+      "window_start_seconds": 3190,
+      "window_end_seconds": 7700,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0051",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14711.367923174757,
+        "association_verification": "not_assessed",
+        "object_a": 64921,
+        "object_b": 69713,
+        "object_a_name": "STARLINK-34699",
+        "object_b_name": "STARLINK-38020",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3775.1992586388046,
+        "tca_utc": "2026-12-01T11:31:34.913334+00:00",
+        "miss_distance_km": 4.301268042592823,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 100385
+        },
+        {
+          "norad_id": 66365
+        },
+        {
+          "norad_id": 63287
+        },
+        {
+          "norad_id": 67259
+        },
+        {
+          "norad_id": 67563
+        },
+        {
+          "norad_id": 63421
+        },
+        {
+          "norad_id": 54847
+        },
+        {
+          "norad_id": 64331
+        }
+      ],
+      "window_start_seconds": 170,
+      "window_end_seconds": 4680,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0052",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 3812.3215054083757,
+        "association_verification": "not_assessed",
+        "object_a": 49105,
+        "object_b": 49187,
+        "object_a_name": "ONEWEB-0319",
+        "object_b_name": "ONEWEB-0303",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3720.486618879732,
+        "tca_utc": "2026-12-01T11:30:40.200694+00:00",
+        "miss_distance_km": 4.0430687731105035,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 120,
+      "window_end_seconds": 4630,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0053",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 15111.046138452783,
+        "association_verification": "not_assessed",
+        "object_a": 55651,
+        "object_b": 66754,
+        "object_a_name": "STARLINK-5506",
+        "object_b_name": "ICEYE-X61",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7482.157767473545,
+        "tca_utc": "2026-12-01T12:33:21.871842+00:00",
+        "miss_distance_km": 3.440202602566948,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 66708
+        },
+        {
+          "norad_id": 100918
+        },
+        {
+          "norad_id": 60496
+        },
+        {
+          "norad_id": 42758
+        },
+        {
+          "norad_id": 100471
+        },
+        {
+          "norad_id": 57094
+        },
+        {
+          "norad_id": 59460
+        },
+        {
+          "norad_id": 57977
+        },
+        {
+          "norad_id": 55465
+        },
+        {
+          "norad_id": 55313
+        },
+        {
+          "norad_id": 67821
+        },
+        {
+          "norad_id": 43441
+        }
+      ],
+      "window_start_seconds": 3880,
+      "window_end_seconds": 8390,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0054",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14183.362768322975,
+        "association_verification": "not_assessed",
+        "object_a": 55431,
+        "object_b": 34128,
+        "object_a_name": "STARLINK-5643",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 4184.987504911292,
+        "tca_utc": "2026-12-01T11:38:24.701580+00:00",
+        "miss_distance_km": 4.247850368358072,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 66984
+        },
+        {
+          "norad_id": 68038
+        },
+        {
+          "norad_id": 59583
+        },
+        {
+          "norad_id": 59942
+        },
+        {
+          "norad_id": 58437
+        },
+        {
+          "norad_id": 65626
+        },
+        {
+          "norad_id": 64175
+        },
+        {
+          "norad_id": 55452
+        }
+      ],
+      "window_start_seconds": 580,
+      "window_end_seconds": 5090,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0055",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 13376.651330145622,
+        "association_verification": "not_assessed",
+        "object_a": 65138,
+        "object_b": 31435,
+        "object_a_name": "KUIPER-00099",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 6628.202296270459,
+        "tca_utc": "2026-12-01T12:19:07.916371+00:00",
+        "miss_distance_km": 4.672926048829291,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3020,
+      "window_end_seconds": 7530,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0056",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12710.040936009776,
+        "association_verification": "not_assessed",
+        "object_a": 56191,
+        "object_b": 67110,
+        "object_a_name": "HAWK-7A",
+        "object_b_name": "STARLINK-35781",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4562.010633310543,
+        "tca_utc": "2026-12-01T11:44:41.724708+00:00",
+        "miss_distance_km": 4.30006004210878,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 960,
+      "window_end_seconds": 5470,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0057",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 13304.74349467756,
+        "association_verification": "not_assessed",
+        "object_a": 26931,
+        "object_b": 22675,
+        "object_a_name": "PCSAT (NO-44)",
+        "object_b_name": "COSMOS 2251",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 6772.836122791,
+        "tca_utc": "2026-12-01T12:21:32.550198+00:00",
+        "miss_distance_km": 3.3536182046716347,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3170,
+      "window_end_seconds": 7680,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0058",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12870.34274336405,
+        "association_verification": "not_assessed",
+        "object_a": 63707,
+        "object_b": 68625,
+        "object_a_name": "STARLINK-33982",
+        "object_b_name": "STARLINK-37249",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4544.364067892869,
+        "tca_utc": "2026-12-01T11:44:24.078143+00:00",
+        "miss_distance_km": 4.78647534732215,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 940,
+      "window_end_seconds": 5450,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0059",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11931.565980501151,
+        "association_verification": "not_assessed",
+        "object_a": 53219,
+        "object_b": 64173,
+        "object_a_name": "STARLINK-4373",
+        "object_b_name": "STARLINK-34172",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4614.950979323815,
+        "tca_utc": "2026-12-01T11:45:34.665054+00:00",
+        "miss_distance_km": 3.934808805470202,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1010,
+      "window_end_seconds": 5520,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0060",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14602.386461003473,
+        "association_verification": "not_assessed",
+        "object_a": 63370,
+        "object_b": 31222,
+        "object_a_name": "STARLINK-33657",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 4719.219200389691,
+        "tca_utc": "2026-12-01T11:47:18.933275+00:00",
+        "miss_distance_km": 4.612569359968746,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1110,
+      "window_end_seconds": 5620,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0061",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 15005.072002691468,
+        "association_verification": "not_assessed",
+        "object_a": 64862,
+        "object_b": 67680,
+        "object_a_name": "STARLINK-34684",
+        "object_b_name": "COSMOS 2606",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8309.3887212127,
+        "tca_utc": "2026-12-01T12:47:09.102796+00:00",
+        "miss_distance_km": 3.634025936129905,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4700,
+      "window_end_seconds": 9210,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0062",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13764.198495526249,
+        "association_verification": "not_assessed",
+        "object_a": 65412,
+        "object_b": 68677,
+        "object_a_name": "STARLINK-34992",
+        "object_b_name": "STARLINK-36168",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3914.5818262078415,
+        "tca_utc": "2026-12-01T11:33:54.295901+00:00",
+        "miss_distance_km": 3.1869375932150734,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 310,
+      "window_end_seconds": 4820,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0063",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13433.956829971832,
+        "association_verification": "not_assessed",
+        "object_a": 49153,
+        "object_b": 53750,
+        "object_a_name": "STARLINK-3072",
+        "object_b_name": "STARLINK-4612",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5790.005481210682,
+        "tca_utc": "2026-12-01T12:05:09.719556+00:00",
+        "miss_distance_km": 3.227741231342858,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2190,
+      "window_end_seconds": 6700,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0064",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9907.230979448872,
+        "association_verification": "not_assessed",
+        "object_a": 65255,
+        "object_b": 66086,
+        "object_a_name": "STARLINK-34987",
+        "object_b_name": "STARLINK-35596",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7835.226276221368,
+        "tca_utc": "2026-12-01T12:39:14.940351+00:00",
+        "miss_distance_km": 4.7560865985858864,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4230,
+      "window_end_seconds": 8740,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0065",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 3434.157098611943,
+        "association_verification": "not_assessed",
+        "object_a": 52364,
+        "object_b": 59258,
+        "object_a_name": "STARLINK-3820",
+        "object_b_name": "STARLINK-31637",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4935.127847685111,
+        "tca_utc": "2026-12-01T11:50:54.841923+00:00",
+        "miss_distance_km": 3.517625445166725,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1330,
+      "window_end_seconds": 5840,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0066",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 1075.7840920463002,
+        "association_verification": "not_assessed",
+        "object_a": 58605,
+        "object_b": 62471,
+        "object_a_name": "STARLINK-31038",
+        "object_b_name": "STARLINK-11477 [DTC]",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4066.1137402922623,
+        "tca_utc": "2026-12-01T11:36:25.827815+00:00",
+        "miss_distance_km": 4.3049450001019975,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 460,
+      "window_end_seconds": 4970,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0067",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 11342.533774999649,
+        "association_verification": "not_assessed",
+        "object_a": 28369,
+        "object_b": 36676,
+        "object_a_name": "SAUDICOMSAT 1",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5117.880761745307,
+        "tca_utc": "2026-12-01T11:53:57.594837+00:00",
+        "miss_distance_km": 4.172013979859095,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1510,
+      "window_end_seconds": 6020,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0068",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14612.38449820594,
+        "association_verification": "not_assessed",
+        "object_a": 64883,
+        "object_b": 65515,
+        "object_a_name": "2025-155H",
+        "object_b_name": "STARLINK-35241",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5034.169429252721,
+        "tca_utc": "2026-12-01T11:52:33.883504+00:00",
+        "miss_distance_km": 4.736701321695255,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1430,
+      "window_end_seconds": 5940,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0069",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 3134.1245562326662,
+        "association_verification": "not_assessed",
+        "object_a": 41785,
+        "object_b": 35441,
+        "object_a_name": "ALSAT-1B",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 7545.1707392040935,
+        "tca_utc": "2026-12-01T12:34:24.884814+00:00",
+        "miss_distance_km": 4.718397377641014,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3940,
+      "window_end_seconds": 8450,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0070",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 15104.54937551906,
+        "association_verification": "not_assessed",
+        "object_a": 55644,
+        "object_b": 100896,
+        "object_a_name": "STARLINK-5502",
+        "object_b_name": "NUSAT-56 (E MALLADA)",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4703.93051693498,
+        "tca_utc": "2026-12-01T11:47:03.644592+00:00",
+        "miss_distance_km": 4.265693594595005,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1100,
+      "window_end_seconds": 5610,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0071",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13330.237974717105,
+        "association_verification": "not_assessed",
+        "object_a": 53986,
+        "object_b": 65457,
+        "object_a_name": "STARLINK-5119",
+        "object_b_name": "STARLINK-35076",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6437.161530690615,
+        "tca_utc": "2026-12-01T12:15:56.875606+00:00",
+        "miss_distance_km": 4.521853209908293,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2830,
+      "window_end_seconds": 7340,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0072",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11982.365660437164,
+        "association_verification": "not_assessed",
+        "object_a": 55399,
+        "object_b": 67050,
+        "object_a_name": "STARLINK-5276",
+        "object_b_name": "STARLINK-36078",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5756.4675733072245,
+        "tca_utc": "2026-12-01T12:04:36.181648+00:00",
+        "miss_distance_km": 3.7714537665960077,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2150,
+      "window_end_seconds": 6660,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0073",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9742.004750277914,
+        "association_verification": "not_assessed",
+        "object_a": 53537,
+        "object_b": 53913,
+        "object_a_name": "STARLINK-4120",
+        "object_b_name": "STARLINK-5053",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4898.560176554863,
+        "tca_utc": "2026-12-01T11:50:18.274252+00:00",
+        "miss_distance_km": 4.824982458232393,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 69985
+        },
+        {
+          "norad_id": 59121
+        },
+        {
+          "norad_id": 56697
+        },
+        {
+          "norad_id": 57363
+        },
+        {
+          "norad_id": 47376
+        },
+        {
+          "norad_id": 66846
+        },
+        {
+          "norad_id": 55336
+        },
+        {
+          "norad_id": 59521
+        },
+        {
+          "norad_id": 57742
+        },
+        {
+          "norad_id": 41914
+        },
+        {
+          "norad_id": 66697
+        },
+        {
+          "norad_id": 59540
+        }
+      ],
+      "window_start_seconds": 1290,
+      "window_end_seconds": 5800,
+      "screening_truncated": true,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0074",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14619.646001889898,
+        "association_verification": "not_assessed",
+        "object_a": 54095,
+        "object_b": 67666,
+        "object_a_name": "STARLINK-5193",
+        "object_b_name": "STARLINK-36365",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6537.757798997713,
+        "tca_utc": "2026-12-01T12:17:37.471874+00:00",
+        "miss_distance_km": 4.965162719228877,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 69742
+        },
+        {
+          "norad_id": 69715
+        },
+        {
+          "norad_id": 69309
+        },
+        {
+          "norad_id": 100252
+        },
+        {
+          "norad_id": 65183
+        },
+        {
+          "norad_id": 43770
+        },
+        {
+          "norad_id": 64713
+        },
+        {
+          "norad_id": 63147
+        },
+        {
+          "norad_id": 57094
+        },
+        {
+          "norad_id": 57446
+        },
+        {
+          "norad_id": 67675
+        },
+        {
+          "norad_id": 63815
+        }
+      ],
+      "window_start_seconds": 2930,
+      "window_end_seconds": 7440,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0075",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7866.354286808299,
+        "association_verification": "not_assessed",
+        "object_a": 55295,
+        "object_b": 56490,
+        "object_a_name": "STARLINK-5293",
+        "object_b_name": "STARLINK-5873",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4068.9715390821248,
+        "tca_utc": "2026-12-01T11:36:28.685614+00:00",
+        "miss_distance_km": 4.81114753160874,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 67843
+        },
+        {
+          "norad_id": 53830
+        },
+        {
+          "norad_id": 57854
+        },
+        {
+          "norad_id": 66119
+        },
+        {
+          "norad_id": 64209
+        },
+        {
+          "norad_id": 100257
+        },
+        {
+          "norad_id": 63287
+        },
+        {
+          "norad_id": 55368
+        },
+        {
+          "norad_id": 66331
+        },
+        {
+          "norad_id": 62209
+        },
+        {
+          "norad_id": 57871
+        }
+      ],
+      "window_start_seconds": 460,
+      "window_end_seconds": 4970,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0076",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 15059.687289844693,
+        "association_verification": "not_assessed",
+        "object_a": 66782,
+        "object_b": 35023,
+        "object_a_name": "LEMUR-2-FINNIAN",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 5292.0770031297725,
+        "tca_utc": "2026-12-01T11:56:51.791078+00:00",
+        "miss_distance_km": 4.832951459350616,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 101126
+        }
+      ],
+      "window_start_seconds": 1690,
+      "window_end_seconds": 6200,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0077",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7189.122738522755,
+        "association_verification": "not_assessed",
+        "object_a": 54087,
+        "object_b": 65860,
+        "object_a_name": "STARLINK-5184",
+        "object_b_name": "STARLINK-35303",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5488.195861573767,
+        "tca_utc": "2026-12-01T12:00:07.909937+00:00",
+        "miss_distance_km": 4.991487742593339,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 65285
+        },
+        {
+          "norad_id": 65807
+        },
+        {
+          "norad_id": 100159
+        },
+        {
+          "norad_id": 60147
+        },
+        {
+          "norad_id": 68337
+        },
+        {
+          "norad_id": 66976
+        },
+        {
+          "norad_id": 55934
+        },
+        {
+          "norad_id": 62200
+        },
+        {
+          "norad_id": 68238
+        },
+        {
+          "norad_id": 58604
+        },
+        {
+          "norad_id": 63364
+        },
+        {
+          "norad_id": 56003
+        }
+      ],
+      "window_start_seconds": 1880,
+      "window_end_seconds": 6390,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0078",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 5760.163626138803,
+        "association_verification": "not_assessed",
+        "object_a": 56776,
+        "object_b": 59029,
+        "object_a_name": "STARLINK-6274",
+        "object_b_name": "STARLINK-31224",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5393.262368862225,
+        "tca_utc": "2026-12-01T11:58:32.976444+00:00",
+        "miss_distance_km": 4.825123060897722,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [
+        {
+          "norad_id": 67052
+        },
+        {
+          "norad_id": 69993
+        },
+        {
+          "norad_id": 65284
+        },
+        {
+          "norad_id": 59854
+        },
+        {
+          "norad_id": 65042
+        },
+        {
+          "norad_id": 66255
+        },
+        {
+          "norad_id": 101225
+        },
+        {
+          "norad_id": 65395
+        },
+        {
+          "norad_id": 59004
+        },
+        {
+          "norad_id": 66780
+        },
+        {
+          "norad_id": 100393
+        },
+        {
+          "norad_id": 69962
+        }
+      ],
+      "window_start_seconds": 1790,
+      "window_end_seconds": 6300,
+      "screening_truncated": true,
+      "dataset_split": "development",
+      "maneuver": true
+    },
+    {
+      "scenario_id": "targeted-0079",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14762.532187210485,
+        "association_verification": "not_assessed",
+        "object_a": 58783,
+        "object_b": 69706,
+        "object_a_name": "STARLINK-31047",
+        "object_b_name": "STARLINK-37970",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5956.233851033333,
+        "tca_utc": "2026-12-01T12:07:55.947926+00:00",
+        "miss_distance_km": 4.844103436211316,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2350,
+      "window_end_seconds": 6860,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0080",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10157.234535717142,
+        "association_verification": "not_assessed",
+        "object_a": 64462,
+        "object_b": 69243,
+        "object_a_name": "STARLINK-34336",
+        "object_b_name": "STARLINK-37735",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8980.97045382884,
+        "tca_utc": "2026-12-01T12:58:20.684529+00:00",
+        "miss_distance_km": 4.966624480165447,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5380,
+      "window_end_seconds": 9890,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0081",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10420.984705795658,
+        "association_verification": "not_assessed",
+        "object_a": 63366,
+        "object_b": 69124,
+        "object_a_name": "STARLINK-33742",
+        "object_b_name": "STARLINK-37726",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3884.0855094690037,
+        "tca_utc": "2026-12-01T11:33:23.799584+00:00",
+        "miss_distance_km": 4.945377812228207,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 280,
+      "window_end_seconds": 4790,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0082",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 5546.474647079482,
+        "association_verification": "not_assessed",
+        "object_a": 58872,
+        "object_b": 33765,
+        "object_a_name": "STARLINK-31215",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 6720.599271036509,
+        "tca_utc": "2026-12-01T12:20:40.313346+00:00",
+        "miss_distance_km": 4.971739172774426,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3120,
+      "window_end_seconds": 7630,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0083",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10778.858581734436,
+        "association_verification": "not_assessed",
+        "object_a": 63029,
+        "object_b": 65282,
+        "object_a_name": "STARLINK-32798",
+        "object_b_name": "STARLINK-35021",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3704.3704054813415,
+        "tca_utc": "2026-12-01T11:30:24.084480+00:00",
+        "miss_distance_km": 4.853602314614974,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 100,
+      "window_end_seconds": 4610,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0084",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14463.439117011903,
+        "association_verification": "not_assessed",
+        "object_a": 52101,
+        "object_b": 68294,
+        "object_a_name": "STARLINK-3703",
+        "object_b_name": "STARLINK-37107",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8765.12648186895,
+        "tca_utc": "2026-12-01T12:54:44.840557+00:00",
+        "miss_distance_km": 4.93850450145258,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5160,
+      "window_end_seconds": 9670,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0085",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10311.069372525215,
+        "association_verification": "not_assessed",
+        "object_a": 55741,
+        "object_b": 67905,
+        "object_a_name": "STARLINK-5592",
+        "object_b_name": "STARLINK-36729",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7655.846458960419,
+        "tca_utc": "2026-12-01T12:36:15.560534+00:00",
+        "miss_distance_km": 4.88498223970805,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4050,
+      "window_end_seconds": 8560,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0086",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12714.20746232016,
+        "association_verification": "not_assessed",
+        "object_a": 48686,
+        "object_b": 67736,
+        "object_a_name": "STARLINK-2629",
+        "object_b_name": "STARLINK-36317",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8261.543076060898,
+        "tca_utc": "2026-12-01T12:46:21.257151+00:00",
+        "miss_distance_km": 4.924305138742602,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4660,
+      "window_end_seconds": 9170,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0087",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9323.87749183174,
+        "association_verification": "not_assessed",
+        "object_a": 53992,
+        "object_b": 68775,
+        "object_a_name": "STARLINK-5108",
+        "object_b_name": "STARLINK-37418",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5239.91401907141,
+        "tca_utc": "2026-12-01T11:55:59.628094+00:00",
+        "miss_distance_km": 4.912919140773686,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1630,
+      "window_end_seconds": 6140,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0088",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11780.528876210356,
+        "association_verification": "not_assessed",
+        "object_a": 55396,
+        "object_b": 67177,
+        "object_a_name": "STARLINK-5283",
+        "object_b_name": "STARLINK-35853",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5675.6870860354975,
+        "tca_utc": "2026-12-01T12:03:15.401161+00:00",
+        "miss_distance_km": 4.946803498996453,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2070,
+      "window_end_seconds": 6580,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0089",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9681.006093329945,
+        "association_verification": "not_assessed",
+        "object_a": 61729,
+        "object_b": 100149,
+        "object_a_name": "STARLINK-32442",
+        "object_b_name": "STARLINK-38100",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4716.696178554847,
+        "tca_utc": "2026-12-01T11:47:16.410254+00:00",
+        "miss_distance_km": 4.828155149868979,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1110,
+      "window_end_seconds": 5620,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0090",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10035.993859983273,
+        "association_verification": "not_assessed",
+        "object_a": 56326,
+        "object_b": 65336,
+        "object_a_name": "STARLINK-5980",
+        "object_b_name": "STARLINK-34835",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7392.597464790239,
+        "tca_utc": "2026-12-01T12:31:52.311540+00:00",
+        "miss_distance_km": 4.958625032331597,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3790,
+      "window_end_seconds": 8300,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0091",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14582.821512258735,
+        "association_verification": "not_assessed",
+        "object_a": 53479,
+        "object_b": 69509,
+        "object_a_name": "STARLINK-4436",
+        "object_b_name": "STARLINK-37341",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8559.765267734721,
+        "tca_utc": "2026-12-01T12:51:19.479343+00:00",
+        "miss_distance_km": 4.898363238105778,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4950,
+      "window_end_seconds": 9460,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0092",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 9564.296162920791,
+        "association_verification": "not_assessed",
+        "object_a": 40961,
+        "object_b": 68937,
+        "object_a_name": "JILIN-1",
+        "object_b_name": "KUIPER-00432",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5374.58877998779,
+        "tca_utc": "2026-12-01T11:58:14.302855+00:00",
+        "miss_distance_km": 4.986025833933088,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1770,
+      "window_end_seconds": 6280,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0093",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 8670.400899554066,
+        "association_verification": "not_assessed",
+        "object_a": 48435,
+        "object_b": 65465,
+        "object_a_name": "STARLINK-2633",
+        "object_b_name": "STARLINK-35169",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7294.499829267193,
+        "tca_utc": "2026-12-01T12:30:14.213904+00:00",
+        "miss_distance_km": 4.8474374051178675,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3690,
+      "window_end_seconds": 8200,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0094",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10509.523326548919,
+        "association_verification": "not_assessed",
+        "object_a": 55398,
+        "object_b": 58247,
+        "object_a_name": "STARLINK-5275",
+        "object_b_name": "STARLINK-30850",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5591.102283809593,
+        "tca_utc": "2026-12-01T12:01:50.816359+00:00",
+        "miss_distance_km": 4.934017522336469,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1990,
+      "window_end_seconds": 6500,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0095",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12692.364848731966,
+        "association_verification": "not_assessed",
+        "object_a": 64272,
+        "object_b": 65381,
+        "object_a_name": "STARLINK-34001",
+        "object_b_name": "STARLINK-35028",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3887.87875220564,
+        "tca_utc": "2026-12-01T11:33:27.592827+00:00",
+        "miss_distance_km": 4.972893505705837,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 280,
+      "window_end_seconds": 4790,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0096",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14758.866207114224,
+        "association_verification": "not_assessed",
+        "object_a": 68669,
+        "object_b": 100044,
+        "object_a_name": "STARLINK-37302",
+        "object_b_name": "STARLINK-37984",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4737.660888619936,
+        "tca_utc": "2026-12-01T11:47:37.374964+00:00",
+        "miss_distance_km": 4.909521900790656,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1130,
+      "window_end_seconds": 5640,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0097",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 5918.119686145839,
+        "association_verification": "not_assessed",
+        "object_a": 68101,
+        "object_b": 100300,
+        "object_a_name": "STARLINK-37022",
+        "object_b_name": "STARLINK-37874",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4305.735505088855,
+        "tca_utc": "2026-12-01T11:40:25.449580+00:00",
+        "miss_distance_km": 5.000118227869943,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 700,
+      "window_end_seconds": 5210,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0098",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14933.214978439595,
+        "association_verification": "not_assessed",
+        "object_a": 66661,
+        "object_b": 31057,
+        "object_a_name": "SNUGLITE-III",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 8205.478520057432,
+        "tca_utc": "2026-12-01T12:45:25.192595+00:00",
+        "miss_distance_km": 5.16682110655352,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4600,
+      "window_end_seconds": 9110,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0099",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11456.368685378646,
+        "association_verification": "not_assessed",
+        "object_a": 58542,
+        "object_b": 69224,
+        "object_a_name": "STARLINK-31030",
+        "object_b_name": "STARLINK-37725",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5687.743859474991,
+        "tca_utc": "2026-12-01T12:03:27.457934+00:00",
+        "miss_distance_km": 5.001079021185438,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2080,
+      "window_end_seconds": 6590,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0100",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7804.431227181695,
+        "association_verification": "not_assessed",
+        "object_a": 56010,
+        "object_b": 100513,
+        "object_a_name": "STARLINK-5968",
+        "object_b_name": "STARLINK-38393",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6621.783012781243,
+        "tca_utc": "2026-12-01T12:19:01.497088+00:00",
+        "miss_distance_km": 5.126806598550005,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3020,
+      "window_end_seconds": 7530,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0101",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14624.364910327247,
+        "association_verification": "not_assessed",
+        "object_a": 64933,
+        "object_b": 100629,
+        "object_a_name": "STARLINK-34737",
+        "object_b_name": "STARLINK-38327",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5066.135026606371,
+        "tca_utc": "2026-12-01T11:53:05.849102+00:00",
+        "miss_distance_km": 5.012787987112688,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1460,
+      "window_end_seconds": 5970,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0102",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14703.224707534862,
+        "association_verification": "not_assessed",
+        "object_a": 53140,
+        "object_b": 67539,
+        "object_a_name": "STARLINK-4170",
+        "object_b_name": "STARLINK-36573",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6564.510413542987,
+        "tca_utc": "2026-12-01T12:18:04.224489+00:00",
+        "miss_distance_km": 5.180853607083499,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2960,
+      "window_end_seconds": 7470,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0103",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14751.082309872198,
+        "association_verification": "not_assessed",
+        "object_a": 53049,
+        "object_b": 62862,
+        "object_a_name": "STARLINK-4345",
+        "object_b_name": "STARLINK-32864",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7060.566881559661,
+        "tca_utc": "2026-12-01T12:26:20.280957+00:00",
+        "miss_distance_km": 5.0419892972614555,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3460,
+      "window_end_seconds": 7970,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0104",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14675.429279972142,
+        "association_verification": "not_assessed",
+        "object_a": 54194,
+        "object_b": 61870,
+        "object_a_name": "STARLINK-5271",
+        "object_b_name": "PIESAT-2 B",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6976.189254694688,
+        "tca_utc": "2026-12-01T12:24:55.903330+00:00",
+        "miss_distance_km": 5.122108448623726,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3370,
+      "window_end_seconds": 7880,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0105",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14629.34263799385,
+        "association_verification": "not_assessed",
+        "object_a": 56225,
+        "object_b": 34884,
+        "object_a_name": "AAC-HSI-SAT1",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 7515.943078591131,
+        "tca_utc": "2026-12-01T12:33:55.657154+00:00",
+        "miss_distance_km": 5.137396022660218,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3910,
+      "window_end_seconds": 8420,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0106",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11671.21062023765,
+        "association_verification": "not_assessed",
+        "object_a": 55282,
+        "object_b": 61914,
+        "object_a_name": "STARLINK-5330",
+        "object_b_name": "STARLINK-32460",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7077.573493097686,
+        "tca_utc": "2026-12-01T12:26:37.287568+00:00",
+        "miss_distance_km": 5.0956768185343275,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3470,
+      "window_end_seconds": 7980,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0107",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14733.462671772448,
+        "association_verification": "not_assessed",
+        "object_a": 68340,
+        "object_b": 69212,
+        "object_a_name": "STARLINK-37185",
+        "object_b_name": "STARLINK-37713",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7882.718121544508,
+        "tca_utc": "2026-12-01T12:40:02.432197+00:00",
+        "miss_distance_km": 5.165046152540847,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4280,
+      "window_end_seconds": 8790,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0108",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 13059.25626855804,
+        "association_verification": "not_assessed",
+        "object_a": 43257,
+        "object_b": 30040,
+        "object_a_name": "IRIDIUM 150",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 8831.191153512451,
+        "tca_utc": "2026-12-01T12:55:50.905229+00:00",
+        "miss_distance_km": 5.192074568931673,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5230,
+      "window_end_seconds": 9740,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0109",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14740.143551775218,
+        "association_verification": "not_assessed",
+        "object_a": 69233,
+        "object_b": 69246,
+        "object_a_name": "STARLINK-37739",
+        "object_b_name": "STARLINK-35759",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6179.177695598392,
+        "tca_utc": "2026-12-01T12:11:38.891771+00:00",
+        "miss_distance_km": 5.02513936229676,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2570,
+      "window_end_seconds": 7080,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0110",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14696.323708105783,
+        "association_verification": "not_assessed",
+        "object_a": 65244,
+        "object_b": 65887,
+        "object_a_name": "STARLINK-34990",
+        "object_b_name": "STARLINK-35332",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6373.19670260034,
+        "tca_utc": "2026-12-01T12:14:52.910778+00:00",
+        "miss_distance_km": 5.080006391833887,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2770,
+      "window_end_seconds": 7280,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0111",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 6175.374841930573,
+        "association_verification": "not_assessed",
+        "object_a": 63300,
+        "object_b": 34949,
+        "object_a_name": "KINEIS-4E",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 4679.698712560381,
+        "tca_utc": "2026-12-01T11:46:39.412788+00:00",
+        "miss_distance_km": 5.040631106873137,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1070,
+      "window_end_seconds": 5580,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0112",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14307.171446856379,
+        "association_verification": "not_assessed",
+        "object_a": 55395,
+        "object_b": 100526,
+        "object_a_name": "STARLINK-5274",
+        "object_b_name": "STARLINK-38275",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7038.035676458659,
+        "tca_utc": "2026-12-01T12:25:57.749751+00:00",
+        "miss_distance_km": 5.116014264033247,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3430,
+      "window_end_seconds": 7940,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0113",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14483.373830331435,
+        "association_verification": "not_assessed",
+        "object_a": 64174,
+        "object_b": 67696,
+        "object_a_name": "STARLINK-34202",
+        "object_b_name": "STARLINK-36401",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7216.723119503553,
+        "tca_utc": "2026-12-01T12:28:56.437195+00:00",
+        "miss_distance_km": 5.09418017767633,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3610,
+      "window_end_seconds": 8120,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0114",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 7464.998399828851,
+        "association_verification": "not_assessed",
+        "object_a": 51780,
+        "object_b": 35602,
+        "object_a_name": "STARLINK-3617",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 4618.193178982897,
+        "tca_utc": "2026-12-01T11:45:37.907254+00:00",
+        "miss_distance_km": 5.048029144621676,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1010,
+      "window_end_seconds": 5520,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0115",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12631.354415906762,
+        "association_verification": "not_assessed",
+        "object_a": 66355,
+        "object_b": 69696,
+        "object_a_name": "STARLINK-35861",
+        "object_b_name": "STARLINK-37959",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5565.265440139425,
+        "tca_utc": "2026-12-01T12:01:24.979515+00:00",
+        "miss_distance_km": 5.116368307010003,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1960,
+      "window_end_seconds": 6470,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0116",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12448.173743301613,
+        "association_verification": "not_assessed",
+        "object_a": 63091,
+        "object_b": 68023,
+        "object_a_name": "STARLINK-32925",
+        "object_b_name": "STARLINK-36871",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6924.278946926268,
+        "tca_utc": "2026-12-01T12:24:03.993022+00:00",
+        "miss_distance_km": 5.1636031415908095,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3320,
+      "window_end_seconds": 7830,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0117",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 7077.373509927212,
+        "association_verification": "not_assessed",
+        "object_a": 52369,
+        "object_b": 67716,
+        "object_a_name": "STARLINK-3841",
+        "object_b_name": "STARLINK-36715",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8170.145106472039,
+        "tca_utc": "2026-12-01T12:44:49.859181+00:00",
+        "miss_distance_km": 5.0409076207333365,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4570,
+      "window_end_seconds": 9080,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0118",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14484.262098620502,
+        "association_verification": "not_assessed",
+        "object_a": 57767,
+        "object_b": 30054,
+        "object_a_name": "WILDFIRE 2",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 8620.419803358162,
+        "tca_utc": "2026-12-01T12:52:20.133878+00:00",
+        "miss_distance_km": 5.016398377171967,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5020,
+      "window_end_seconds": 9530,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0119",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14433.689909719804,
+        "association_verification": "not_assessed",
+        "object_a": 53837,
+        "object_b": 100219,
+        "object_a_name": "STARLINK-4776",
+        "object_b_name": "STARLINK-38190",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8636.877946802813,
+        "tca_utc": "2026-12-01T12:52:36.592022+00:00",
+        "miss_distance_km": 5.110087161220262,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5030,
+      "window_end_seconds": 9540,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0120",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 12828.087304530574,
+        "association_verification": "not_assessed",
+        "object_a": 62570,
+        "object_b": 34856,
+        "object_a_name": "STARLINK-32764",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 5915.367437375708,
+        "tca_utc": "2026-12-01T12:07:15.081512+00:00",
+        "miss_distance_km": 5.0292922234143855,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2310,
+      "window_end_seconds": 6820,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0121",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 11243.595911893639,
+        "association_verification": "not_assessed",
+        "object_a": 65240,
+        "object_b": 65511,
+        "object_a_name": "STARLINK-34953",
+        "object_b_name": "STARLINK-35124",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8319.601101384967,
+        "tca_utc": "2026-12-01T12:47:19.315176+00:00",
+        "miss_distance_km": 5.5139275417336595,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4710,
+      "window_end_seconds": 9220,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0122",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 6000.974423686074,
+        "association_verification": "not_assessed",
+        "object_a": 67663,
+        "object_b": 100050,
+        "object_a_name": "STARLINK-36675",
+        "object_b_name": "STARLINK-37826",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4953.6734069715785,
+        "tca_utc": "2026-12-01T11:51:13.387482+00:00",
+        "miss_distance_km": 5.569633571559323,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1350,
+      "window_end_seconds": 5860,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0123",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 13423.625527937598,
+        "association_verification": "not_assessed",
+        "object_a": 47691,
+        "object_b": 31913,
+        "object_a_name": "YAOGAN-31 03A",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 7986.222241664805,
+        "tca_utc": "2026-12-01T12:41:45.936317+00:00",
+        "miss_distance_km": 5.941870348042994,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4380,
+      "window_end_seconds": 8890,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0124",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14715.385095537029,
+        "association_verification": "not_assessed",
+        "object_a": 57938,
+        "object_b": 100254,
+        "object_a_name": "STARLINK-30710",
+        "object_b_name": "STARLINK-38252",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 3988.89215588681,
+        "tca_utc": "2026-12-01T11:35:08.606231+00:00",
+        "miss_distance_km": 6.7613518528319805,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 380,
+      "window_end_seconds": 4890,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0125",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14723.331745726442,
+        "association_verification": "not_assessed",
+        "object_a": 53218,
+        "object_b": 57951,
+        "object_a_name": "STARLINK-4384",
+        "object_b_name": "STARLINK-30399",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8682.524566319626,
+        "tca_utc": "2026-12-01T12:53:22.238641+00:00",
+        "miss_distance_km": 5.2677490412942465,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5080,
+      "window_end_seconds": 9590,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0126",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10179.663860042076,
+        "association_verification": "not_assessed",
+        "object_a": 60345,
+        "object_b": 68748,
+        "object_a_name": "STARLINK-32075",
+        "object_b_name": "STARLINK-37325",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8520.508225478801,
+        "tca_utc": "2026-12-01T12:50:40.222300+00:00",
+        "miss_distance_km": 6.101479745377827,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4920,
+      "window_end_seconds": 9430,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0127",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14346.022259151874,
+        "association_verification": "not_assessed",
+        "object_a": 55368,
+        "object_b": 57194,
+        "object_a_name": "STARLINK-5625",
+        "object_b_name": "SITRO-AIS 7 (FARTUSHNIY)",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4155.482303505223,
+        "tca_utc": "2026-12-01T11:37:55.196379+00:00",
+        "miss_distance_km": 6.116913231127402,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 550,
+      "window_end_seconds": 5060,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0128",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12465.425217598131,
+        "association_verification": "not_assessed",
+        "object_a": 57891,
+        "object_b": 100635,
+        "object_a_name": "STARLINK-30465",
+        "object_b_name": "STARLINK-38413",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5738.64448578127,
+        "tca_utc": "2026-12-01T12:04:18.358561+00:00",
+        "miss_distance_km": 6.462486378364949,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2130,
+      "window_end_seconds": 6640,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0129",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13297.940905230405,
+        "association_verification": "not_assessed",
+        "object_a": 66075,
+        "object_b": 68684,
+        "object_a_name": "STARLINK-35131",
+        "object_b_name": "STARLINK-37287",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7960.957475569303,
+        "tca_utc": "2026-12-01T12:41:20.671551+00:00",
+        "miss_distance_km": 6.135164666726089,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4360,
+      "window_end_seconds": 8870,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0130",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14291.918213131243,
+        "association_verification": "not_assessed",
+        "object_a": 65525,
+        "object_b": 69449,
+        "object_a_name": "STARLINK-35057",
+        "object_b_name": "STARLINK-37643",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4706.061568855759,
+        "tca_utc": "2026-12-01T11:47:05.775644+00:00",
+        "miss_distance_km": 6.602316238946888,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1100,
+      "window_end_seconds": 5610,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0131",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12623.43575853192,
+        "association_verification": "not_assessed",
+        "object_a": 59578,
+        "object_b": 67003,
+        "object_a_name": "STARLINK-31685",
+        "object_b_name": "STARLINK-35660",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6648.902339745522,
+        "tca_utc": "2026-12-01T12:19:28.616415+00:00",
+        "miss_distance_km": 5.933763218405603,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3040,
+      "window_end_seconds": 7550,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0132",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13871.365724925021,
+        "association_verification": "not_assessed",
+        "object_a": 47126,
+        "object_b": 65662,
+        "object_a_name": "STARLINK-1812",
+        "object_b_name": "STARLINK-35176",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5977.260799102814,
+        "tca_utc": "2026-12-01T12:08:16.974874+00:00",
+        "miss_distance_km": 5.615098185920324,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2370,
+      "window_end_seconds": 6880,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0133",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14706.58267354867,
+        "association_verification": "not_assessed",
+        "object_a": 59265,
+        "object_b": 68227,
+        "object_a_name": "STARLINK-31646",
+        "object_b_name": "STARLINK-37083",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 4623.783866540989,
+        "tca_utc": "2026-12-01T11:45:43.497942+00:00",
+        "miss_distance_km": 6.1409744852507515,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1020,
+      "window_end_seconds": 5530,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0134",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13000.752443201643,
+        "association_verification": "not_assessed",
+        "object_a": 62828,
+        "object_b": 65285,
+        "object_a_name": "STARLINK-32727",
+        "object_b_name": "STARLINK-34995",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 6533.364518133919,
+        "tca_utc": "2026-12-01T12:17:33.078593+00:00",
+        "miss_distance_km": 5.2875921331007705,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2930,
+      "window_end_seconds": 7440,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0135",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 15069.186045478704,
+        "association_verification": "not_assessed",
+        "object_a": 63870,
+        "object_b": 47015,
+        "object_a_name": "STARLINK-33986",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5041.350962325187,
+        "tca_utc": "2026-12-01T11:52:41.065037+00:00",
+        "miss_distance_km": 6.9824024154751,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1440,
+      "window_end_seconds": 5950,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0136",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 13674.110626576025,
+        "association_verification": "not_assessed",
+        "object_a": 58836,
+        "object_b": 68623,
+        "object_a_name": "STARLINK-31251",
+        "object_b_name": "STARLINK-37284",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 7537.953911661463,
+        "tca_utc": "2026-12-01T12:34:17.667987+00:00",
+        "miss_distance_km": 5.4080127058440794,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3930,
+      "window_end_seconds": 8440,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0137",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 14147.692579229859,
+        "association_verification": "not_assessed",
+        "object_a": 55313,
+        "object_b": 67889,
+        "object_a_name": "STARLINK-5313",
+        "object_b_name": "STARLINK-36372",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8717.292526752894,
+        "tca_utc": "2026-12-01T12:53:57.006602+00:00",
+        "miss_distance_km": 6.860434349255488,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5110,
+      "window_end_seconds": 9620,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0138",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 2264.3055156254172,
+        "association_verification": "not_assessed",
+        "object_a": 65808,
+        "object_b": 30520,
+        "object_a_name": "STARLINK-34580",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 6900.749045134409,
+        "tca_utc": "2026-12-01T12:23:40.463120+00:00",
+        "miss_distance_km": 6.0110967680972065,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3300,
+      "window_end_seconds": 7810,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0139",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 5029.281105677226,
+        "association_verification": "not_assessed",
+        "object_a": 100995,
+        "object_b": 30868,
+        "object_a_name": "SDA-NG-T1TL-413",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5173.837005927946,
+        "tca_utc": "2026-12-01T11:54:53.551081+00:00",
+        "miss_distance_km": 5.523235429869136,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1570,
+      "window_end_seconds": 6080,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0140",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 10278.52390380846,
+        "association_verification": "not_assessed",
+        "object_a": 66096,
+        "object_b": 100247,
+        "object_a_name": "STARLINK-34386",
+        "object_b_name": "STARLINK-38246",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 5249.681175028946,
+        "tca_utc": "2026-12-01T11:56:09.395250+00:00",
+        "miss_distance_km": 6.880452782277728,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 1640,
+      "window_end_seconds": 6150,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0141",
+      "primary_encounter": {
+        "pair_type": "active_active",
+        "relative_speed_m_s": 12231.784003607827,
+        "association_verification": "not_assessed",
+        "object_a": 65886,
+        "object_b": 68310,
+        "object_a_name": "STARLINK-35413",
+        "object_b_name": "STARLINK-37148",
+        "counterpart_population": "active",
+        "debris_population": null,
+        "tca_seconds": 8797.753968034816,
+        "tca_utc": "2026-12-01T12:55:17.468043+00:00",
+        "miss_distance_km": 5.270329660708179,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 5190,
+      "window_end_seconds": 9700,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0142",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 5628.388447361602,
+        "association_verification": "not_assessed",
+        "object_a": 57191,
+        "object_b": 34752,
+        "object_a_name": "POLYTECH-UNIVERSE 3 (RS46S)",
+        "object_b_name": "COSMOS 2251 DEB",
+        "counterpart_population": "cosmos-2251-debris",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 7239.560270392316,
+        "tca_utc": "2026-12-01T12:29:19.274345+00:00",
+        "miss_distance_km": 6.204690259021276,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 3630,
+      "window_end_seconds": 8140,
+      "screening_truncated": false,
+      "dataset_split": "evaluation",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0143",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14786.508401236151,
+        "association_verification": "not_assessed",
+        "object_a": 43073,
+        "object_b": 30276,
+        "object_a_name": "IRIDIUM 130",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 5641.660137626298,
+        "tca_utc": "2026-12-01T12:02:41.374213+00:00",
+        "miss_distance_km": 5.277765234116569,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 2040,
+      "window_end_seconds": 6550,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    },
+    {
+      "scenario_id": "targeted-0144",
+      "primary_encounter": {
+        "pair_type": "active_debris",
+        "relative_speed_m_s": 14816.70210472236,
+        "association_verification": "not_assessed",
+        "object_a": 57833,
+        "object_b": 30572,
+        "object_a_name": "YAOGAN-40 01C",
+        "object_b_name": "FENGYUN 1C DEB",
+        "counterpart_population": "fengyun-1c-debris",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 7690.5042159731,
+        "tca_utc": "2026-12-01T12:36:50.218291+00:00",
+        "miss_distance_km": 6.493137810673144,
+        "review_status": "scorable"
+      },
+      "secondary_objects": [],
+      "window_start_seconds": 4090,
+      "window_end_seconds": 8600,
+      "screening_truncated": false,
+      "dataset_split": "development",
+      "maneuver": false
+    }
+  ],
+  "candidate_specs": [
+    [
+      "none",
+      0.0,
+      0,
+      "No burn"
+    ],
+    [
+      "prograde",
+      0.1,
+      20,
+      "prograde_0.1_20"
+    ],
+    [
+      "prograde",
+      0.1,
+      60,
+      "prograde_0.1_60"
+    ],
+    [
+      "prograde",
+      0.25,
+      20,
+      "prograde_0.25_20"
+    ],
+    [
+      "prograde",
+      0.25,
+      60,
+      "prograde_0.25_60"
+    ],
+    [
+      "prograde",
+      0.5,
+      20,
+      "prograde_0.5_20"
+    ],
+    [
+      "prograde",
+      0.5,
+      60,
+      "prograde_0.5_60"
+    ],
+    [
+      "prograde",
+      1.0,
+      20,
+      "prograde_1.0_20"
+    ],
+    [
+      "prograde",
+      1.0,
+      60,
+      "prograde_1.0_60"
+    ],
+    [
+      "prograde",
+      2.0,
+      20,
+      "prograde_2.0_20"
+    ],
+    [
+      "prograde",
+      2.0,
+      60,
+      "prograde_2.0_60"
+    ],
+    [
+      "retrograde",
+      0.1,
+      20,
+      "retrograde_0.1_20"
+    ],
+    [
+      "retrograde",
+      0.1,
+      60,
+      "retrograde_0.1_60"
+    ],
+    [
+      "retrograde",
+      0.25,
+      20,
+      "retrograde_0.25_20"
+    ],
+    [
+      "retrograde",
+      0.25,
+      60,
+      "retrograde_0.25_60"
+    ],
+    [
+      "retrograde",
+      0.5,
+      20,
+      "retrograde_0.5_20"
+    ],
+    [
+      "retrograde",
+      0.5,
+      60,
+      "retrograde_0.5_60"
+    ],
+    [
+      "retrograde",
+      1.0,
+      20,
+      "retrograde_1.0_20"
+    ],
+    [
+      "retrograde",
+      1.0,
+      60,
+      "retrograde_1.0_60"
+    ],
+    [
+      "retrograde",
+      2.0,
+      20,
+      "retrograde_2.0_20"
+    ],
+    [
+      "retrograde",
+      2.0,
+      60,
+      "retrograde_2.0_60"
+    ],
+    [
+      "radial_out",
+      0.1,
+      20,
+      "radial_out_0.1_20"
+    ],
+    [
+      "radial_out",
+      0.1,
+      60,
+      "radial_out_0.1_60"
+    ],
+    [
+      "radial_out",
+      0.25,
+      20,
+      "radial_out_0.25_20"
+    ],
+    [
+      "radial_out",
+      0.25,
+      60,
+      "radial_out_0.25_60"
+    ],
+    [
+      "radial_out",
+      0.5,
+      20,
+      "radial_out_0.5_20"
+    ],
+    [
+      "radial_out",
+      0.5,
+      60,
+      "radial_out_0.5_60"
+    ],
+    [
+      "radial_out",
+      1.0,
+      20,
+      "radial_out_1.0_20"
+    ],
+    [
+      "radial_out",
+      1.0,
+      60,
+      "radial_out_1.0_60"
+    ],
+    [
+      "radial_out",
+      2.0,
+      20,
+      "radial_out_2.0_20"
+    ],
+    [
+      "radial_out",
+      2.0,
+      60,
+      "radial_out_2.0_60"
+    ],
+    [
+      "radial_in",
+      0.1,
+      20,
+      "radial_in_0.1_20"
+    ],
+    [
+      "radial_in",
+      0.1,
+      60,
+      "radial_in_0.1_60"
+    ],
+    [
+      "radial_in",
+      0.25,
+      20,
+      "radial_in_0.25_20"
+    ],
+    [
+      "radial_in",
+      0.25,
+      60,
+      "radial_in_0.25_60"
+    ],
+    [
+      "radial_in",
+      0.5,
+      20,
+      "radial_in_0.5_20"
+    ],
+    [
+      "radial_in",
+      0.5,
+      60,
+      "radial_in_0.5_60"
+    ],
+    [
+      "radial_in",
+      1.0,
+      20,
+      "radial_in_1.0_20"
+    ],
+    [
+      "radial_in",
+      1.0,
+      60,
+      "radial_in_1.0_60"
+    ],
+    [
+      "radial_in",
+      2.0,
+      20,
+      "radial_in_2.0_20"
+    ],
+    [
+      "radial_in",
+      2.0,
+      60,
+      "radial_in_2.0_60"
+    ],
+    [
+      "normal_plus",
+      0.1,
+      20,
+      "normal_plus_0.1_20"
+    ],
+    [
+      "normal_plus",
+      0.1,
+      60,
+      "normal_plus_0.1_60"
+    ],
+    [
+      "normal_plus",
+      0.25,
+      20,
+      "normal_plus_0.25_20"
+    ],
+    [
+      "normal_plus",
+      0.25,
+      60,
+      "normal_plus_0.25_60"
+    ],
+    [
+      "normal_plus",
+      0.5,
+      20,
+      "normal_plus_0.5_20"
+    ],
+    [
+      "normal_plus",
+      0.5,
+      60,
+      "normal_plus_0.5_60"
+    ],
+    [
+      "normal_plus",
+      1.0,
+      20,
+      "normal_plus_1.0_20"
+    ],
+    [
+      "normal_plus",
+      1.0,
+      60,
+      "normal_plus_1.0_60"
+    ],
+    [
+      "normal_plus",
+      2.0,
+      20,
+      "normal_plus_2.0_20"
+    ],
+    [
+      "normal_plus",
+      2.0,
+      60,
+      "normal_plus_2.0_60"
+    ],
+    [
+      "normal_minus",
+      0.1,
+      20,
+      "normal_minus_0.1_20"
+    ],
+    [
+      "normal_minus",
+      0.1,
+      60,
+      "normal_minus_0.1_60"
+    ],
+    [
+      "normal_minus",
+      0.25,
+      20,
+      "normal_minus_0.25_20"
+    ],
+    [
+      "normal_minus",
+      0.25,
+      60,
+      "normal_minus_0.25_60"
+    ],
+    [
+      "normal_minus",
+      0.5,
+      20,
+      "normal_minus_0.5_20"
+    ],
+    [
+      "normal_minus",
+      0.5,
+      60,
+      "normal_minus_0.5_60"
+    ],
+    [
+      "normal_minus",
+      1.0,
+      20,
+      "normal_minus_1.0_20"
+    ],
+    [
+      "normal_minus",
+      1.0,
+      60,
+      "normal_minus_1.0_60"
+    ],
+    [
+      "normal_minus",
+      2.0,
+      20,
+      "normal_minus_2.0_20"
+    ],
+    [
+      "normal_minus",
+      2.0,
+      60,
+      "normal_minus_2.0_60"
+    ]
+  ],
+  "collision_probability": false,
+  "coverage": "Selected catalogue and retained neighbors only",
+  "evaluation": "Held-out primary objects from same snapshot"
+}

@@ -1,0 +1,58 @@
+{
+  "synthetic_test_only": true,
+  "real_catalogue_modified": false,
+  "original_result": {
+    "status": "OPTIMAL_RETAINED_SPACE",
+    "stop_reason": "SEARCH_COMPLETE",
+    "total_delta_v_m_s": 1.0,
+    "selection": {
+      "cluster-3": "plan-1",
+      "cluster-4": "plan-1"
+    },
+    "statistics": {
+      "nodes": 5,
+      "fixed_checks": 4,
+      "compatibility_checks": 1,
+      "cache_hits": 0,
+      "conflict_prunes": 0,
+      "cost_prunes": 16,
+      "unknown_branches": 0
+    }
+  },
+  "test_status": "CONFLICT_REPAIR_PASSED",
+  "affected_satellite": 64622,
+  "fixture_epoch_offset_seconds": 8343.400000000001,
+  "original_distance_km": 0.10000000203373906,
+  "rejected_alternatives": [
+    [
+      "cluster-3",
+      "plan-1"
+    ],
+    [
+      "cluster-3",
+      "plan-4"
+    ],
+    [
+      "cluster-3",
+      "plan-5"
+    ]
+  ],
+  "repaired_result": {
+    "status": "OPTIMAL_RETAINED_SPACE",
+    "stop_reason": "SEARCH_COMPLETE",
+    "total_delta_v_m_s": 1.0,
+    "selection": {
+      "cluster-3": "plan-2",
+      "cluster-4": "plan-1"
+    },
+    "statistics": {
+      "nodes": 5,
+      "fixed_checks": 4,
+      "compatibility_checks": 1,
+      "cache_hits": 0,
+      "conflict_prunes": 1,
+      "cost_prunes": 11,
+      "unknown_branches": 0
+    }
+  }
+}

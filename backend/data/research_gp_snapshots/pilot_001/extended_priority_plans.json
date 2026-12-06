@@ -1,0 +1,2646 @@
+{
+  "schema_version": "extended_priority_plans_v1",
+  "mode": "historical_real_input_hypothetical_planning",
+  "analysis_epoch_utc": "2026-11-29T22:14:57.688910+00:00",
+  "catalog_sha256": "15c4922f84a51669c5bab84f45d3156b92dd20db8eea8946a241e953a1a900c6",
+  "collision_probability_available": false,
+  "elapsed_seconds": 43.105157699999836,
+  "plans": [
+    {
+      "queue_position": 1,
+      "satellite_norad_id": 62261,
+      "satellite_name": "SENTINEL-1C",
+      "debris_norad_id": 34637,
+      "debris_name": "COSMOS 2251 DEB",
+      "priority_score": 65.9,
+      "priority_level": "MEDIUM",
+      "baseline_sgp4_miss_km": 0.16039220729804865,
+      "tca_seconds": 6026.055649675804,
+      "tca_utc": "2026-11-29T23:55:23.744560+00:00",
+      "status": "HYPOTHETICAL_CANDIDATE_SELECTED",
+      "selection_reason": "highest_ranked_historical_encounter",
+      "is_hypothetical": true,
+      "planning_authorized": false,
+      "safety_assessment": "NOT_DETERMINED",
+      "baseline_j2_miss_km": 0.12178951493908878,
+      "secondary_objects_discovered": 3,
+      "secondary_objects_retained": 3,
+      "secondary_screening_truncated": false,
+      "invalid_screening_samples": 0,
+      "candidate_counts": {
+        "initial": 289,
+        "cw_shortlist": 20,
+        "j2_verified": 5
+      },
+      "timing_seconds": {
+        "fixed_tca_screening": 0.15060999999968772,
+        "full_window_cw": 0.551069400000415,
+        "j2_verification": 0.2833565999999337
+      },
+      "best_candidate": {
+        "spec": [
+          "retrograde",
+          2.0,
+          45,
+          "retrograde_2mps_lead45m"
+        ],
+        "candidate_name": "retrograde_2mps_lead45m",
+        "direction": "retrograde",
+        "delta_v_m_s": 2.0,
+        "burn_lead_minutes": 45,
+        "primary_before_km": 0.12178951493908878,
+        "primary_after_km": 7.5477878549246835,
+        "primary_improvement_km": 7.425998339985595,
+        "geometric_utility": 5.425998339985595,
+        "eligible": true,
+        "primary_window_edge": false,
+        "new_secondary_crossings": [],
+        "secondary_pairs": [
+          {
+            "norad_id": 30885,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 20.422812101098245,
+            "after_km": 16.950728926405965,
+            "window_edge": false
+          },
+          {
+            "norad_id": 32458,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 48.99937969730948,
+            "after_km": 42.188650848128255,
+            "window_edge": false
+          },
+          {
+            "norad_id": 30301,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 50.23085376500741,
+            "after_km": 47.27394805544588,
+            "window_edge": false
+          }
+        ],
+        "burn_time_utc": "2026-11-29T23:10:23.744560+00:00"
+      },
+      "verified_candidates": [
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            45,
+            "retrograde_2mps_lead45m"
+          ],
+          "candidate_name": "retrograde_2mps_lead45m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 0.12178951493908878,
+          "primary_after_km": 7.5477878549246835,
+          "primary_improvement_km": 7.425998339985595,
+          "geometric_utility": 5.425998339985595,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 30885,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 20.422812101098245,
+              "after_km": 16.950728926405965,
+              "window_edge": false
+            },
+            {
+              "norad_id": 32458,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 48.99937969730948,
+              "after_km": 42.188650848128255,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30301,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 50.23085376500741,
+              "after_km": 47.27394805544588,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:10:23.744560+00:00"
+        },
+        {
+          "spec": [
+            "prograde",
+            2.0,
+            45,
+            "prograde_2mps_lead45m"
+          ],
+          "candidate_name": "prograde_2mps_lead45m",
+          "direction": "prograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 0.12178951493908878,
+          "primary_after_km": 7.541123748113765,
+          "primary_improvement_km": 7.419334233174677,
+          "geometric_utility": 5.419334233174677,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 30885,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 20.422812101098245,
+              "after_km": 26.065932922760336,
+              "window_edge": false
+            },
+            {
+              "norad_id": 32458,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 48.99937969730948,
+              "after_km": 56.02071580103453,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30301,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 50.23085376500741,
+              "after_km": 53.18965668978948,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:10:23.744560+00:00"
+        },
+        {
+          "spec": [
+            "prograde",
+            2.0,
+            60,
+            "prograde_2mps_lead60m"
+          ],
+          "candidate_name": "prograde_2mps_lead60m",
+          "direction": "prograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 0.12178951493908878,
+          "primary_after_km": 7.3309171552980565,
+          "primary_improvement_km": 7.209127640358968,
+          "geometric_utility": 5.209127640358968,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 30885,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 20.422812101098245,
+              "after_km": 26.27818100269827,
+              "window_edge": false
+            },
+            {
+              "norad_id": 32458,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 48.99937969730948,
+              "after_km": 65.89446683965642,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30301,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 50.23085376500741,
+              "after_km": 56.42669870593252,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:55:23.744560+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            60,
+            "retrograde_2mps_lead60m"
+          ],
+          "candidate_name": "retrograde_2mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 0.12178951493908878,
+          "primary_after_km": 7.27806350369911,
+          "primary_improvement_km": 7.156273988760022,
+          "geometric_utility": 5.156273988760022,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 30885,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 20.422812101098245,
+              "after_km": 20.681746009063698,
+              "window_edge": false
+            },
+            {
+              "norad_id": 32458,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 48.99937969730948,
+              "after_km": 32.12695871119443,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30301,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 50.23085376500741,
+              "after_km": 44.11687676898611,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:55:23.744560+00:00"
+        },
+        {
+          "spec": [
+            "none",
+            0.0,
+            0,
+            "No burn"
+          ],
+          "candidate_name": "No burn",
+          "direction": "none",
+          "delta_v_m_s": 0.0,
+          "burn_lead_minutes": 0,
+          "primary_before_km": 0.12178951493908878,
+          "primary_after_km": 0.12178951493908878,
+          "primary_improvement_km": 0.0,
+          "geometric_utility": 0.0,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 30885,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 20.422812101098245,
+              "after_km": 20.422812101098245,
+              "window_edge": false
+            },
+            {
+              "norad_id": 32458,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 48.99937969730948,
+              "after_km": 48.99937969730948,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30301,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 50.23085376500741,
+              "after_km": 50.23085376500741,
+              "window_edge": false
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 20.45410509999965
+    },
+    {
+      "queue_position": 2,
+      "satellite_norad_id": 47302,
+      "satellite_name": "YAOGAN-33 01",
+      "debris_norad_id": 29791,
+      "debris_name": "FENGYUN 1C DEB",
+      "priority_score": 53.04,
+      "priority_level": "MEDIUM",
+      "baseline_sgp4_miss_km": 0.45984539119849366,
+      "tca_seconds": 6139.32248456141,
+      "tca_utc": "2026-11-29T23:57:17.011395+00:00",
+      "status": "HYPOTHETICAL_CANDIDATE_SELECTED",
+      "selection_reason": "highest_ranked_historical_encounter",
+      "is_hypothetical": true,
+      "planning_authorized": false,
+      "safety_assessment": "NOT_DETERMINED",
+      "baseline_j2_miss_km": 0.504512494329771,
+      "secondary_objects_discovered": 9,
+      "secondary_objects_retained": 9,
+      "secondary_screening_truncated": false,
+      "invalid_screening_samples": 0,
+      "candidate_counts": {
+        "initial": 289,
+        "cw_shortlist": 20,
+        "j2_verified": 5
+      },
+      "timing_seconds": {
+        "fixed_tca_screening": 0.34371250000003783,
+        "full_window_cw": 1.0888630999997986,
+        "j2_verification": 0.36574520000067423
+      },
+      "best_candidate": {
+        "spec": [
+          "retrograde",
+          2.0,
+          60,
+          "retrograde_2mps_lead60m"
+        ],
+        "candidate_name": "retrograde_2mps_lead60m",
+        "direction": "retrograde",
+        "delta_v_m_s": 2.0,
+        "burn_lead_minutes": 60,
+        "primary_before_km": 0.504512494329771,
+        "primary_after_km": 9.118815249322914,
+        "primary_improvement_km": 8.614302754993144,
+        "geometric_utility": 6.614302754993144,
+        "eligible": true,
+        "primary_window_edge": false,
+        "new_secondary_crossings": [],
+        "secondary_pairs": [
+          {
+            "norad_id": 31201,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 7.574035093368599,
+            "after_km": 7.11301001793635,
+            "window_edge": false
+          },
+          {
+            "norad_id": 47027,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 9.772244533151381,
+            "after_km": 17.20539093822318,
+            "window_edge": false
+          },
+          {
+            "norad_id": 31903,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 13.92027195989544,
+            "after_km": 20.566118333321814,
+            "window_edge": false
+          },
+          {
+            "norad_id": 34136,
+            "name": "COSMOS 2251 DEB",
+            "before_km": 19.02351875085984,
+            "after_km": 21.006380178664863,
+            "window_edge": false
+          },
+          {
+            "norad_id": 56178,
+            "name": "IMECE",
+            "before_km": 24.94950046848494,
+            "after_km": 26.043263462166355,
+            "window_edge": false
+          },
+          {
+            "norad_id": 41786,
+            "name": "ALSAT-2B",
+            "before_km": 45.19721029673275,
+            "after_km": 37.6651726418486,
+            "window_edge": false
+          },
+          {
+            "norad_id": 31435,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 45.787944815200014,
+            "after_km": 17.615079631972403,
+            "window_edge": false
+          },
+          {
+            "norad_id": 30446,
+            "name": "FENGYUN 1C DEB",
+            "before_km": 47.66113773226322,
+            "after_km": 50.54323742064653,
+            "window_edge": false
+          },
+          {
+            "norad_id": 68206,
+            "name": "2026-052J",
+            "before_km": 49.25038709072225,
+            "after_km": 55.90574900266439,
+            "window_edge": false
+          }
+        ],
+        "burn_time_utc": "2026-11-29T22:57:17.011395+00:00"
+      },
+      "verified_candidates": [
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            60,
+            "retrograde_2mps_lead60m"
+          ],
+          "candidate_name": "retrograde_2mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 0.504512494329771,
+          "primary_after_km": 9.118815249322914,
+          "primary_improvement_km": 8.614302754993144,
+          "geometric_utility": 6.614302754993144,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 31201,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 7.574035093368599,
+              "after_km": 7.11301001793635,
+              "window_edge": false
+            },
+            {
+              "norad_id": 47027,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 9.772244533151381,
+              "after_km": 17.20539093822318,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31903,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 13.92027195989544,
+              "after_km": 20.566118333321814,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34136,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 19.02351875085984,
+              "after_km": 21.006380178664863,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56178,
+              "name": "IMECE",
+              "before_km": 24.94950046848494,
+              "after_km": 26.043263462166355,
+              "window_edge": false
+            },
+            {
+              "norad_id": 41786,
+              "name": "ALSAT-2B",
+              "before_km": 45.19721029673275,
+              "after_km": 37.6651726418486,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31435,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 45.787944815200014,
+              "after_km": 17.615079631972403,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30446,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 47.66113773226322,
+              "after_km": 50.54323742064653,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68206,
+              "name": "2026-052J",
+              "before_km": 49.25038709072225,
+              "after_km": 55.90574900266439,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:57:17.011395+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            45,
+            "retrograde_2mps_lead45m"
+          ],
+          "candidate_name": "retrograde_2mps_lead45m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 0.504512494329771,
+          "primary_after_km": 8.40380915378255,
+          "primary_improvement_km": 7.899296659452779,
+          "geometric_utility": 5.899296659452779,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 31201,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 7.574035093368599,
+              "after_km": 7.93022709176775,
+              "window_edge": false
+            },
+            {
+              "norad_id": 47027,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 9.772244533151381,
+              "after_km": 15.372736726282309,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31903,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 13.92027195989544,
+              "after_km": 18.13295599437778,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34136,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 19.02351875085984,
+              "after_km": 17.002112538786,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56178,
+              "name": "IMECE",
+              "before_km": 24.94950046848494,
+              "after_km": 17.647688729656473,
+              "window_edge": false
+            },
+            {
+              "norad_id": 41786,
+              "name": "ALSAT-2B",
+              "before_km": 45.19721029673275,
+              "after_km": 40.53941548231668,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31435,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 45.787944815200014,
+              "after_km": 21.711746528683026,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30446,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 47.66113773226322,
+              "after_km": 47.90736803669028,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68206,
+              "name": "2026-052J",
+              "before_km": 49.25038709072225,
+              "after_km": 54.0176204953893,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:12:17.011395+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            1.0,
+            60,
+            "retrograde_1mps_lead60m"
+          ],
+          "candidate_name": "retrograde_1mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 1.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 0.504512494329771,
+          "primary_after_km": 4.691643357012178,
+          "primary_improvement_km": 4.187130862682407,
+          "geometric_utility": 3.187130862682407,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 31201,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 7.574035093368599,
+              "after_km": 7.247911011301343,
+              "window_edge": false
+            },
+            {
+              "norad_id": 47027,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 9.772244533151381,
+              "after_km": 13.429970123066608,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31903,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 13.92027195989544,
+              "after_km": 16.962013436614658,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34136,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 19.02351875085984,
+              "after_km": 19.256281551920083,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56178,
+              "name": "IMECE",
+              "before_km": 24.94950046848494,
+              "after_km": 19.739848960645034,
+              "window_edge": false
+            },
+            {
+              "norad_id": 41786,
+              "name": "ALSAT-2B",
+              "before_km": 45.19721029673275,
+              "after_km": 41.429832086841806,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31435,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 45.787944815200014,
+              "after_km": 30.60529894106128,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30446,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 47.66113773226322,
+              "after_km": 49.06402557049989,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68206,
+              "name": "2026-052J",
+              "before_km": 49.25038709072225,
+              "after_km": 52.552284201549924,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:57:17.011395+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            30,
+            "retrograde_2mps_lead30m"
+          ],
+          "candidate_name": "retrograde_2mps_lead30m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 30,
+          "primary_before_km": 0.504512494329771,
+          "primary_after_km": 5.53063511205032,
+          "primary_improvement_km": 5.026122617720549,
+          "geometric_utility": 3.0261226177205494,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 31201,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 7.574035093368599,
+              "after_km": 7.574035093368599,
+              "window_edge": false
+            },
+            {
+              "norad_id": 47027,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 9.772244533151381,
+              "after_km": 11.99707421143961,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31903,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 13.92027195989544,
+              "after_km": 15.156898638984124,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34136,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 19.02351875085984,
+              "after_km": 14.886736891528072,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56178,
+              "name": "IMECE",
+              "before_km": 24.94950046848494,
+              "after_km": 14.773102860627318,
+              "window_edge": false
+            },
+            {
+              "norad_id": 41786,
+              "name": "ALSAT-2B",
+              "before_km": 45.19721029673275,
+              "after_km": 43.929067354723216,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31435,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 45.787944815200014,
+              "after_km": 32.19218903972237,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30446,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 47.66113773226322,
+              "after_km": 47.66113773226322,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68206,
+              "name": "2026-052J",
+              "before_km": 49.25038709072225,
+              "after_km": 50.86252218292082,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:27:17.011395+00:00"
+        },
+        {
+          "spec": [
+            "none",
+            0.0,
+            0,
+            "No burn"
+          ],
+          "candidate_name": "No burn",
+          "direction": "none",
+          "delta_v_m_s": 0.0,
+          "burn_lead_minutes": 0,
+          "primary_before_km": 0.504512494329771,
+          "primary_after_km": 0.504512494329771,
+          "primary_improvement_km": 0.0,
+          "geometric_utility": 0.0,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 31201,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 7.574035093368599,
+              "after_km": 7.574035093368599,
+              "window_edge": false
+            },
+            {
+              "norad_id": 47027,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 9.772244533151381,
+              "after_km": 9.772244533151381,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31903,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 13.92027195989544,
+              "after_km": 13.92027195989544,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34136,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 19.02351875085984,
+              "after_km": 19.02351875085984,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56178,
+              "name": "IMECE",
+              "before_km": 24.94950046848494,
+              "after_km": 24.94950046848494,
+              "window_edge": false
+            },
+            {
+              "norad_id": 41786,
+              "name": "ALSAT-2B",
+              "before_km": 45.19721029673275,
+              "after_km": 45.19721029673275,
+              "window_edge": false
+            },
+            {
+              "norad_id": 31435,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 45.787944815200014,
+              "after_km": 45.787944815200014,
+              "window_edge": false
+            },
+            {
+              "norad_id": 30446,
+              "name": "FENGYUN 1C DEB",
+              "before_km": 47.66113773226322,
+              "after_km": 47.66113773226322,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68206,
+              "name": "2026-052J",
+              "before_km": 49.25038709072225,
+              "after_km": 49.25038709072225,
+              "window_edge": false
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 5.8054878000002645
+    },
+    {
+      "queue_position": 3,
+      "satellite_norad_id": 55773,
+      "satellite_name": "STARLINK-5833",
+      "debris_norad_id": 31222,
+      "debris_name": "FENGYUN 1C DEB",
+      "priority_score": 46.32,
+      "priority_level": "MEDIUM",
+      "baseline_sgp4_miss_km": 0.7142676971240521,
+      "tca_seconds": 3968.1594260691395,
+      "tca_utc": "2026-11-29T23:21:05.848336+00:00",
+      "status": "HYPOTHETICAL_CANDIDATE_SELECTED",
+      "selection_reason": "highest_ranked_historical_encounter",
+      "is_hypothetical": true,
+      "planning_authorized": false,
+      "safety_assessment": "NOT_DETERMINED",
+      "baseline_j2_miss_km": 0.6565883426663627,
+      "secondary_objects_discovered": 32,
+      "secondary_objects_retained": 12,
+      "secondary_screening_truncated": true,
+      "invalid_screening_samples": 0,
+      "candidate_counts": {
+        "initial": 289,
+        "cw_shortlist": 20,
+        "j2_verified": 5
+      },
+      "timing_seconds": {
+        "fixed_tca_screening": 0.3525610999995479,
+        "full_window_cw": 1.3288903000002392,
+        "j2_verification": 0.4230376999994405
+      },
+      "best_candidate": {
+        "spec": [
+          "retrograde",
+          2.0,
+          45,
+          "retrograde_2mps_lead45m"
+        ],
+        "candidate_name": "retrograde_2mps_lead45m",
+        "direction": "retrograde",
+        "delta_v_m_s": 2.0,
+        "burn_lead_minutes": 45,
+        "primary_before_km": 0.6565883426663627,
+        "primary_after_km": 7.527729834522813,
+        "primary_improvement_km": 6.87114149185645,
+        "geometric_utility": 4.87114149185645,
+        "eligible": true,
+        "primary_window_edge": false,
+        "new_secondary_crossings": [],
+        "secondary_pairs": [
+          {
+            "norad_id": 63853,
+            "name": "STARLINK-34032",
+            "before_km": 7.084889380185492,
+            "after_km": 17.894240529580152,
+            "window_edge": false
+          },
+          {
+            "norad_id": 67700,
+            "name": "STARLINK-36712",
+            "before_km": 8.931068827373096,
+            "after_km": 8.931068827373096,
+            "window_edge": false
+          },
+          {
+            "norad_id": 67108,
+            "name": "STARLINK-36208",
+            "before_km": 10.853153161199403,
+            "after_km": 10.66594183920823,
+            "window_edge": false
+          },
+          {
+            "norad_id": 55051,
+            "name": "ION SCV-008",
+            "before_km": 11.409895521573953,
+            "after_km": 11.409895521573953,
+            "window_edge": false
+          },
+          {
+            "norad_id": 67623,
+            "name": "STARLINK-36600",
+            "before_km": 13.692364582359406,
+            "after_km": 16.735613643823207,
+            "window_edge": false
+          },
+          {
+            "norad_id": 67310,
+            "name": "STARLINK-36491",
+            "before_km": 15.574713224244977,
+            "after_km": 13.375547315159901,
+            "window_edge": false
+          },
+          {
+            "norad_id": 53684,
+            "name": "STARLINK-4624",
+            "before_km": 15.437372528884712,
+            "after_km": 15.437372528884712,
+            "window_edge": false
+          },
+          {
+            "norad_id": 57678,
+            "name": "STARLINK-30320",
+            "before_km": 17.88267352294123,
+            "after_km": 14.602563150918225,
+            "window_edge": false
+          },
+          {
+            "norad_id": 57784,
+            "name": "STARLINK-30388",
+            "before_km": 18.53200876931816,
+            "after_km": 19.289588430016593,
+            "window_edge": false
+          },
+          {
+            "norad_id": 68400,
+            "name": "STARLINK-36235",
+            "before_km": 20.115142302982484,
+            "after_km": 18.408971634662112,
+            "window_edge": false
+          },
+          {
+            "norad_id": 63680,
+            "name": "STARLINK-33887",
+            "before_km": 23.658407651426543,
+            "after_km": 23.658407651426543,
+            "window_edge": false
+          },
+          {
+            "norad_id": 55918,
+            "name": "STARLINK-5867",
+            "before_km": 24.273263019871642,
+            "after_km": 27.725840806307346,
+            "window_edge": false
+          }
+        ],
+        "burn_time_utc": "2026-11-29T22:36:05.848336+00:00"
+      },
+      "verified_candidates": [
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            45,
+            "retrograde_2mps_lead45m"
+          ],
+          "candidate_name": "retrograde_2mps_lead45m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 0.6565883426663627,
+          "primary_after_km": 7.527729834522813,
+          "primary_improvement_km": 6.87114149185645,
+          "geometric_utility": 4.87114149185645,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 63853,
+              "name": "STARLINK-34032",
+              "before_km": 7.084889380185492,
+              "after_km": 17.894240529580152,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67700,
+              "name": "STARLINK-36712",
+              "before_km": 8.931068827373096,
+              "after_km": 8.931068827373096,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67108,
+              "name": "STARLINK-36208",
+              "before_km": 10.853153161199403,
+              "after_km": 10.66594183920823,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55051,
+              "name": "ION SCV-008",
+              "before_km": 11.409895521573953,
+              "after_km": 11.409895521573953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67623,
+              "name": "STARLINK-36600",
+              "before_km": 13.692364582359406,
+              "after_km": 16.735613643823207,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67310,
+              "name": "STARLINK-36491",
+              "before_km": 15.574713224244977,
+              "after_km": 13.375547315159901,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53684,
+              "name": "STARLINK-4624",
+              "before_km": 15.437372528884712,
+              "after_km": 15.437372528884712,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57678,
+              "name": "STARLINK-30320",
+              "before_km": 17.88267352294123,
+              "after_km": 14.602563150918225,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57784,
+              "name": "STARLINK-30388",
+              "before_km": 18.53200876931816,
+              "after_km": 19.289588430016593,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68400,
+              "name": "STARLINK-36235",
+              "before_km": 20.115142302982484,
+              "after_km": 18.408971634662112,
+              "window_edge": false
+            },
+            {
+              "norad_id": 63680,
+              "name": "STARLINK-33887",
+              "before_km": 23.658407651426543,
+              "after_km": 23.658407651426543,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55918,
+              "name": "STARLINK-5867",
+              "before_km": 24.273263019871642,
+              "after_km": 27.725840806307346,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:36:05.848336+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            60,
+            "retrograde_2mps_lead60m"
+          ],
+          "candidate_name": "retrograde_2mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 0.6565883426663627,
+          "primary_after_km": 6.9771393807463715,
+          "primary_improvement_km": 6.3205510380800085,
+          "geometric_utility": 4.3205510380800085,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 63853,
+              "name": "STARLINK-34032",
+              "before_km": 7.084889380185492,
+              "after_km": 18.759104619207708,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67700,
+              "name": "STARLINK-36712",
+              "before_km": 8.931068827373096,
+              "after_km": 8.09401831213243,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67108,
+              "name": "STARLINK-36208",
+              "before_km": 10.853153161199403,
+              "after_km": 13.457176771651103,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55051,
+              "name": "ION SCV-008",
+              "before_km": 11.409895521573953,
+              "after_km": 11.303790796338198,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67623,
+              "name": "STARLINK-36600",
+              "before_km": 13.692364582359406,
+              "after_km": 17.149236768442364,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67310,
+              "name": "STARLINK-36491",
+              "before_km": 15.574713224244977,
+              "after_km": 18.170347272230124,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53684,
+              "name": "STARLINK-4624",
+              "before_km": 15.437372528884712,
+              "after_km": 15.596700244403202,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57678,
+              "name": "STARLINK-30320",
+              "before_km": 17.88267352294123,
+              "after_km": 11.980045424678691,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57784,
+              "name": "STARLINK-30388",
+              "before_km": 18.53200876931816,
+              "after_km": 17.878502002794434,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68400,
+              "name": "STARLINK-36235",
+              "before_km": 20.115142302982484,
+              "after_km": 18.59566092337369,
+              "window_edge": false
+            },
+            {
+              "norad_id": 63680,
+              "name": "STARLINK-33887",
+              "before_km": 23.658407651426543,
+              "after_km": 23.042176535284867,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55918,
+              "name": "STARLINK-5867",
+              "before_km": 24.273263019871642,
+              "after_km": 27.948883771650614,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:21:05.848336+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            30,
+            "retrograde_2mps_lead30m"
+          ],
+          "candidate_name": "retrograde_2mps_lead30m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 30,
+          "primary_before_km": 0.6565883426663627,
+          "primary_after_km": 5.249966149100918,
+          "primary_improvement_km": 4.593377806434555,
+          "geometric_utility": 2.593377806434555,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 63853,
+              "name": "STARLINK-34032",
+              "before_km": 7.084889380185492,
+              "after_km": 11.202272458162827,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67700,
+              "name": "STARLINK-36712",
+              "before_km": 8.931068827373096,
+              "after_km": 8.931068827373096,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67108,
+              "name": "STARLINK-36208",
+              "before_km": 10.853153161199403,
+              "after_km": 10.853153161199403,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55051,
+              "name": "ION SCV-008",
+              "before_km": 11.409895521573953,
+              "after_km": 11.409895521573953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67623,
+              "name": "STARLINK-36600",
+              "before_km": 13.692364582359406,
+              "after_km": 16.43312778676953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67310,
+              "name": "STARLINK-36491",
+              "before_km": 15.574713224244977,
+              "after_km": 11.123861080855463,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53684,
+              "name": "STARLINK-4624",
+              "before_km": 15.437372528884712,
+              "after_km": 15.437372528884712,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57678,
+              "name": "STARLINK-30320",
+              "before_km": 17.88267352294123,
+              "after_km": 17.88267352294123,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57784,
+              "name": "STARLINK-30388",
+              "before_km": 18.53200876931816,
+              "after_km": 18.53200876931816,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68400,
+              "name": "STARLINK-36235",
+              "before_km": 20.115142302982484,
+              "after_km": 19.743495405314217,
+              "window_edge": false
+            },
+            {
+              "norad_id": 63680,
+              "name": "STARLINK-33887",
+              "before_km": 23.658407651426543,
+              "after_km": 23.658407651426543,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55918,
+              "name": "STARLINK-5867",
+              "before_km": 24.273263019871642,
+              "after_km": 25.595133406760265,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:51:05.848336+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            1.0,
+            30,
+            "retrograde_1mps_lead30m"
+          ],
+          "candidate_name": "retrograde_1mps_lead30m",
+          "direction": "retrograde",
+          "delta_v_m_s": 1.0,
+          "burn_lead_minutes": 30,
+          "primary_before_km": 0.6565883426663627,
+          "primary_after_km": 2.7367163622942434,
+          "primary_improvement_km": 2.080128019627881,
+          "geometric_utility": 1.0801280196278809,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 63853,
+              "name": "STARLINK-34032",
+              "before_km": 7.084889380185492,
+              "after_km": 9.002338021002236,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67700,
+              "name": "STARLINK-36712",
+              "before_km": 8.931068827373096,
+              "after_km": 8.931068827373096,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67108,
+              "name": "STARLINK-36208",
+              "before_km": 10.853153161199403,
+              "after_km": 10.853153161199403,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55051,
+              "name": "ION SCV-008",
+              "before_km": 11.409895521573953,
+              "after_km": 11.409895521573953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67623,
+              "name": "STARLINK-36600",
+              "before_km": 13.692364582359406,
+              "after_km": 16.43312778676953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67310,
+              "name": "STARLINK-36491",
+              "before_km": 15.574713224244977,
+              "after_km": 11.65421444544636,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53684,
+              "name": "STARLINK-4624",
+              "before_km": 15.437372528884712,
+              "after_km": 15.437372528884712,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57678,
+              "name": "STARLINK-30320",
+              "before_km": 17.88267352294123,
+              "after_km": 17.88267352294123,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57784,
+              "name": "STARLINK-30388",
+              "before_km": 18.53200876931816,
+              "after_km": 18.53200876931816,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68400,
+              "name": "STARLINK-36235",
+              "before_km": 20.115142302982484,
+              "after_km": 19.92897062190472,
+              "window_edge": false
+            },
+            {
+              "norad_id": 63680,
+              "name": "STARLINK-33887",
+              "before_km": 23.658407651426543,
+              "after_km": 23.658407651426543,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55918,
+              "name": "STARLINK-5867",
+              "before_km": 24.273263019871642,
+              "after_km": 24.90798888317192,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T22:51:05.848336+00:00"
+        },
+        {
+          "spec": [
+            "none",
+            0.0,
+            0,
+            "No burn"
+          ],
+          "candidate_name": "No burn",
+          "direction": "none",
+          "delta_v_m_s": 0.0,
+          "burn_lead_minutes": 0,
+          "primary_before_km": 0.6565883426663627,
+          "primary_after_km": 0.6565883426663627,
+          "primary_improvement_km": 0.0,
+          "geometric_utility": 0.0,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 63853,
+              "name": "STARLINK-34032",
+              "before_km": 7.084889380185492,
+              "after_km": 7.084889380185492,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67700,
+              "name": "STARLINK-36712",
+              "before_km": 8.931068827373096,
+              "after_km": 8.931068827373096,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67108,
+              "name": "STARLINK-36208",
+              "before_km": 10.853153161199403,
+              "after_km": 10.853153161199403,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55051,
+              "name": "ION SCV-008",
+              "before_km": 11.409895521573953,
+              "after_km": 11.409895521573953,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67623,
+              "name": "STARLINK-36600",
+              "before_km": 13.692364582359406,
+              "after_km": 13.692364582359406,
+              "window_edge": false
+            },
+            {
+              "norad_id": 67310,
+              "name": "STARLINK-36491",
+              "before_km": 15.574713224244977,
+              "after_km": 15.574713224244977,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53684,
+              "name": "STARLINK-4624",
+              "before_km": 15.437372528884712,
+              "after_km": 15.437372528884712,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57678,
+              "name": "STARLINK-30320",
+              "before_km": 17.88267352294123,
+              "after_km": 17.88267352294123,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57784,
+              "name": "STARLINK-30388",
+              "before_km": 18.53200876931816,
+              "after_km": 18.53200876931816,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68400,
+              "name": "STARLINK-36235",
+              "before_km": 20.115142302982484,
+              "after_km": 20.115142302982484,
+              "window_edge": false
+            },
+            {
+              "norad_id": 63680,
+              "name": "STARLINK-33887",
+              "before_km": 23.658407651426543,
+              "after_km": 23.658407651426543,
+              "window_edge": false
+            },
+            {
+              "norad_id": 55918,
+              "name": "STARLINK-5867",
+              "before_km": 24.273263019871642,
+              "after_km": 24.273263019871642,
+              "window_edge": false
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 5.917479599999751
+    },
+    {
+      "queue_position": 4,
+      "satellite_norad_id": 56996,
+      "satellite_name": "AAC-AIS-SAT2",
+      "debris_norad_id": 34681,
+      "debris_name": "COSMOS 2251 DEB",
+      "priority_score": 35.76,
+      "priority_level": "MEDIUM",
+      "baseline_sgp4_miss_km": 1.23331258639317,
+      "tca_seconds": 6512.2440361460185,
+      "tca_utc": "2026-11-30T00:03:29.932946+00:00",
+      "status": "HYPOTHETICAL_CANDIDATE_SELECTED",
+      "selection_reason": "highest_ranked_historical_encounter",
+      "is_hypothetical": true,
+      "planning_authorized": false,
+      "safety_assessment": "NOT_DETERMINED",
+      "baseline_j2_miss_km": 1.0971931992620956,
+      "secondary_objects_discovered": 7,
+      "secondary_objects_retained": 7,
+      "secondary_screening_truncated": false,
+      "invalid_screening_samples": 0,
+      "candidate_counts": {
+        "initial": 289,
+        "cw_shortlist": 20,
+        "j2_verified": 5
+      },
+      "timing_seconds": {
+        "fixed_tca_screening": 0.23551530000077037,
+        "full_window_cw": 0.9088235999997778,
+        "j2_verification": 0.38249180000002525
+      },
+      "best_candidate": {
+        "spec": [
+          "retrograde",
+          2.0,
+          45,
+          "retrograde_2mps_lead45m"
+        ],
+        "candidate_name": "retrograde_2mps_lead45m",
+        "direction": "retrograde",
+        "delta_v_m_s": 2.0,
+        "burn_lead_minutes": 45,
+        "primary_before_km": 1.0971931992620956,
+        "primary_after_km": 8.516282570458522,
+        "primary_improvement_km": 7.419089371196426,
+        "geometric_utility": 5.419089371196426,
+        "eligible": true,
+        "primary_window_edge": false,
+        "new_secondary_crossings": [],
+        "secondary_pairs": [
+          {
+            "norad_id": 69281,
+            "name": "KUIPER-00596",
+            "before_km": 13.464143097963955,
+            "after_km": 13.464143097963955,
+            "window_edge": false
+          },
+          {
+            "norad_id": 66784,
+            "name": "LEMUR-2-TARTIFLETTE",
+            "before_km": 18.02246464760155,
+            "after_km": 13.884091157805527,
+            "window_edge": false
+          },
+          {
+            "norad_id": 69901,
+            "name": "R5-S9",
+            "before_km": 21.558024457490177,
+            "after_km": 28.507945494616237,
+            "window_edge": false
+          },
+          {
+            "norad_id": 61193,
+            "name": "JILIN-01 KUANFU 02B 5",
+            "before_km": 22.365299517112835,
+            "after_km": 21.26177712571605,
+            "window_edge": false
+          },
+          {
+            "norad_id": 34968,
+            "name": "COSMOS 2251 DEB",
+            "before_km": 38.24191810240159,
+            "after_km": 41.1186190320268,
+            "window_edge": false
+          },
+          {
+            "norad_id": 34911,
+            "name": "COSMOS 2251 DEB",
+            "before_km": 42.171296945826896,
+            "after_km": 44.51427072725527,
+            "window_edge": false
+          },
+          {
+            "norad_id": 34316,
+            "name": "COSMOS 2251 DEB",
+            "before_km": 46.2704466053389,
+            "after_km": 47.950307563795704,
+            "window_edge": false
+          }
+        ],
+        "burn_time_utc": "2026-11-29T23:18:29.932946+00:00"
+      },
+      "verified_candidates": [
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            45,
+            "retrograde_2mps_lead45m"
+          ],
+          "candidate_name": "retrograde_2mps_lead45m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 1.0971931992620956,
+          "primary_after_km": 8.516282570458522,
+          "primary_improvement_km": 7.419089371196426,
+          "geometric_utility": 5.419089371196426,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69281,
+              "name": "KUIPER-00596",
+              "before_km": 13.464143097963955,
+              "after_km": 13.464143097963955,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66784,
+              "name": "LEMUR-2-TARTIFLETTE",
+              "before_km": 18.02246464760155,
+              "after_km": 13.884091157805527,
+              "window_edge": false
+            },
+            {
+              "norad_id": 69901,
+              "name": "R5-S9",
+              "before_km": 21.558024457490177,
+              "after_km": 28.507945494616237,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61193,
+              "name": "JILIN-01 KUANFU 02B 5",
+              "before_km": 22.365299517112835,
+              "after_km": 21.26177712571605,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34968,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 38.24191810240159,
+              "after_km": 41.1186190320268,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34911,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 42.171296945826896,
+              "after_km": 44.51427072725527,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34316,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 46.2704466053389,
+              "after_km": 47.950307563795704,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:18:29.932946+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            2.0,
+            60,
+            "retrograde_2mps_lead60m"
+          ],
+          "candidate_name": "retrograde_2mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 1.0971931992620956,
+          "primary_after_km": 8.115655854837827,
+          "primary_improvement_km": 7.018462655575732,
+          "geometric_utility": 5.018462655575732,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69281,
+              "name": "KUIPER-00596",
+              "before_km": 13.464143097963955,
+              "after_km": 12.476451406797949,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66784,
+              "name": "LEMUR-2-TARTIFLETTE",
+              "before_km": 18.02246464760155,
+              "after_km": 21.40064459814711,
+              "window_edge": false
+            },
+            {
+              "norad_id": 69901,
+              "name": "R5-S9",
+              "before_km": 21.558024457490177,
+              "after_km": 28.277035467932446,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61193,
+              "name": "JILIN-01 KUANFU 02B 5",
+              "before_km": 22.365299517112835,
+              "after_km": 29.547472344302296,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34968,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 38.24191810240159,
+              "after_km": 43.20153310255884,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34911,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 42.171296945826896,
+              "after_km": 46.87851117881426,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34316,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 46.2704466053389,
+              "after_km": 52.57822849888356,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:03:29.932946+00:00"
+        },
+        {
+          "spec": [
+            "prograde",
+            2.0,
+            45,
+            "prograde_2mps_lead45m"
+          ],
+          "candidate_name": "prograde_2mps_lead45m",
+          "direction": "prograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 1.0971931992620956,
+          "primary_after_km": 6.531697807807075,
+          "primary_improvement_km": 5.434504608544979,
+          "geometric_utility": 3.4345046085449793,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69281,
+              "name": "KUIPER-00596",
+              "before_km": 13.464143097963955,
+              "after_km": 13.464143097963955,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66784,
+              "name": "LEMUR-2-TARTIFLETTE",
+              "before_km": 18.02246464760155,
+              "after_km": 34.882572897284774,
+              "window_edge": false
+            },
+            {
+              "norad_id": 69901,
+              "name": "R5-S9",
+              "before_km": 21.558024457490177,
+              "after_km": 21.504543241071975,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61193,
+              "name": "JILIN-01 KUANFU 02B 5",
+              "before_km": 22.365299517112835,
+              "after_km": 38.28214910994288,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34968,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 38.24191810240159,
+              "after_km": 35.53553734496911,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34911,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 42.171296945826896,
+              "after_km": 39.914953886152595,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34316,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 46.2704466053389,
+              "after_km": 46.842866878013474,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:18:29.932946+00:00"
+        },
+        {
+          "spec": [
+            "prograde",
+            2.0,
+            60,
+            "prograde_2mps_lead60m"
+          ],
+          "candidate_name": "prograde_2mps_lead60m",
+          "direction": "prograde",
+          "delta_v_m_s": 2.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 1.0971931992620956,
+          "primary_after_km": 6.4044902866560705,
+          "primary_improvement_km": 5.307297087393975,
+          "geometric_utility": 3.307297087393975,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69281,
+              "name": "KUIPER-00596",
+              "before_km": 13.464143097963955,
+              "after_km": 14.454478036616877,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66784,
+              "name": "LEMUR-2-TARTIFLETTE",
+              "before_km": 18.02246464760155,
+              "after_km": 39.12751433796373,
+              "window_edge": false
+            },
+            {
+              "norad_id": 69901,
+              "name": "R5-S9",
+              "before_km": 21.558024457490177,
+              "after_km": 27.677339613936393,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61193,
+              "name": "JILIN-01 KUANFU 02B 5",
+              "before_km": 22.365299517112835,
+              "after_km": 42.639848689676064,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34968,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 38.24191810240159,
+              "after_km": 33.93896749680909,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34911,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 42.171296945826896,
+              "after_km": 37.93579815176292,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34316,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 46.2704466053389,
+              "after_km": 42.8375967607311,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:03:29.932946+00:00"
+        },
+        {
+          "spec": [
+            "none",
+            0.0,
+            0,
+            "No burn"
+          ],
+          "candidate_name": "No burn",
+          "direction": "none",
+          "delta_v_m_s": 0.0,
+          "burn_lead_minutes": 0,
+          "primary_before_km": 1.0971931992620956,
+          "primary_after_km": 1.0971931992620956,
+          "primary_improvement_km": 0.0,
+          "geometric_utility": 0.0,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69281,
+              "name": "KUIPER-00596",
+              "before_km": 13.464143097963955,
+              "after_km": 13.464143097963955,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66784,
+              "name": "LEMUR-2-TARTIFLETTE",
+              "before_km": 18.02246464760155,
+              "after_km": 18.02246464760155,
+              "window_edge": false
+            },
+            {
+              "norad_id": 69901,
+              "name": "R5-S9",
+              "before_km": 21.558024457490177,
+              "after_km": 21.558024457490177,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61193,
+              "name": "JILIN-01 KUANFU 02B 5",
+              "before_km": 22.365299517112835,
+              "after_km": 22.365299517112835,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34968,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 38.24191810240159,
+              "after_km": 38.24191810240159,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34911,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 42.171296945826896,
+              "after_km": 42.171296945826896,
+              "window_edge": false
+            },
+            {
+              "norad_id": 34316,
+              "name": "COSMOS 2251 DEB",
+              "before_km": 46.2704466053389,
+              "after_km": 46.2704466053389,
+              "window_edge": false
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 4.951735599999665
+    },
+    {
+      "queue_position": 5,
+      "satellite_norad_id": 54790,
+      "satellite_name": "STARLINK-5445",
+      "debris_norad_id": 31281,
+      "debris_name": "FENGYUN 1C DEB",
+      "priority_score": 34.57,
+      "priority_level": "LOW",
+      "baseline_sgp4_miss_km": 1.3160364126642732,
+      "tca_seconds": 6792.272359389099,
+      "tca_utc": "2026-11-30T00:08:09.961269+00:00",
+      "status": "HYPOTHETICAL_CANDIDATE_SELECTED",
+      "selection_reason": "highest_ranked_historical_encounter",
+      "is_hypothetical": true,
+      "planning_authorized": false,
+      "safety_assessment": "NOT_DETERMINED",
+      "baseline_j2_miss_km": 1.1302310174688748,
+      "secondary_objects_discovered": 39,
+      "secondary_objects_retained": 12,
+      "secondary_screening_truncated": true,
+      "invalid_screening_samples": 0,
+      "candidate_counts": {
+        "initial": 289,
+        "cw_shortlist": 20,
+        "j2_verified": 5
+      },
+      "timing_seconds": {
+        "fixed_tca_screening": 0.3743741999996928,
+        "full_window_cw": 1.3420599999999467,
+        "j2_verification": 0.47667730000011943
+      },
+      "best_candidate": {
+        "spec": [
+          "retrograde",
+          1.0,
+          60,
+          "retrograde_1mps_lead60m"
+        ],
+        "candidate_name": "retrograde_1mps_lead60m",
+        "direction": "retrograde",
+        "delta_v_m_s": 1.0,
+        "burn_lead_minutes": 60,
+        "primary_before_km": 1.1302310174688748,
+        "primary_after_km": 9.728657726986475,
+        "primary_improvement_km": 8.5984267095176,
+        "geometric_utility": 7.5984267095176,
+        "eligible": true,
+        "primary_window_edge": false,
+        "new_secondary_crossings": [],
+        "secondary_pairs": [
+          {
+            "norad_id": 69425,
+            "name": "STARLINK-37836",
+            "before_km": 5.085909540354014,
+            "after_km": 6.251418589146629,
+            "window_edge": false
+          },
+          {
+            "norad_id": 53218,
+            "name": "STARLINK-4384",
+            "before_km": 6.6591895038270215,
+            "after_km": 7.614243912350261,
+            "window_edge": false
+          },
+          {
+            "norad_id": 68766,
+            "name": "STARLINK-37168",
+            "before_km": 6.736719466198149,
+            "after_km": 7.1263317200920815,
+            "window_edge": false
+          },
+          {
+            "norad_id": 68911,
+            "name": "STARLINK-37543",
+            "before_km": 10.640568010329186,
+            "after_km": 10.75671882711121,
+            "window_edge": false
+          },
+          {
+            "norad_id": 52273,
+            "name": "STARLINK-3782",
+            "before_km": 11.444553344885923,
+            "after_km": 10.344320461679986,
+            "window_edge": false
+          },
+          {
+            "norad_id": 66824,
+            "name": "STARLINK-35896",
+            "before_km": 18.062405142311775,
+            "after_km": 22.584722831098606,
+            "window_edge": false
+          },
+          {
+            "norad_id": 59401,
+            "name": "STARLINK-31507",
+            "before_km": 18.26430667357417,
+            "after_km": 19.967655108222655,
+            "window_edge": false
+          },
+          {
+            "norad_id": 56332,
+            "name": "STARLINK-5093",
+            "before_km": 18.898005610894124,
+            "after_km": 12.8594547215975,
+            "window_edge": false
+          },
+          {
+            "norad_id": 57054,
+            "name": "STARLINK-5881",
+            "before_km": 19.909594824760067,
+            "after_km": 22.24037487288465,
+            "window_edge": false
+          },
+          {
+            "norad_id": 64044,
+            "name": "STARLINK-34081",
+            "before_km": 20.871909586270288,
+            "after_km": 24.168543428491905,
+            "window_edge": false
+          },
+          {
+            "norad_id": 61901,
+            "name": "2024-205H",
+            "before_km": 21.563216461892843,
+            "after_km": 17.22124898609581,
+            "window_edge": false
+          },
+          {
+            "norad_id": 66681,
+            "name": "PHASMA-DIRAC",
+            "before_km": 21.897914632455755,
+            "after_km": 25.86018976842618,
+            "window_edge": false
+          }
+        ],
+        "burn_time_utc": "2026-11-29T23:08:09.961269+00:00"
+      },
+      "verified_candidates": [
+        {
+          "spec": [
+            "retrograde",
+            1.0,
+            60,
+            "retrograde_1mps_lead60m"
+          ],
+          "candidate_name": "retrograde_1mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 1.0,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 1.1302310174688748,
+          "primary_after_km": 9.728657726986475,
+          "primary_improvement_km": 8.5984267095176,
+          "geometric_utility": 7.5984267095176,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69425,
+              "name": "STARLINK-37836",
+              "before_km": 5.085909540354014,
+              "after_km": 6.251418589146629,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53218,
+              "name": "STARLINK-4384",
+              "before_km": 6.6591895038270215,
+              "after_km": 7.614243912350261,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68766,
+              "name": "STARLINK-37168",
+              "before_km": 6.736719466198149,
+              "after_km": 7.1263317200920815,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68911,
+              "name": "STARLINK-37543",
+              "before_km": 10.640568010329186,
+              "after_km": 10.75671882711121,
+              "window_edge": false
+            },
+            {
+              "norad_id": 52273,
+              "name": "STARLINK-3782",
+              "before_km": 11.444553344885923,
+              "after_km": 10.344320461679986,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66824,
+              "name": "STARLINK-35896",
+              "before_km": 18.062405142311775,
+              "after_km": 22.584722831098606,
+              "window_edge": false
+            },
+            {
+              "norad_id": 59401,
+              "name": "STARLINK-31507",
+              "before_km": 18.26430667357417,
+              "after_km": 19.967655108222655,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56332,
+              "name": "STARLINK-5093",
+              "before_km": 18.898005610894124,
+              "after_km": 12.8594547215975,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57054,
+              "name": "STARLINK-5881",
+              "before_km": 19.909594824760067,
+              "after_km": 22.24037487288465,
+              "window_edge": false
+            },
+            {
+              "norad_id": 64044,
+              "name": "STARLINK-34081",
+              "before_km": 20.871909586270288,
+              "after_km": 24.168543428491905,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61901,
+              "name": "2024-205H",
+              "before_km": 21.563216461892843,
+              "after_km": 17.22124898609581,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66681,
+              "name": "PHASMA-DIRAC",
+              "before_km": 21.897914632455755,
+              "after_km": 25.86018976842618,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:08:09.961269+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            0.75,
+            60,
+            "retrograde_0.75mps_lead60m"
+          ],
+          "candidate_name": "retrograde_0.75mps_lead60m",
+          "direction": "retrograde",
+          "delta_v_m_s": 0.75,
+          "burn_lead_minutes": 60,
+          "primary_before_km": 1.1302310174688748,
+          "primary_after_km": 7.334874979620755,
+          "primary_improvement_km": 6.204643962151881,
+          "geometric_utility": 5.454643962151881,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69425,
+              "name": "STARLINK-37836",
+              "before_km": 5.085909540354014,
+              "after_km": 5.9586817916085115,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53218,
+              "name": "STARLINK-4384",
+              "before_km": 6.6591895038270215,
+              "after_km": 7.368996608803483,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68766,
+              "name": "STARLINK-37168",
+              "before_km": 6.736719466198149,
+              "after_km": 7.022889227139369,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68911,
+              "name": "STARLINK-37543",
+              "before_km": 10.640568010329186,
+              "after_km": 10.722735578938968,
+              "window_edge": false
+            },
+            {
+              "norad_id": 52273,
+              "name": "STARLINK-3782",
+              "before_km": 11.444553344885923,
+              "after_km": 10.619382179513835,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66824,
+              "name": "STARLINK-35896",
+              "before_km": 18.062405142311775,
+              "after_km": 21.127708125396584,
+              "window_edge": false
+            },
+            {
+              "norad_id": 59401,
+              "name": "STARLINK-31507",
+              "before_km": 18.26430667357417,
+              "after_km": 19.53881479014329,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56332,
+              "name": "STARLINK-5093",
+              "before_km": 18.898005610894124,
+              "after_km": 14.04925826795512,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57054,
+              "name": "STARLINK-5881",
+              "before_km": 19.909594824760067,
+              "after_km": 21.6363898631446,
+              "window_edge": false
+            },
+            {
+              "norad_id": 64044,
+              "name": "STARLINK-34081",
+              "before_km": 20.871909586270288,
+              "after_km": 24.098165407593335,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61901,
+              "name": "2024-205H",
+              "before_km": 21.563216461892843,
+              "after_km": 18.27389240982594,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66681,
+              "name": "PHASMA-DIRAC",
+              "before_km": 21.897914632455755,
+              "after_km": 24.820312749283612,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:08:09.961269+00:00"
+        },
+        {
+          "spec": [
+            "retrograde",
+            1.0,
+            45,
+            "retrograde_1mps_lead45m"
+          ],
+          "candidate_name": "retrograde_1mps_lead45m",
+          "direction": "retrograde",
+          "delta_v_m_s": 1.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 1.1302310174688748,
+          "primary_after_km": 6.708373511547908,
+          "primary_improvement_km": 5.578142494079033,
+          "geometric_utility": 4.578142494079033,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69425,
+              "name": "STARLINK-37836",
+              "before_km": 5.085909540354014,
+              "after_km": 5.097579965131828,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53218,
+              "name": "STARLINK-4384",
+              "before_km": 6.6591895038270215,
+              "after_km": 6.745766676036402,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68766,
+              "name": "STARLINK-37168",
+              "before_km": 6.736719466198149,
+              "after_km": 6.736719466198149,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68911,
+              "name": "STARLINK-37543",
+              "before_km": 10.640568010329186,
+              "after_km": 10.640568010329186,
+              "window_edge": false
+            },
+            {
+              "norad_id": 52273,
+              "name": "STARLINK-3782",
+              "before_km": 11.444553344885923,
+              "after_km": 11.40498595549999,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66824,
+              "name": "STARLINK-35896",
+              "before_km": 18.062405142311775,
+              "after_km": 22.77701022347722,
+              "window_edge": false
+            },
+            {
+              "norad_id": 59401,
+              "name": "STARLINK-31507",
+              "before_km": 18.26430667357417,
+              "after_km": 18.605426404615898,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56332,
+              "name": "STARLINK-5093",
+              "before_km": 18.898005610894124,
+              "after_km": 16.55135782208231,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57054,
+              "name": "STARLINK-5881",
+              "before_km": 19.909594824760067,
+              "after_km": 20.902171911505103,
+              "window_edge": false
+            },
+            {
+              "norad_id": 64044,
+              "name": "STARLINK-34081",
+              "before_km": 20.871909586270288,
+              "after_km": 23.887049138911518,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61901,
+              "name": "2024-205H",
+              "before_km": 21.563216461892843,
+              "after_km": 18.785437264129747,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66681,
+              "name": "PHASMA-DIRAC",
+              "before_km": 21.897914632455755,
+              "after_km": 26.492639969789487,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:23:09.961269+00:00"
+        },
+        {
+          "spec": [
+            "prograde",
+            1.0,
+            45,
+            "prograde_1mps_lead45m"
+          ],
+          "candidate_name": "prograde_1mps_lead45m",
+          "direction": "prograde",
+          "delta_v_m_s": 1.0,
+          "burn_lead_minutes": 45,
+          "primary_before_km": 1.1302310174688748,
+          "primary_after_km": 6.070303960300025,
+          "primary_improvement_km": 4.940072942831151,
+          "geometric_utility": 3.9400729428311507,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69425,
+              "name": "STARLINK-37836",
+              "before_km": 5.085909540354014,
+              "after_km": 5.0800136173303265,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53218,
+              "name": "STARLINK-4384",
+              "before_km": 6.6591895038270215,
+              "after_km": 6.572756356200959,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68766,
+              "name": "STARLINK-37168",
+              "before_km": 6.736719466198149,
+              "after_km": 6.736719466198149,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68911,
+              "name": "STARLINK-37543",
+              "before_km": 10.640568010329186,
+              "after_km": 10.640568010329186,
+              "window_edge": false
+            },
+            {
+              "norad_id": 52273,
+              "name": "STARLINK-3782",
+              "before_km": 11.444553344885923,
+              "after_km": 11.485454604891018,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66824,
+              "name": "STARLINK-35896",
+              "before_km": 18.062405142311775,
+              "after_km": 15.758045618654476,
+              "window_edge": false
+            },
+            {
+              "norad_id": 59401,
+              "name": "STARLINK-31507",
+              "before_km": 18.26430667357417,
+              "after_km": 17.927126308166212,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56332,
+              "name": "STARLINK-5093",
+              "before_km": 18.898005610894124,
+              "after_km": 22.251018600361633,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57054,
+              "name": "STARLINK-5881",
+              "before_km": 19.909594824760067,
+              "after_km": 18.917389160380164,
+              "window_edge": false
+            },
+            {
+              "norad_id": 64044,
+              "name": "STARLINK-34081",
+              "before_km": 20.871909586270288,
+              "after_km": 16.04451278396169,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61901,
+              "name": "2024-205H",
+              "before_km": 21.563216461892843,
+              "after_km": 24.97817880431026,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66681,
+              "name": "PHASMA-DIRAC",
+              "before_km": 21.897914632455755,
+              "after_km": 17.507758343552013,
+              "window_edge": false
+            }
+          ],
+          "burn_time_utc": "2026-11-29T23:23:09.961269+00:00"
+        },
+        {
+          "spec": [
+            "none",
+            0.0,
+            0,
+            "No burn"
+          ],
+          "candidate_name": "No burn",
+          "direction": "none",
+          "delta_v_m_s": 0.0,
+          "burn_lead_minutes": 0,
+          "primary_before_km": 1.1302310174688748,
+          "primary_after_km": 1.1302310174688748,
+          "primary_improvement_km": 0.0,
+          "geometric_utility": 0.0,
+          "eligible": true,
+          "primary_window_edge": false,
+          "new_secondary_crossings": [],
+          "secondary_pairs": [
+            {
+              "norad_id": 69425,
+              "name": "STARLINK-37836",
+              "before_km": 5.085909540354014,
+              "after_km": 5.085909540354014,
+              "window_edge": false
+            },
+            {
+              "norad_id": 53218,
+              "name": "STARLINK-4384",
+              "before_km": 6.6591895038270215,
+              "after_km": 6.6591895038270215,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68766,
+              "name": "STARLINK-37168",
+              "before_km": 6.736719466198149,
+              "after_km": 6.736719466198149,
+              "window_edge": false
+            },
+            {
+              "norad_id": 68911,
+              "name": "STARLINK-37543",
+              "before_km": 10.640568010329186,
+              "after_km": 10.640568010329186,
+              "window_edge": false
+            },
+            {
+              "norad_id": 52273,
+              "name": "STARLINK-3782",
+              "before_km": 11.444553344885923,
+              "after_km": 11.444553344885923,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66824,
+              "name": "STARLINK-35896",
+              "before_km": 18.062405142311775,
+              "after_km": 18.062405142311775,
+              "window_edge": false
+            },
+            {
+              "norad_id": 59401,
+              "name": "STARLINK-31507",
+              "before_km": 18.26430667357417,
+              "after_km": 18.26430667357417,
+              "window_edge": false
+            },
+            {
+              "norad_id": 56332,
+              "name": "STARLINK-5093",
+              "before_km": 18.898005610894124,
+              "after_km": 18.898005610894124,
+              "window_edge": false
+            },
+            {
+              "norad_id": 57054,
+              "name": "STARLINK-5881",
+              "before_km": 19.909594824760067,
+              "after_km": 19.909594824760067,
+              "window_edge": false
+            },
+            {
+              "norad_id": 64044,
+              "name": "STARLINK-34081",
+              "before_km": 20.871909586270288,
+              "after_km": 20.871909586270288,
+              "window_edge": false
+            },
+            {
+              "norad_id": 61901,
+              "name": "2024-205H",
+              "before_km": 21.563216461892843,
+              "after_km": 21.563216461892843,
+              "window_edge": false
+            },
+            {
+              "norad_id": 66681,
+              "name": "PHASMA-DIRAC",
+              "before_km": 21.897914632455755,
+              "after_km": 21.897914632455755,
+              "window_edge": false
+            }
+          ]
+        }
+      ],
+      "elapsed_seconds": 5.971032599999489
+    }
+  ]
+}

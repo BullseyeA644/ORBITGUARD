@@ -1,0 +1,347 @@
+{
+  "analysis_name": "analysis_20261201T124237_077567Z",
+  "catalog_sha256": "bbcce0e0af640c3279c7cf50977e192592ff8fa79a7bd0032a17541798eeb1d6",
+  "source_run_id": "20261201T124725Z-4dc906fc74",
+  "outside_report": "hybrid_global_20261201T131147334591Z.json",
+  "status": "OPTIMAL_RETAINED_SPACE",
+  "selection": {
+    "cluster-1": "plan-1",
+    "cluster-2": "plan-1",
+    "cluster-3": "plan-1",
+    "cluster-4": "plan-1"
+  },
+  "lower_bound_m_s": 3.0,
+  "total_delta_v_m_s": 3.0,
+  "complete_combinations_verified": 1,
+  "outside_screening_reused": true,
+  "checks": [
+    {
+      "objects": [
+        61750,
+        101235
+      ],
+      "scope": "INTERNAL",
+      "primary": true,
+      "distance_km": 6.35003183918193,
+      "tca_seconds": 5679.391232165104,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        64916
+      ],
+      "scope": "INTERNAL",
+      "primary": true,
+      "distance_km": 5.528049126915258,
+      "tca_seconds": 8546.3011094822,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        65860
+      ],
+      "scope": "INTERNAL",
+      "primary": true,
+      "distance_km": 5.442471597090664,
+      "tca_seconds": 8210.48519643428,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        64916,
+        65860
+      ],
+      "scope": "INTERNAL",
+      "primary": false,
+      "distance_km": 3944.813054192416,
+      "tca_seconds": 6016.040929861171,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        55406,
+        66810
+      ],
+      "scope": "INTERNAL",
+      "primary": true,
+      "distance_km": 7.344557426151826,
+      "tca_seconds": 5102.528479224912,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        53843,
+        68081
+      ],
+      "scope": "INTERNAL",
+      "primary": true,
+      "distance_km": 5.207136950557058,
+      "tca_seconds": 6264.439194322684,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        61750,
+        47508
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 120.37855480381786,
+      "tca_seconds": 8190.854799546181,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        47508
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 3249.471432958331,
+      "tca_seconds": 8270.910465778794,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        64916
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 431.4638385353005,
+      "tca_seconds": 618.9683247541457,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        65860
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 2170.379261580808,
+      "tca_seconds": 8705.55961420576,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        61750,
+        66810
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 2978.678254574453,
+      "tca_seconds": 6947.243464759226,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        55406
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 13319.701464236958,
+      "tca_seconds": 7097.604112369038,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        66810
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 12673.476785151424,
+      "tca_seconds": 598.2970573088105,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        61750,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 4254.1306684705705,
+      "tca_seconds": 8402.790157670428,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        53843
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 5789.750113092434,
+      "tca_seconds": 1074.4867026823965,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        101235,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 602.0767729616473,
+      "tca_seconds": 2359.513989517338,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        55406
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 8318.350061566602,
+      "tca_seconds": 6906.135705888546,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        66810
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 11732.56527393756,
+      "tca_seconds": 7349.44628143787,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        64916,
+        66810
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 10071.813222100549,
+      "tca_seconds": 4386.292681691177,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        65860,
+        66810
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 11264.79010357036,
+      "tca_seconds": 6647.429147440318,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        53843
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 2084.011931531986,
+      "tca_seconds": 571.3019553567005,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        47508,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 2041.421885885867,
+      "tca_seconds": 819.10299889007,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        64916,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 4176.265966121953,
+      "tca_seconds": 2985.7371563273414,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        65860,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 5112.6933451702735,
+      "tca_seconds": 2494.607084038385,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        55406,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 10019.581852511445,
+      "tca_seconds": 1083.238745291636,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        66810,
+        53843
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 9656.866312535309,
+      "tca_seconds": 2032.2721512284634,
+      "edge": false,
+      "passed": true
+    },
+    {
+      "objects": [
+        66810,
+        68081
+      ],
+      "scope": "CROSS",
+      "primary": false,
+      "distance_km": 13085.115158980792,
+      "tca_seconds": 1224.0039020438676,
+      "edge": false,
+      "passed": true
+    }
+  ],
+  "continuous_guarantee": false,
+  "absolute_accuracy_validated": false,
+  "maneuver_authorized": false,
+  "elapsed_seconds": 35.068058400000155
+}

@@ -1,0 +1,56 @@
+{
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "result": {
+    "status": "OPTIMAL_RETAINED_SPACE",
+    "stop_reason": "SEARCH_COMPLETE",
+    "total_delta_v_m_s": 1.0,
+    "selection": {
+      "cluster-3": "plan-1",
+      "cluster-4": "plan-1"
+    },
+    "statistics": {
+      "nodes": 5,
+      "fixed_checks": 4,
+      "compatibility_checks": 1,
+      "cache_hits": 0,
+      "conflict_prunes": 0,
+      "cost_prunes": 16,
+      "unknown_branches": 0
+    }
+  },
+  "oracle_delta_v_m_s": 1.0,
+  "compatible_combinations": 25,
+  "unknown_combinations": 0,
+  "lazy_compatibility_entries": 1,
+  "search_statistics": {
+    "baseline_propagations": 9,
+    "maneuver_propagations": 5,
+    "trajectory_cache_hits": 55,
+    "pair_evaluations": 32,
+    "pair_cache_hits": 0,
+    "segment_evaluations": 65
+  },
+  "final_statistics": {
+    "baseline_propagations": 9,
+    "maneuver_propagations": 13,
+    "trajectory_cache_hits": 265,
+    "pair_evaluations": 137,
+    "pair_cache_hits": 49,
+    "segment_evaluations": 318
+  },
+  "unresolved_clusters": [
+    "cluster-1",
+    "cluster-2"
+  ],
+  "fixed_outside_objects": [
+    57180,
+    64429,
+    65280,
+    69113,
+    69866
+  ],
+  "coverage": "Selected clusters and fixed pilot objects only",
+  "full_catalogue_verified": false,
+  "maneuver_authorized": false,
+  "evaluation_errors": []
+}

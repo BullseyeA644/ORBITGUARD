@@ -1,0 +1,93 @@
+{
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "analysis_epoch_utc": "2026-12-01T10:28:39.714075+00:00",
+  "catalog_sha256": "22f0b8492a178273bf71ba769ecb04e41eb0bb7ddc544a97df3efcb20cca788f",
+  "window_seconds": [
+    0,
+    9000
+  ],
+  "review_km": 3.0,
+  "target_km": 5.0,
+  "secondary_km": 1.0,
+  "clusters": [
+    {
+      "members": [
+        69113,
+        69866
+      ],
+      "required_pairs": [
+        [
+          69113,
+          69866
+        ]
+      ],
+      "candidate_counts": {
+        "69113": 49,
+        "69866": 49
+      },
+      "status": "NO_FEASIBLE_RETAINED_PLAN",
+      "stop_reason": "SEARCH_COMPLETE",
+      "search_nodes": 2451,
+      "alternatives": [],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 96,
+        "trajectory_cache_hits": 4800,
+        "pair_evaluations": 2400,
+        "pair_cache_hits": 1,
+        "segment_evaluations": 5952
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    },
+    {
+      "members": [
+        57180,
+        64429,
+        65280
+      ],
+      "required_pairs": [
+        [
+          57180,
+          64429
+        ],
+        [
+          57180,
+          65280
+        ]
+      ],
+      "candidate_counts": {
+        "57180": 97,
+        "64429": 49,
+        "65280": 49
+      },
+      "status": "UNRESOLVED",
+      "stop_reason": "NODE_LIMIT",
+      "search_nodes": 10000,
+      "alternatives": [],
+      "statistics": {
+        "baseline_propagations": 0,
+        "maneuver_propagations": 120,
+        "trajectory_cache_hits": 5400,
+        "pair_evaluations": 2700,
+        "pair_cache_hits": 16767,
+        "segment_evaluations": 7353
+      },
+      "evaluation_errors": [],
+      "global_verification": "PENDING",
+      "maneuver_authorized": false
+    }
+  ],
+  "statistics": {
+    "baseline_propagations": 5,
+    "maneuver_propagations": 216,
+    "trajectory_cache_hits": 10203,
+    "pair_evaluations": 5104,
+    "pair_cache_hits": 16768,
+    "segment_evaluations": 13309
+  },
+  "hypothetical": true,
+  "global_verification": "PENDING",
+  "collision_probability": false
+}

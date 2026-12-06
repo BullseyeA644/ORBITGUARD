@@ -1,0 +1,226 @@
+{
+  "analysis_name": "analysis_20261201T102839_714096Z",
+  "affected_cluster": "cluster-3",
+  "original_members": [
+    64534,
+    64622
+  ],
+  "synthetic_fixed_object": true,
+  "fixture_initial_state_gcrs": [
+    -2774.2809445309244,
+    2234.3689771916374,
+    -5965.352998859511,
+    6.367140845826876,
+    -1.825705348137919,
+    -3.6299580802470683
+  ],
+  "restricted_status": "NO_FEASIBLE_RETAINED_PLAN",
+  "regenerated_status": "TOP_ALTERNATIVES_PROVEN",
+  "alternatives": [
+    {
+      "alternative_id": "regenerated-1",
+      "total_delta_v_m_s": 0.5,
+      "maneuvers": [
+        {
+          "norad_id": 64534,
+          "direction": "retrograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "prograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        }
+      ],
+      "internal_pair_results": [
+        {
+          "objects": [
+            64534,
+            64622
+          ],
+          "distance": 5.2495397175895295,
+          "tca": 6034.637904598291,
+          "edge": false,
+          "segments": 2
+        }
+      ],
+      "outside_rescreening_required": [],
+      "global_verification": "PENDING"
+    },
+    {
+      "alternative_id": "regenerated-2",
+      "total_delta_v_m_s": 0.5,
+      "maneuvers": [
+        {
+          "norad_id": 64534,
+          "direction": "retrograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "none",
+          "dv_mm_s": 0,
+          "burn_s": 0
+        }
+      ],
+      "internal_pair_results": [
+        {
+          "objects": [
+            64534,
+            64622
+          ],
+          "distance": 5.247103826694661,
+          "tca": 6034.195001451478,
+          "edge": false,
+          "segments": 2
+        }
+      ],
+      "outside_rescreening_required": [],
+      "global_verification": "PENDING"
+    },
+    {
+      "alternative_id": "regenerated-3",
+      "total_delta_v_m_s": 0.75,
+      "maneuvers": [
+        {
+          "norad_id": 64534,
+          "direction": "prograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "retrograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        }
+      ],
+      "internal_pair_results": [
+        {
+          "objects": [
+            64534,
+            64622
+          ],
+          "distance": 6.057707609539223,
+          "tca": 6034.416802098678,
+          "edge": false,
+          "segments": 2
+        }
+      ],
+      "outside_rescreening_required": [
+        {
+          "norad_id": 64534,
+          "direction": "prograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "retrograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        }
+      ],
+      "global_verification": "PENDING"
+    },
+    {
+      "alternative_id": "regenerated-4",
+      "total_delta_v_m_s": 0.75,
+      "maneuvers": [
+        {
+          "norad_id": 64534,
+          "direction": "prograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "retrograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        }
+      ],
+      "internal_pair_results": [
+        {
+          "objects": [
+            64534,
+            64622
+          ],
+          "distance": 6.059487775134858,
+          "tca": 6034.859749568117,
+          "edge": false,
+          "segments": 2
+        }
+      ],
+      "outside_rescreening_required": [
+        {
+          "norad_id": 64534,
+          "direction": "prograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "retrograde",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        }
+      ],
+      "global_verification": "PENDING"
+    },
+    {
+      "alternative_id": "regenerated-5",
+      "total_delta_v_m_s": 0.75,
+      "maneuvers": [
+        {
+          "norad_id": 64534,
+          "direction": "retrograde",
+          "dv_mm_s": 500,
+          "burn_s": 2434
+        },
+        {
+          "norad_id": 64622,
+          "direction": "normal_minus",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        }
+      ],
+      "internal_pair_results": [
+        {
+          "objects": [
+            64534,
+            64622
+          ],
+          "distance": 5.338498896677212,
+          "tca": 6034.1875500228425,
+          "edge": false,
+          "segments": 2
+        }
+      ],
+      "outside_rescreening_required": [
+        {
+          "norad_id": 64622,
+          "direction": "normal_minus",
+          "dv_mm_s": 250,
+          "burn_s": 2434
+        }
+      ],
+      "global_verification": "PENDING"
+    }
+  ],
+  "statistics": {
+    "baseline_propagations": 0,
+    "maneuver_propagations": 42,
+    "trajectory_cache_hits": 930,
+    "pair_evaluations": 444,
+    "pair_cache_hits": 11,
+    "segment_evaluations": 1086
+  },
+  "evaluation_errors": [],
+  "global_verification": "PENDING",
+  "maneuver_authorized": false,
+  "real_catalogue_modified": false
+}

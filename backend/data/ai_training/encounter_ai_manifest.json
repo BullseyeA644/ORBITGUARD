@@ -1,0 +1,13 @@
+{
+  "target": "j2_geometric_review_threshold",
+  "review_threshold_km": 5,
+  "collision_probability": false,
+  "training_epoch": "2026-11-29T22:14:57.688910+00:00",
+  "evaluation_epoch": "2026-12-01T10:28:39.714075+00:00",
+  "evaluation_sampling": "stratified_by_sgp4_distance_and_pair_type",
+  "evaluation_failures": [],
+  "development_rows": 300,
+  "evaluation_rows": 127,
+  "maneuver_training_dataset": "data\\research_gp_snapshots\\pilot_001\\maneuver_training_v4_pairs.csv.gz",
+  "maneuver_training_rows": 461244
+}

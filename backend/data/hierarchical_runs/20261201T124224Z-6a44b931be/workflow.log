@@ -1,0 +1,180 @@
+Validated IERS: 341b52348ea8ce02ca137744a7072c60504fc27d69a2a57b02d891daaa8ccfe4
+Discovered clusters: 388
+Selected pilot clusters: 4
+Relevant minima: (69113, 69866) [(998.99, 0.6999), (4198.55, 2.4077), (7397.84, 0.2496)]
+
+Cluster: [69113, 69866]
+Candidate counts: {69113: 145, 69866: 145}
+Baseline pair: (69113, 69866) | Distance(km): 0.249602 | TCA(s): 7397.844 | Required target: True
+Early timing prunes: 658
+
+Status: UNRESOLVED
+Stop reason: TIME_LIMIT
+
+Search nodes: 2580
+Conflict prunes: 2506
+Elapsed(s): 60.022
+Propagation statistics: {'baseline_propagations': 0, 'maneuver_propagations': 126, 'trajectory_cache_hits': 3696, 'pair_evaluations': 1848, 'pair_cache_hits': 0, 'segment_evaluations': 4526}
+Evaluation errors: 0
+Relevant minima: (57180, 64429) [(2039.65, 0.4642), (7688.28, 0.2307)]
+Relevant minima: (57180, 65280) [(4503.12, 2.3964)]
+
+Cluster: [57180, 64429, 65280]
+Candidate counts: {57180: 145, 64429: 97, 65280: 49}
+Baseline pair: (57180, 64429) | Distance(km): 0.230686 | TCA(s): 7688.284 | Required target: True
+Baseline pair: (57180, 65280) | Distance(km): 2.396394 | TCA(s): 4503.122 | Required target: True
+Baseline pair: (64429, 65280) | Distance(km): 452.378518 | TCA(s): 7623.3 | Required target: False
+Early timing prunes: 99
+
+Status: UNRESOLVED
+Stop reason: TIME_LIMIT
+
+Search nodes: 2750
+Conflict prunes: 2505
+Elapsed(s): 60.005
+Propagation statistics: {'baseline_propagations': 0, 'maneuver_propagations': 144, 'trajectory_cache_hits': 3932, 'pair_evaluations': 1966, 'pair_cache_hits': 611, 'segment_evaluations': 4930}
+Evaluation errors: 0
+Relevant minima: (64534, 64622) [(6034.64, 2.5045)]
+
+Cluster: [64534, 64622]
+Candidate counts: {64534: 49, 64622: 49}
+Baseline pair: (64534, 64622) | Distance(km): 2.504474 | TCA(s): 6034.638 | Required target: True
+Early timing prunes: 1
+
+Status: TOP_ALTERNATIVES_PROVEN
+Stop reason: TOP_K_FOUND
+
+Alternative: 1 | Total delta-v(m/s): 0.5
+  Object: 64534 | none | Delta-v: 0.0 | Burn(s): 0
+  Object: 64622 | prograde | Delta-v: 0.5 | Burn(s): 2434
+  Pair: [64534, 64622] | Separation(km): 5.251978
+
+Alternative: 2 | Total delta-v(m/s): 0.5
+  Object: 64534 | retrograde | Delta-v: 0.25 | Burn(s): 2434
+  Object: 64622 | prograde | Delta-v: 0.25 | Burn(s): 2434
+  Pair: [64534, 64622] | Separation(km): 5.24954
+
+Alternative: 3 | Total delta-v(m/s): 0.5
+  Object: 64534 | retrograde | Delta-v: 0.5 | Burn(s): 2434
+  Object: 64622 | none | Delta-v: 0.0 | Burn(s): 0
+  Pair: [64534, 64622] | Separation(km): 5.247104
+
+Alternative: 4 | Total delta-v(m/s): 0.75
+  Object: 64534 | normal_minus | Delta-v: 0.25 | Burn(s): 2434
+  Object: 64622 | prograde | Delta-v: 0.5 | Burn(s): 2434
+  Pair: [64534, 64622] | Separation(km): 5.343418
+
+Alternative: 5 | Total delta-v(m/s): 0.75
+  Object: 64534 | normal_minus | Delta-v: 0.25 | Burn(s): 4834
+  Object: 64622 | prograde | Delta-v: 0.5 | Burn(s): 2434
+  Pair: [64534, 64622] | Separation(km): 5.135704
+
+Search nodes: 236
+Conflict prunes: 205
+Elapsed(s): 6.64
+Propagation statistics: {'baseline_propagations': 0, 'maneuver_propagations': 48, 'trajectory_cache_hits': 418, 'pair_evaluations': 209, 'pair_cache_hits': 10, 'segment_evaluations': 499}
+Evaluation errors: 0
+Relevant minima: (52270, 65834) [(8022.43, 2.2591)]
+
+Cluster: [52270, 65834]
+Candidate counts: {52270: 49, 65834: 49}
+Baseline pair: (52270, 65834) | Distance(km): 2.259072 | TCA(s): 8022.427 | Required target: True
+Early timing prunes: 1
+
+Status: TOP_ALTERNATIVES_PROVEN
+Stop reason: TOP_K_FOUND
+
+Alternative: 1 | Total delta-v(m/s): 0.5
+  Object: 52270 | none | Delta-v: 0.0 | Burn(s): 0
+  Object: 65834 | prograde | Delta-v: 0.5 | Burn(s): 4422
+  Pair: [52270, 65834] | Separation(km): 5.158942
+
+Alternative: 2 | Total delta-v(m/s): 0.5
+  Object: 52270 | none | Delta-v: 0.0 | Burn(s): 0
+  Object: 65834 | retrograde | Delta-v: 0.5 | Burn(s): 4422
+  Pair: [52270, 65834] | Separation(km): 5.158942
+
+Alternative: 3 | Total delta-v(m/s): 0.5
+  Object: 52270 | prograde | Delta-v: 0.25 | Burn(s): 4422
+  Object: 65834 | retrograde | Delta-v: 0.25 | Burn(s): 4422
+  Pair: [52270, 65834] | Separation(km): 5.158942
+
+Alternative: 4 | Total delta-v(m/s): 0.5
+  Object: 52270 | radial_in | Delta-v: 0.25 | Burn(s): 4422
+  Object: 65834 | prograde | Delta-v: 0.25 | Burn(s): 4422
+  Pair: [52270, 65834] | Separation(km): 5.158942
+
+Alternative: 5 | Total delta-v(m/s): 0.5
+  Object: 52270 | radial_in | Delta-v: 0.25 | Burn(s): 6822
+  Object: 65834 | prograde | Delta-v: 0.25 | Burn(s): 4422
+  Pair: [52270, 65834] | Separation(km): 5.158942
+
+Search nodes: 140
+Conflict prunes: 121
+Elapsed(s): 3.686
+Propagation statistics: {'baseline_propagations': 0, 'maneuver_propagations': 36, 'trajectory_cache_hits': 250, 'pair_evaluations': 125, 'pair_cache_hits': 10, 'segment_evaluations': 295}
+Evaluation errors: 0
+
+=== INCREMENTAL SCREENING INPUT ===
+Catalogue objects: 16847
+Planning objects: 4
+Fixed outside objects: 16843
+Unique maneuver trajectories: 13
+Outside objects processed: 2048 / 16843
+Outside objects processed: 4096 / 16843
+Outside objects processed: 6144 / 16843
+Outside objects processed: 8192 / 16843
+Outside objects processed: 10240 / 16843
+Outside objects processed: 12288 / 16843
+Outside objects processed: 14336 / 16843
+Outside objects processed: 16384 / 16843
+Outside objects processed: 16843 / 16843
+
+=== OUTSIDE SCREENING RESULTS ===
+52270 prograde 0.25 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+52270 radial_in 0.25 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+52270 radial_in 0.25 6822 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64534 normal_minus 0.25 2434 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64534 normal_minus 0.25 4834 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64534 retrograde 0.25 2434 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64534 retrograde 0.5 2434 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64622 prograde 0.25 2434 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+64622 prograde 0.5 2434 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+65834 prograde 0.25 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+65834 prograde 0.5 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+65834 retrograde 0.25 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+65834 retrograde 0.5 4422 | Outside conflicts: 0 | Invalid: 0 | Refinement errors: 0 | Status: NO_DETECTED_CONFLICT
+
+=== UPDATED GLOBAL OPTIMIZATION ===
+{
+  "status": "OPTIMAL_RETAINED_SPACE",
+  "stop_reason": "SEARCH_COMPLETE",
+  "total_delta_v_m_s": 1.0,
+  "selection": {
+    "cluster-3": "plan-1",
+    "cluster-4": "plan-1"
+  },
+  "statistics": {
+    "nodes": 5,
+    "fixed_checks": 4,
+    "compatibility_checks": 1,
+    "cache_hits": 0,
+    "conflict_prunes": 0,
+    "cost_prunes": 16,
+    "unknown_branches": 0
+  }
+}
+
+=== FINAL SUMMARY ===
+Outside objects screened: 16843
+Invalid catalogue records: 0
+Candidates with detected conflicts: 0
+Candidates with no detected conflicts: 13
+Candidates with unknown results: 0
+Selected: {'cluster-3': 'plan-1', 'cluster-4': 'plan-1'}
+Total delta-v: 1.0
+Unresolved clusters: ['cluster-1', 'cluster-2']
+Saved: D:\angaan ML\btech-project\ORBITGUARD\backend\data\hierarchical_runs\20261201T124224Z-6a44b931be\catalogue_pilot_v1.json
+Elapsed seconds: 16.93
+
+CATALOGUE SCREENING PILOT COMPLETE

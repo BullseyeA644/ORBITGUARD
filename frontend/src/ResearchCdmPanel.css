@@ -1,0 +1,48 @@
+/* Scoped Checkpoint 5H presentation. Does not alter global dashboard styles. */
+.cdmr-panel{margin:22px 0;padding:24px;border:1px solid #31435b;border-radius:15px;background:#101c2e;color:#e6eef8;box-shadow:0 6px 26px rgba(0,0,0,.12);font-size:14px}
+.cdmr-panel *{box-sizing:border-box}
+.cdmr-top,.cdmr-results-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px}
+.cdmr-top h2{margin:7px 0 5px;color:#f4f8ff;font-size:23px;line-height:1.25}
+.cdmr-top p{margin:0;color:#a9bad0;line-height:1.5}
+.cdmr-eyebrow{font-size:11px;font-weight:750;letter-spacing:.11em;color:#9cc1e8}
+.cdmr-label{flex:0 0 auto;padding:7px 10px;border:1px solid #57708b;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#dae7f8}
+.cdmr-info{margin:19px 0;padding:12px 14px;border:1px solid #425472;border-radius:9px;background:#1b2b42;color:#d0dbea;line-height:1.5}
+.cdmr-form{display:grid;gap:18px}
+.cdmr-field{display:flex;flex-direction:column;gap:8px;min-width:0}
+.cdmr-field label,.cdmr-field-heading label{font-weight:650;color:#e9f2ff}
+.cdmr-field-heading{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.cdmr-field textarea,.cdmr-field input[type=number],.cdmr-field input[type=text]{width:100%;color:#f0f5fc;background:#0b1523;border:1px solid #425674;border-radius:8px;padding:12px 13px;font:inherit;line-height:1.5}
+.cdmr-field textarea{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;resize:vertical;font-size:12px;min-height:150px}
+.cdmr-field input:focus-visible,.cdmr-field textarea:focus-visible,.cdmr-link-button:focus-visible,.cdmr-submit:focus-visible{outline:2px solid #92bff1;outline-offset:2px}
+.cdmr-field small{color:#a6b8cd;line-height:1.4}
+.cdmr-link-button{border:none;background:transparent;color:#9dcafa;padding:6px;font:inherit;font-weight:650;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.cdmr-input-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.cdmr-upload-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap;color:#a6b8cd;font-size:12px}
+.cdmr-upload-row input{font-size:12px;color:#d7e6f9;max-width:100%}
+.cdmr-upload-row input::file-selector-button{cursor:pointer;background:#273b54;color:#f4f7ff;border:1px solid #506481;border-radius:7px;padding:7px 10px;margin-right:10px}
+.cdmr-check{display:flex;gap:11px;align-items:flex-start;line-height:1.5;color:#cbd8e8;cursor:pointer}
+.cdmr-check input{margin-top:3px;accent-color:#7ab4fa;flex:0 0 auto}
+.cdmr-actions{display:flex;align-items:center;gap:15px;flex-wrap:wrap;color:#a6b8cd;font-size:12px}
+.cdmr-submit{cursor:pointer;padding:11px 17px;border:1px solid #82bafa;border-radius:9px;background:#2f7cb8;color:#fff;font-weight:750;font:inherit}
+.cdmr-submit:disabled{opacity:.5;cursor:not-allowed}
+.cdmr-error{margin-top:18px;border:1px solid #9f6464;background:#412729;border-radius:9px;padding:12px 14px;color:#ffe6e4;overflow-wrap:anywhere}
+.cdmr-results{margin-top:23px;padding-top:22px;border-top:1px solid #30415c}
+.cdmr-results-heading h3{font-size:20px;margin:5px 0 0;color:#f4f8ff}
+.cdmr-status{font-size:12px;color:#bdd2e8;overflow-wrap:anywhere;text-align:right}
+.cdmr-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:17px 0}
+.cdmr-metric{border:1px solid #3d526f;background:#17283e;padding:14px;border-radius:10px;display:flex;flex-direction:column;gap:7px;overflow-wrap:anywhere}
+.cdmr-metric-label{color:#abc2dc;font-size:12px}
+.cdmr-metric strong{font-size:17px;font-variant-numeric:tabular-nums;color:#f4f8ff}
+.cdmr-metric small{font-size:11px;line-height:1.45;color:#a6b8cd}
+.cdmr-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 18px;padding:15px 0;border-top:1px solid #30415c}
+.cdmr-details>div{display:flex;flex-direction:column;gap:5px;min-width:0}
+.cdmr-details span{color:#abc2dc;font-size:12px}
+.cdmr-details strong,.cdmr-details code{font-size:13px;color:#e9f2fb;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.cdmr-hash{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:400}
+.cdmr-provenance{margin-top:7px;background:#17283e;border:1px solid #374e6b;padding:14px;border-radius:10px;line-height:1.55;color:#cbd8e8}
+.cdmr-provenance strong{color:#eff5fc}
+.cdmr-provenance p{margin:8px 0}
+.cdmr-provenance ul{padding-left:20px;margin:9px 0 0}
+.cdmr-provenance li{margin:5px 0}
+@media(max-width:1000px){.cdmr-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cdmr-panel{padding:17px}.cdmr-top,.cdmr-results-heading{flex-direction:column;gap:9px}.cdmr-input-grid,.cdmr-details,.cdmr-metrics{grid-template-columns:1fr}.cdmr-metric strong{font-size:16px}}

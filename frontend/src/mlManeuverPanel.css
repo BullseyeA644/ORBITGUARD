@@ -1,0 +1,176 @@
+/* Step 45 UI cleanup: keep AI ranking visually independent from maneuver and 3D panels.
+   CSS-only change, no model, API, or state changes. */
+.mlrank-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin: 24px 0 30px;
+  padding: 24px 26px 26px;
+  border: 1px solid #365766;
+  border-radius: 15px;
+  background: linear-gradient(145deg, #122b36 0%, #101f2a 76%);
+  box-shadow: 0 9px 24px rgba(0, 0, 0, .1);
+}
+.mlrank-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #55cfc2, #2d7c89 55%, transparent 100%);
+  pointer-events: none;
+}
+.mlrank-panel .panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 24px;
+  margin-bottom: 20px;
+}
+.mlrank-panel .panel-heading > div:first-child {
+  flex: 1 1 440px;
+  min-width: 0;
+}
+.mlrank-panel .panel-heading h2 {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  flex-wrap: wrap;
+  margin: 9px 0 8px;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.mlrank-panel .panel-heading h2 svg { color: #78dfd1; flex: none; }
+.mlrank-panel .panel-heading p {
+  max-width: 780px;
+  margin: 0;
+  color: #a6c2ca;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.mlrank-panel .refresh-analysis {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 10px 15px;
+  border: 1px solid #428379;
+  border-radius: 9px;
+  background: #19453f;
+  color: #d6fff7;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mlrank-panel .refresh-analysis:disabled { opacity: .58; cursor: not-allowed; }
+.mlrank-panel .refresh-analysis:not(:disabled):hover { background: #225950; }
+.mlrank-panel .refresh-analysis:focus-visible { outline: 2px solid #78dfd1; outline-offset: 3px; }
+.mlrank-panel .mlrank-help {
+  margin: 0;
+  padding: 13px 15px;
+  border: 1px solid #2c535e;
+  border-left: 3px solid #57cfc3;
+  border-radius: 8px;
+  background: #0c2631;
+  color: #abc9d0;
+  font-size: 12px;
+  line-height: 1.65;
+}
+.mlrank-panel .mlrank-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin: 6px 0 18px;
+}
+.mlrank-panel .mlrank-metrics > div {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid #2a4b58;
+  border-radius: 10px;
+  background: #0f2732;
+}
+.mlrank-panel .mlrank-metrics span {
+  display: block;
+  color: #96b4bf;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: .8px;
+}
+.mlrank-panel .mlrank-metrics strong {
+  display: block;
+  margin-top: 7px;
+  color: #e8f7f6;
+  font-size: 17px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+.mlrank-panel .mlrank-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 14px 0;
+  padding: 13px 15px;
+  border: 1px solid #85663e;
+  border-radius: 9px;
+  background: #342a21;
+  color: #efcf9e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.mlrank-panel .mlrank-message svg { flex: none; margin-top: 1px; }
+.mlrank-panel .mlrank-success { border-color: #367765; background: #143b34; color: #b8e8db; }
+.mlrank-panel .mlrank-error { border-color: #975158; background: #3b2529; color: #ffd0c8; }
+.mlrank-panel .mlrank-tablewrap {
+  max-width: 100%;
+  overflow-x: auto;
+  margin: 20px 0 0;
+  border: 1px solid #284956;
+  border-radius: 11px;
+}
+.mlrank-panel .mlrank-table { width: 100%; min-width: 650px; border-collapse: collapse; }
+.mlrank-panel .mlrank-table th,
+.mlrank-panel .mlrank-table td {
+  padding: 13px 14px;
+  border-bottom: 1px solid #26414e;
+  text-align: left;
+  font-size: 12px;
+  vertical-align: top;
+}
+.mlrank-panel .mlrank-table th {
+  background: #102f3b;
+  color: #96b9c0;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .75px;
+}
+.mlrank-panel .mlrank-table tr:last-child td { border-bottom: 0; }
+.mlrank-panel .mlrank-table small { display: block; margin-top: 5px; color: #9cb5bc; font-size: 11px; }
+.mlrank-panel .mlrank-gain { color: #6fe2c9; font-weight: 750; }
+.mlrank-panel .mlrank-footnote {
+  margin: 18px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid #2a4854;
+  color: #91acb6;
+  font-size: 11px;
+  line-height: 1.7;
+}
+@media (max-width: 900px) {
+  .mlrank-panel { padding: 20px; margin: 22px 0 26px; }
+  .mlrank-panel .mlrank-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .mlrank-panel { padding: 17px 15px; }
+  .mlrank-panel .panel-heading { gap: 14px; }
+  .mlrank-panel .panel-heading h2 { font-size: 18px; }
+  .mlrank-panel .refresh-analysis { width: 100%; }
+  .mlrank-panel .mlrank-metrics { gap: 8px; }
+  .mlrank-panel .mlrank-metrics > div { padding: 10px; }
+  .mlrank-panel .mlrank-metrics strong { font-size: 14px; }
+}

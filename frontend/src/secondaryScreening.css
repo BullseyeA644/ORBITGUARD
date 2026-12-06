@@ -1,0 +1,67 @@
+/* Scoped Step 37 panel styles. Does not alter the 3D viewer or maneuver forms. */
+.sec-screen-panel { margin-top: 22px; }
+.sec-screen-heading { gap: 14px; }
+.sec-refresh { display: inline-flex; gap: 7px; align-items: center; justify-content: center; flex-shrink: 0; cursor: pointer; padding: 10px 13px; border: 1px solid #41546a; border-radius: 9px; color: #e5edf5; background: #1d2a3b; font: inherit; font-size: 12px; }
+.sec-refresh:disabled { opacity: .6; cursor: wait; }
+.sec-cases { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0; }
+.sec-case-btn, .sec-filters button { cursor: pointer; font: inherit; font-size: 12px; color: #b9c9db; padding: 10px 13px; border: 1px solid #32445a; border-radius: 9px; background: #172536; }
+.sec-case-btn.sec-active, .sec-filters button[aria-pressed='true'] { border-color: #4bbdc0; color: #b9faf0; background: #173e45; }
+.sec-metrics { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 10px; margin: 14px 0; }
+.sec-metrics > div { border: 1px solid #283c50; background: #101e2c; padding: 14px; border-radius: 10px; display: flex; flex-direction: column; gap: 9px; }
+.sec-metrics span { font-size: 10px; letter-spacing: .06em; color: #99adbf; }
+.sec-metrics strong { color: #eff5fa; font-size: 20px; font-weight: 650; font-variant-numeric: tabular-nums; }
+.sec-danger { color: #ffaba0 !important; }
+.sec-positive { color: #65d9c8 !important; }
+.sec-summary { display: flex; align-items: flex-start; gap: 10px; margin: 12px 0; padding: 13px; border-radius: 10px; border: 1px solid #31594d; color: #bcebdc; background: #19352f; font-size: 12px; line-height: 1.6; }
+.sec-summary-warn { color: #ffdab3; background: #392c22; border-color: #735639; }
+.sec-summary svg { flex-shrink: 0; margin-top: 2px; }
+.sec-list-heading { display: flex; gap: 15px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 24px 0 10px; }
+.sec-mini-title { display: flex; gap: 9px; align-items: center; color: #ecf5f6; font-weight: 600; font-size: 14px; }
+.sec-filters { display: flex; gap: 6px; flex-wrap: wrap; }
+.sec-filters button { padding: 8px 10px; }
+.sec-table-scroll { max-width: 100%; overflow-x: auto; border: 1px solid #2c3c50; border-radius: 10px; }
+.sec-table { width: 100%; border-collapse: collapse; min-width: 760px; font-size: 12px; color: #dce7ee; }
+.sec-table th { text-align: left; color: #9fb2c5; font-weight: 600; letter-spacing: .05em; background: #101d2b; font-size: 10px; padding: 13px; white-space: nowrap; }
+.sec-table td { padding: 12px 13px; border-top: 1px solid #28394b; font-variant-numeric: tabular-nums; vertical-align: top; }
+.sec-table .sec-pair { font-weight: 650; white-space: nowrap; }
+.sec-pair small, .sec-boundary { display: block; margin-top: 4px; color: #9faebd; font-size: 10px; font-weight: 400; }
+.sec-impact { display: inline-block; font-size: 11px; border-radius: 6px; padding: 4px 7px; white-space: nowrap; color: #bacad7; background: #27384a; }
+.sec-impact-new-flag,.sec-impact-flagged,.sec-impact-closer { background: #47302c; color: #ffd0bf; }
+.sec-impact-farther { background: #204037; color: #a7f0ce; }
+.sec-message, .sec-error { border: 1px solid #34495c; border-radius: 9px; padding: 14px; color: #d4e2ec; font-size: 13px; background: #142334; margin: 12px 0; }
+.sec-error { display: flex; align-items: flex-start; gap: 8px; color: #ffd1c7; border-color: #76403b; background: #35252a; }
+.sec-explain { margin-top: 14px; line-height: 1.6; color: #9caebc; font-size: 11px; }
+@media (max-width: 750px) { .sec-metrics { grid-template-columns: repeat(2, minmax(0,1fr)); } .sec-screen-heading { flex-wrap: wrap; } }
+
+/* Step 38: never style an incomplete time-window result as a green clearance. */
+.sec-coverage { display: flex; flex-wrap: wrap; gap: 8px; margin: 13px 0 6px; }
+.sec-coverage span { border: 1px solid #30495a; border-radius: 8px; padding: 7px 10px; background: #122738; color: #b6cfdd; font-size: 11px; }
+.sec-coverage strong { color: #e9f3f6; font-size: 12px; margin-right: 4px; }
+.sec-coverage .sec-coverage-caution { border-color: #8c673c; color: #f3d2aa; background: #322b25; }
+.sec-summary strong { display: block; font-weight: 650; }
+.sec-summary small { display: block; margin-top: 3px; font-size: 11px; }
+.sec-summary-limited, .sec-summary-burn, .sec-summary-unknown { color: #f8dcba; background: #322b25; border-color: #8c673c; }
+.sec-summary-flagged { color: #ffd4c9; background: #392627; border-color: #945a4e; }
+.sec-summary-interior { color: #c4e8e2; background: #1a302d; border-color: #325b52; }
+.sec-coverage-label { display: inline-block; font-size: 11px; font-weight: 600; }
+.sec-coverage-window-edge, .sec-coverage-burn-instant, .sec-coverage-unknown { color: #edbe87; }
+.sec-coverage-interior { color: #aec4d2; }
+.sec-table { min-width: 880px; }
+
+/* Step 40: keep original and adaptive secondary windows independently selectable. */
+.sec-window-modes { display:flex; flex-wrap:wrap; gap:8px; margin:14px 0 4px; }
+.sec-window-modes button { font:inherit; font-size:12px; color:#c4d6e0; background:#172536; border:1px solid #344b5b; padding:10px 12px; border-radius:9px; cursor:pointer; }
+.sec-window-modes button[aria-pressed='true'] { color:#b8f8eb; background:#163c40; border-color:#4bbdc0; }
+.sec-window-hint { color:#9eafc0; font-size:11px; line-height:1.5; }
+.sec-adaptive-panel { margin:12px 0 16px; padding:14px; border:1px solid #3a5365; border-radius:11px; background:#122534; }
+.sec-adaptive-heading { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+.sec-adaptive-heading strong { font-size:14px; color:#dceff2; }
+.sec-adaptive-heading span { font-size:11px; color:#9db7c8; }
+.sec-adaptive-metrics { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:9px; }
+.sec-adaptive-metrics > div { display:flex; flex-direction:column; gap:7px; border:1px solid #294457; background:#10212f; border-radius:9px; padding:11px; }
+.sec-adaptive-metrics small { font-size:10px; color:#a6b7c7; line-height:1.4; letter-spacing:.03em; }
+.sec-adaptive-metrics strong { color:#e6f5f6; font-size:19px; font-variant-numeric:tabular-nums; }
+.sec-caution { color:#f4d19d !important; }
+.sec-adaptive-explain { font-size:12px; line-height:1.6; color:#b6cad5; margin:12px 1px 0; }
+.sec-table-adaptive { min-width:1100px; }
+@media (max-width: 800px) { .sec-adaptive-metrics { grid-template-columns:repeat(2,minmax(0,1fr)); } }

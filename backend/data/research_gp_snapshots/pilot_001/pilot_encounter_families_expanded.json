@@ -1,0 +1,1179 @@
+{
+  "schema_version": "expanded_pilot_families_v1",
+  "analysis_epoch_utc": "2026-11-29T22:14:57.688910+00:00",
+  "catalog_sha256": "15c4922f84a51669c5bab84f45d3156b92dd20db8eea8946a241e953a1a900c6",
+  "shortlist_sha256": "8b50d406017fce20ec80bd2fe1f304579373456e91abd80e468a46bc841b7ebc",
+  "sample_step_seconds": 10,
+  "families": [
+    {
+      "scenario_id": "expanded-001",
+      "primary_encounter": {
+        "object_a": 61552,
+        "object_a_name": "QIANFAN-19",
+        "object_b": 33741,
+        "object_b_name": "FENGYUN 1C DEB",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 1441.8932113228127,
+        "tca_utc": "2026-11-29T22:38:59.582121+00:00",
+        "miss_distance_km": 1.0639880131986725
+      },
+      "window_start_seconds": 540,
+      "window_end_seconds": 2050,
+      "secondary_objects": [
+        {
+          "norad_id": 31371,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 7.206149512075613,
+          "estimated_tca_seconds": 1312.699004541742
+        },
+        {
+          "norad_id": 29976,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 8.592694366682984,
+          "estimated_tca_seconds": 1221.67920504723
+        },
+        {
+          "norad_id": 38512,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 64.79232255247103,
+          "estimated_tca_seconds": 843.8079579779742
+        },
+        {
+          "norad_id": 47102,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 76.40641541288899,
+          "estimated_tca_seconds": 1255.1848300930496
+        },
+        {
+          "norad_id": 29950,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 79.22704033650136,
+          "estimated_tca_seconds": 1306.398584758474
+        },
+        {
+          "norad_id": 29932,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 81.9710868902026,
+          "estimated_tca_seconds": 1230.7780067895733
+        },
+        {
+          "norad_id": 34413,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 82.2941224519357,
+          "estimated_tca_seconds": 729.3827892341216
+        },
+        {
+          "norad_id": 31498,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 88.82666418421178,
+          "estimated_tca_seconds": 1205.5834348096407
+        }
+      ],
+      "secondary_within_10km": 2,
+      "secondary_within_30km": 2,
+      "secondary_within_50km": 2,
+      "nearest_excluded_km": 89.25283757807335,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-002",
+      "primary_encounter": {
+        "object_a": 64177,
+        "object_a_name": "STARLINK-34164",
+        "object_b": 31281,
+        "object_b_name": "FENGYUN 1C DEB",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 1295.0743640591984,
+        "tca_utc": "2026-11-29T22:36:32.763274+00:00",
+        "miss_distance_km": 1.5751253711893656
+      },
+      "window_start_seconds": 390,
+      "window_end_seconds": 1900,
+      "secondary_objects": [
+        {
+          "norad_id": 65593,
+          "object_name": "STARLINK-35269",
+          "population": "active",
+          "estimated_baseline_miss_km": 4.238586653528308,
+          "estimated_tca_seconds": 1658.0111800044106
+        },
+        {
+          "norad_id": 68162,
+          "object_name": "STARLINK-37013",
+          "population": "active",
+          "estimated_baseline_miss_km": 12.105656286821475,
+          "estimated_tca_seconds": 1234.8460954634036
+        },
+        {
+          "norad_id": 100317,
+          "object_name": "STARLINK-38143",
+          "population": "active",
+          "estimated_baseline_miss_km": 18.705225080976252,
+          "estimated_tca_seconds": 1676.8327047905523
+        },
+        {
+          "norad_id": 57809,
+          "object_name": "STARLINK-30374",
+          "population": "active",
+          "estimated_baseline_miss_km": 21.326803154523702,
+          "estimated_tca_seconds": 830.6747226722189
+        },
+        {
+          "norad_id": 56482,
+          "object_name": "STARLINK-6220",
+          "population": "active",
+          "estimated_baseline_miss_km": 22.556739332313406,
+          "estimated_tca_seconds": 1032.2847236409548
+        },
+        {
+          "norad_id": 62102,
+          "object_name": "STARLINK-33562",
+          "population": "active",
+          "estimated_baseline_miss_km": 22.642329500047882,
+          "estimated_tca_seconds": 579.9059574486776
+        },
+        {
+          "norad_id": 62182,
+          "object_name": "STARLINK-32565",
+          "population": "active",
+          "estimated_baseline_miss_km": 22.749681293000428,
+          "estimated_tca_seconds": 1420.8124931999253
+        },
+        {
+          "norad_id": 55463,
+          "object_name": "STARLINK-5677",
+          "population": "active",
+          "estimated_baseline_miss_km": 29.810448977871257,
+          "estimated_tca_seconds": 701.1371083489236
+        }
+      ],
+      "secondary_within_10km": 1,
+      "secondary_within_30km": 8,
+      "secondary_within_50km": 15,
+      "nearest_excluded_km": 33.82628244067727,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-003",
+      "primary_encounter": {
+        "object_a": 65815,
+        "object_a_name": "FENGYUN 3H",
+        "object_b": 30167,
+        "object_b_name": "FENGYUN 1C DEB",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 2518.873046594657,
+        "tca_utc": "2026-11-29T22:56:56.561957+00:00",
+        "miss_distance_km": 2.3603043206774426
+      },
+      "window_start_seconds": 1610,
+      "window_end_seconds": 3120,
+      "secondary_objects": [
+        {
+          "norad_id": 30205,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 40.85253410941895,
+          "estimated_tca_seconds": 2847.8268520754273
+        },
+        {
+          "norad_id": 59280,
+          "object_name": "YUNHAI-2 02A",
+          "population": "active",
+          "estimated_baseline_miss_km": 73.49501164583626,
+          "estimated_tca_seconds": 2448.365812943801
+        },
+        {
+          "norad_id": 29986,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 95.45659574744809,
+          "estimated_tca_seconds": 2939.3153180094105
+        },
+        {
+          "norad_id": 34908,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 129.3586300284549,
+          "estimated_tca_seconds": 2623.5757485199842
+        },
+        {
+          "norad_id": 34678,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 152.22815552765402,
+          "estimated_tca_seconds": 1675.2595509682023
+        },
+        {
+          "norad_id": 30288,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 166.50889092713007,
+          "estimated_tca_seconds": 2332.549699542204
+        },
+        {
+          "norad_id": 35165,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 169.1159622322917,
+          "estimated_tca_seconds": 2816.7635293223584
+        },
+        {
+          "norad_id": 30802,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 186.08994955960313,
+          "estimated_tca_seconds": 2958.9401881530252
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 0,
+      "secondary_within_50km": 1,
+      "nearest_excluded_km": 198.7048485045574,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-004",
+      "primary_encounter": {
+        "object_a": 57832,
+        "object_a_name": "YAOGAN-40 01B",
+        "object_b": 36707,
+        "object_b_name": "FENGYUN 1C DEB",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 1577.4384159668837,
+        "tca_utc": "2026-11-29T22:41:15.127326+00:00",
+        "miss_distance_km": 2.702825187925283
+      },
+      "window_start_seconds": 670,
+      "window_end_seconds": 2180,
+      "secondary_objects": [
+        {
+          "norad_id": 61558,
+          "object_name": "QIANFAN-25",
+          "population": "active",
+          "estimated_baseline_miss_km": 32.45184243041047,
+          "estimated_tca_seconds": 1100.7096825639342
+        },
+        {
+          "norad_id": 57833,
+          "object_name": "YAOGAN-40 01C",
+          "population": "active",
+          "estimated_baseline_miss_km": 45.51514955603482,
+          "estimated_tca_seconds": 1243.0320566703203
+        },
+        {
+          "norad_id": 30358,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 52.96349038781019,
+          "estimated_tca_seconds": 1647.2200733724846
+        },
+        {
+          "norad_id": 46451,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 58.35578519044982,
+          "estimated_tca_seconds": 1101.648817667691
+        },
+        {
+          "norad_id": 22826,
+          "object_name": "ITAMSAT (IO-26)",
+          "population": "active",
+          "estimated_baseline_miss_km": 59.722511958125914,
+          "estimated_tca_seconds": 1398.9672511339957
+        },
+        {
+          "norad_id": 43078,
+          "object_name": "IRIDIUM 153",
+          "population": "active",
+          "estimated_baseline_miss_km": 73.82422433402262,
+          "estimated_tca_seconds": 1250.695681471325
+        },
+        {
+          "norad_id": 31553,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 77.86317143315902,
+          "estimated_tca_seconds": 1399.3257760492165
+        },
+        {
+          "norad_id": 22825,
+          "object_name": "EYESAT A (AO-27)",
+          "population": "active",
+          "estimated_baseline_miss_km": 84.29460928042094,
+          "estimated_tca_seconds": 1411.1785609422354
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 0,
+      "secondary_within_50km": 2,
+      "nearest_excluded_km": 100.59651159757823,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-005",
+      "primary_encounter": {
+        "object_a": 59282,
+        "object_a_name": "YUNHAI-2 02C",
+        "object_b": 30501,
+        "object_b_name": "FENGYUN 1C DEB",
+        "debris_population": "fengyun-1c-debris",
+        "tca_seconds": 1689.9577644965432,
+        "tca_utc": "2026-11-29T22:43:07.646674+00:00",
+        "miss_distance_km": 2.8332010779429426
+      },
+      "window_start_seconds": 780,
+      "window_end_seconds": 2290,
+      "secondary_objects": [
+        {
+          "norad_id": 29790,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 12.280959282269814,
+          "estimated_tca_seconds": 1974.476144752672
+        },
+        {
+          "norad_id": 31721,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 36.50695648724154,
+          "estimated_tca_seconds": 1196.965056265749
+        },
+        {
+          "norad_id": 29950,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 38.43614138434836,
+          "estimated_tca_seconds": 2170.298736790192
+        },
+        {
+          "norad_id": 31195,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 50.63353921028648,
+          "estimated_tca_seconds": 2219.614876679485
+        },
+        {
+          "norad_id": 30930,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 52.5777849983711,
+          "estimated_tca_seconds": 1943.2074495349082
+        },
+        {
+          "norad_id": 31371,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 53.89887396441717,
+          "estimated_tca_seconds": 2174.8565935423426
+        },
+        {
+          "norad_id": 29845,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 60.36152964138222,
+          "estimated_tca_seconds": 1293.8781528730915
+        },
+        {
+          "norad_id": 30710,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 65.33825312833777,
+          "estimated_tca_seconds": 2270.643624394356
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 1,
+      "secondary_within_50km": 3,
+      "nearest_excluded_km": 73.38437531837639,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-006",
+      "primary_encounter": {
+        "object_a": 40019,
+        "object_a_name": "APRIZESAT 10",
+        "object_b": 34833,
+        "object_b_name": "IRIDIUM 33 DEB",
+        "debris_population": "iridium-33-debris",
+        "tca_seconds": 1930.041728363401,
+        "tca_utc": "2026-11-29T22:47:07.730638+00:00",
+        "miss_distance_km": 2.4120893631130405
+      },
+      "window_start_seconds": 1030,
+      "window_end_seconds": 2540,
+      "secondary_objects": [
+        {
+          "norad_id": 52898,
+          "object_name": "RANDEV",
+          "population": "active",
+          "estimated_baseline_miss_km": 34.36878426691442,
+          "estimated_tca_seconds": 2097.740413244613
+        },
+        {
+          "norad_id": 54029,
+          "object_name": "ASO-S",
+          "population": "active",
+          "estimated_baseline_miss_km": 39.77186088132316,
+          "estimated_tca_seconds": 2362.28160578414
+        },
+        {
+          "norad_id": 31001,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 61.20384086885281,
+          "estimated_tca_seconds": 1710.8591764557445
+        },
+        {
+          "norad_id": 30560,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 61.23936004176312,
+          "estimated_tca_seconds": 2437.9055152721476
+        },
+        {
+          "norad_id": 38067,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 61.83852879718467,
+          "estimated_tca_seconds": 1872.6059033443012
+        },
+        {
+          "norad_id": 54640,
+          "object_name": "GAOFEN-5 01A",
+          "population": "active",
+          "estimated_baseline_miss_km": 85.54784066138238,
+          "estimated_tca_seconds": 1036.8807634767538
+        },
+        {
+          "norad_id": 32376,
+          "object_name": "COSMO-SKYMED 2",
+          "population": "active",
+          "estimated_baseline_miss_km": 88.33643316707185,
+          "estimated_tca_seconds": 2063.800999536927
+        },
+        {
+          "norad_id": 31661,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 89.09863221999021,
+          "estimated_tca_seconds": 2196.0038569293633
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 0,
+      "secondary_within_50km": 2,
+      "nearest_excluded_km": 91.44421490109804,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-007",
+      "primary_encounter": {
+        "object_a": 39084,
+        "object_a_name": "LANDSAT 8",
+        "object_b": 33777,
+        "object_b_name": "IRIDIUM 33 DEB",
+        "debris_population": "iridium-33-debris",
+        "tca_seconds": 2014.3293512670768,
+        "tca_utc": "2026-11-29T22:48:32.018261+00:00",
+        "miss_distance_km": 4.560265957366326
+      },
+      "window_start_seconds": 1110,
+      "window_end_seconds": 2620,
+      "secondary_objects": [
+        {
+          "norad_id": 34015,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 12.032848440789177,
+          "estimated_tca_seconds": 2257.4779301573535
+        },
+        {
+          "norad_id": 35440,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 13.3851953547979,
+          "estimated_tca_seconds": 1462.272182676455
+        },
+        {
+          "norad_id": 30838,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 38.6085855567703,
+          "estimated_tca_seconds": 2071.3245212216275
+        },
+        {
+          "norad_id": 40261,
+          "object_name": "SJ-11-07",
+          "population": "active",
+          "estimated_baseline_miss_km": 38.937354620525596,
+          "estimated_tca_seconds": 1756.4876757014258
+        },
+        {
+          "norad_id": 33830,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 44.64466705985835,
+          "estimated_tca_seconds": 1554.4258431782757
+        },
+        {
+          "norad_id": 30846,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 47.037352096809336,
+          "estimated_tca_seconds": 1415.2076189332813
+        },
+        {
+          "norad_id": 36539,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 54.69310164495619,
+          "estimated_tca_seconds": 2178.822479878565
+        },
+        {
+          "norad_id": 40044,
+          "object_name": "LEMUR-1",
+          "population": "active",
+          "estimated_baseline_miss_km": 60.78973857458671,
+          "estimated_tca_seconds": 1714.1538736276286
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 2,
+      "secondary_within_50km": 6,
+      "nearest_excluded_km": 67.26434478693604,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-008",
+      "primary_encounter": {
+        "object_a": 42810,
+        "object_a_name": "IRIDIUM 124",
+        "object_b": 34159,
+        "object_b_name": "IRIDIUM 33 DEB",
+        "debris_population": "iridium-33-debris",
+        "tca_seconds": 1462.2829368282064,
+        "tca_utc": "2026-11-29T22:39:19.971847+00:00",
+        "miss_distance_km": 5.3977160577271786
+      },
+      "window_start_seconds": 560,
+      "window_end_seconds": 2070,
+      "secondary_objects": [
+        {
+          "norad_id": 31195,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 17.10544892365923,
+          "estimated_tca_seconds": 1278.1651076740998
+        },
+        {
+          "norad_id": 66410,
+          "object_name": "CHUTIAN-2 B",
+          "population": "active",
+          "estimated_baseline_miss_km": 30.353605237906777,
+          "estimated_tca_seconds": 670.4196062452997
+        },
+        {
+          "norad_id": 34058,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 38.9359323226055,
+          "estimated_tca_seconds": 1729.6159548781286
+        },
+        {
+          "norad_id": 30107,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 41.49958291403589,
+          "estimated_tca_seconds": 937.2162496744949
+        },
+        {
+          "norad_id": 33618,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 46.25344848918162,
+          "estimated_tca_seconds": 1606.0718628789516
+        },
+        {
+          "norad_id": 30510,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 64.00511613204468,
+          "estimated_tca_seconds": 1277.1934405231852
+        },
+        {
+          "norad_id": 30944,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 73.0531505884463,
+          "estimated_tca_seconds": 1884.6040614607987
+        },
+        {
+          "norad_id": 31080,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 80.13022229499379,
+          "estimated_tca_seconds": 1590.9329908171924
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 1,
+      "secondary_within_50km": 5,
+      "nearest_excluded_km": 85.3783677347615,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-009",
+      "primary_encounter": {
+        "object_a": 65786,
+        "object_a_name": "KUIPER-00173",
+        "object_b": 34870,
+        "object_b_name": "IRIDIUM 33 DEB",
+        "debris_population": "iridium-33-debris",
+        "tca_seconds": 2781.4245183232297,
+        "tca_utc": "2026-11-29T23:01:19.113428+00:00",
+        "miss_distance_km": 6.290848284843607
+      },
+      "window_start_seconds": 1880,
+      "window_end_seconds": 3390,
+      "secondary_objects": [
+        {
+          "norad_id": 63182,
+          "object_name": "SPHEREX (MIDEX 9)",
+          "population": "active",
+          "estimated_baseline_miss_km": 44.44949663904682,
+          "estimated_tca_seconds": 2995.8467287815806
+        },
+        {
+          "norad_id": 35686,
+          "object_name": "APRIZESAT 3",
+          "population": "active",
+          "estimated_baseline_miss_km": 91.96624346483063,
+          "estimated_tca_seconds": 2575.4235264177046
+        },
+        {
+          "norad_id": 53912,
+          "object_name": "STARLINK-5059",
+          "population": "active",
+          "estimated_baseline_miss_km": 93.20769245573877,
+          "estimated_tca_seconds": 2990.4637620312146
+        },
+        {
+          "norad_id": 35594,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 96.96230145570867,
+          "estimated_tca_seconds": 1893.7735025682953
+        },
+        {
+          "norad_id": 61738,
+          "object_name": "SITRO-AIS 15",
+          "population": "active",
+          "estimated_baseline_miss_km": 104.76894526896966,
+          "estimated_tca_seconds": 3122.9098744472426
+        },
+        {
+          "norad_id": 31098,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 106.54906545567307,
+          "estimated_tca_seconds": 2034.1054453271142
+        },
+        {
+          "norad_id": 5398,
+          "object_name": "RIGIDSPHERE 2 (LCS 4)",
+          "population": "active",
+          "estimated_baseline_miss_km": 119.8749291956356,
+          "estimated_tca_seconds": 1892.6323404125733
+        },
+        {
+          "norad_id": 45726,
+          "object_name": "ANDESITE",
+          "population": "active",
+          "estimated_baseline_miss_km": 122.2573726656577,
+          "estimated_tca_seconds": 3178.668672634685
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 0,
+      "secondary_within_50km": 1,
+      "nearest_excluded_km": 139.22948058283583,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-010",
+      "primary_encounter": {
+        "object_a": 100960,
+        "object_a_name": "2026-229F",
+        "object_b": 34091,
+        "object_b_name": "IRIDIUM 33 DEB",
+        "debris_population": "iridium-33-debris",
+        "tca_seconds": 2721.9337229070625,
+        "tca_utc": "2026-11-29T23:00:19.622633+00:00",
+        "miss_distance_km": 6.926486778385645
+      },
+      "window_start_seconds": 1820,
+      "window_end_seconds": 3330,
+      "secondary_objects": [
+        {
+          "norad_id": 68475,
+          "object_name": "UNICORN-2S",
+          "population": "active",
+          "estimated_baseline_miss_km": 14.209855937815062,
+          "estimated_tca_seconds": 2778.647552199455
+        },
+        {
+          "norad_id": 37792,
+          "object_name": "APRIZESAT 5",
+          "population": "active",
+          "estimated_baseline_miss_km": 50.212227430794044,
+          "estimated_tca_seconds": 3029.7856922938277
+        },
+        {
+          "norad_id": 47936,
+          "object_name": "GRUS-1D",
+          "population": "active",
+          "estimated_baseline_miss_km": 55.12946649032561,
+          "estimated_tca_seconds": 2106.9118343118585
+        },
+        {
+          "norad_id": 58016,
+          "object_name": "THEOS-2 (T2V)",
+          "population": "active",
+          "estimated_baseline_miss_km": 60.12743972084547,
+          "estimated_tca_seconds": 2492.3458714615626
+        },
+        {
+          "norad_id": 45602,
+          "object_name": "XINGYUN-2 01",
+          "population": "active",
+          "estimated_baseline_miss_km": 70.35163302499147,
+          "estimated_tca_seconds": 2622.1808500797583
+        },
+        {
+          "norad_id": 67746,
+          "object_name": "2026-027A",
+          "population": "active",
+          "estimated_baseline_miss_km": 76.5661354793514,
+          "estimated_tca_seconds": 2423.668077425753
+        },
+        {
+          "norad_id": 69918,
+          "object_name": "GRUS-3B",
+          "population": "active",
+          "estimated_baseline_miss_km": 83.99641644025485,
+          "estimated_tca_seconds": 1820.0
+        },
+        {
+          "norad_id": 63278,
+          "object_name": "STARLINK-33660",
+          "population": "active",
+          "estimated_baseline_miss_km": 89.87509254671204,
+          "estimated_tca_seconds": 3224.69036521344
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 1,
+      "secondary_within_50km": 1,
+      "nearest_excluded_km": 91.9903215825946,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-011",
+      "primary_encounter": {
+        "object_a": 69893,
+        "object_a_name": "ICEYE-X80",
+        "object_b": 33825,
+        "object_b_name": "COSMOS 2251 DEB",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 2418.8244495230497,
+        "tca_utc": "2026-11-29T22:55:16.513360+00:00",
+        "miss_distance_km": 2.815024029077479
+      },
+      "window_start_seconds": 1510,
+      "window_end_seconds": 3020,
+      "secondary_objects": [
+        {
+          "norad_id": 62696,
+          "object_name": "LEMUR-2-STAR-FOX",
+          "population": "active",
+          "estimated_baseline_miss_km": 45.923786027570344,
+          "estimated_tca_seconds": 1584.6977961886653
+        },
+        {
+          "norad_id": 66786,
+          "object_name": "LEMUR-2-HOTSPUR-TOM",
+          "population": "active",
+          "estimated_baseline_miss_km": 47.37156971788358,
+          "estimated_tca_seconds": 2394.0545036630015
+        },
+        {
+          "norad_id": 60553,
+          "object_name": "BRO-15",
+          "population": "active",
+          "estimated_baseline_miss_km": 63.345055019650225,
+          "estimated_tca_seconds": 2034.1650202386727
+        },
+        {
+          "norad_id": 44881,
+          "object_name": "TIANYAN 01",
+          "population": "active",
+          "estimated_baseline_miss_km": 76.58195609961018,
+          "estimated_tca_seconds": 2224.7041611606605
+        },
+        {
+          "norad_id": 58562,
+          "object_name": "ALISIO-1",
+          "population": "active",
+          "estimated_baseline_miss_km": 82.42314693133,
+          "estimated_tca_seconds": 2047.4516928875103
+        },
+        {
+          "norad_id": 101096,
+          "object_name": "SIDLOC PQ-06",
+          "population": "active",
+          "estimated_baseline_miss_km": 88.72381994801685,
+          "estimated_tca_seconds": 2252.028187985011
+        },
+        {
+          "norad_id": 100934,
+          "object_name": "MIKROGLOB-2",
+          "population": "active",
+          "estimated_baseline_miss_km": 90.20809452293915,
+          "estimated_tca_seconds": 2232.464622791653
+        },
+        {
+          "norad_id": 52785,
+          "object_name": "GEESAT-1 01",
+          "population": "active",
+          "estimated_baseline_miss_km": 91.13319435075286,
+          "estimated_tca_seconds": 2497.528560109258
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 0,
+      "secondary_within_50km": 2,
+      "nearest_excluded_km": 92.4399622332391,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-012",
+      "primary_encounter": {
+        "object_a": 63970,
+        "object_a_name": "STARLINK-34084",
+        "object_b": 34128,
+        "object_b_name": "COSMOS 2251 DEB",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 1351.2338908001154,
+        "tca_utc": "2026-11-29T22:37:28.922801+00:00",
+        "miss_distance_km": 3.9209559754531393
+      },
+      "window_start_seconds": 450,
+      "window_end_seconds": 1960,
+      "secondary_objects": [
+        {
+          "norad_id": 66132,
+          "object_name": "STARLINK-34412",
+          "population": "active",
+          "estimated_baseline_miss_km": 21.261695058672633,
+          "estimated_tca_seconds": 947.343962705733
+        },
+        {
+          "norad_id": 50167,
+          "object_name": "STARLINK-3271",
+          "population": "active",
+          "estimated_baseline_miss_km": 23.635572934067383,
+          "estimated_tca_seconds": 1940.179130179317
+        },
+        {
+          "norad_id": 66890,
+          "object_name": "STARLINK-35885",
+          "population": "active",
+          "estimated_baseline_miss_km": 24.878970336059417,
+          "estimated_tca_seconds": 785.8831746883397
+        },
+        {
+          "norad_id": 68051,
+          "object_name": "STARLINK-35911",
+          "population": "active",
+          "estimated_baseline_miss_km": 29.54906806339697,
+          "estimated_tca_seconds": 1053.1624549242622
+        },
+        {
+          "norad_id": 54051,
+          "object_name": "STARLINK-5195",
+          "population": "active",
+          "estimated_baseline_miss_km": 31.947111918208186,
+          "estimated_tca_seconds": 728.4262391643363
+        },
+        {
+          "norad_id": 68634,
+          "object_name": "AGGIESAT6 (AGS6)",
+          "population": "active",
+          "estimated_baseline_miss_km": 34.099886279689215,
+          "estimated_tca_seconds": 1069.8872161521037
+        },
+        {
+          "norad_id": 68419,
+          "object_name": "FEMTO-1",
+          "population": "active",
+          "estimated_baseline_miss_km": 35.508071477693626,
+          "estimated_tca_seconds": 1429.5746440022688
+        },
+        {
+          "norad_id": 53560,
+          "object_name": "STARLINK-4564",
+          "population": "active",
+          "estimated_baseline_miss_km": 36.52420298273014,
+          "estimated_tca_seconds": 1399.2281504018624
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 4,
+      "secondary_within_50km": 13,
+      "nearest_excluded_km": 42.42703000485317,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-013",
+      "primary_encounter": {
+        "object_a": 62930,
+        "object_a_name": "KINEIS-2D",
+        "object_b": 35982,
+        "object_b_name": "COSMOS 2251 DEB",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 1736.4517708685828,
+        "tca_utc": "2026-11-29T22:43:54.140681+00:00",
+        "miss_distance_km": 4.315938138116138
+      },
+      "window_start_seconds": 830,
+      "window_end_seconds": 2340,
+      "secondary_objects": [
+        {
+          "norad_id": 67770,
+          "object_name": "KUIPER-00198",
+          "population": "active",
+          "estimated_baseline_miss_km": 29.594985954868275,
+          "estimated_tca_seconds": 1220.2072652958825
+        },
+        {
+          "norad_id": 64832,
+          "object_name": "KUIPER-00086",
+          "population": "active",
+          "estimated_baseline_miss_km": 32.7999646127814,
+          "estimated_tca_seconds": 2117.32087214576
+        },
+        {
+          "norad_id": 34079,
+          "object_name": "IRIDIUM 33 DEB",
+          "population": "iridium-33-debris",
+          "estimated_baseline_miss_km": 55.51203960563933,
+          "estimated_tca_seconds": 1366.8299564390688
+        },
+        {
+          "norad_id": 68574,
+          "object_name": "KUIPER-00189",
+          "population": "active",
+          "estimated_baseline_miss_km": 59.74217884132619,
+          "estimated_tca_seconds": 1655.975047001259
+        },
+        {
+          "norad_id": 55676,
+          "object_name": "STARLINK-5300",
+          "population": "active",
+          "estimated_baseline_miss_km": 71.45652586192686,
+          "estimated_tca_seconds": 1567.9179553019903
+        },
+        {
+          "norad_id": 68999,
+          "object_name": "FOREST-18 (MANGOSHRIKHAND)",
+          "population": "active",
+          "estimated_baseline_miss_km": 73.66662633331497,
+          "estimated_tca_seconds": 1087.1185497664812
+        },
+        {
+          "norad_id": 63259,
+          "object_name": "LEMUR-2-DELOITTE-1",
+          "population": "active",
+          "estimated_baseline_miss_km": 78.12222303684372,
+          "estimated_tca_seconds": 1190.0032059147425
+        },
+        {
+          "norad_id": 100642,
+          "object_name": "CESARIO",
+          "population": "active",
+          "estimated_baseline_miss_km": 83.02608144938065,
+          "estimated_tca_seconds": 1056.9997404698543
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 1,
+      "secondary_within_50km": 2,
+      "nearest_excluded_km": 83.97689566407709,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-014",
+      "primary_encounter": {
+        "object_a": 52156,
+        "object_a_name": "TIANPING 2C",
+        "object_b": 38062,
+        "object_b_name": "COSMOS 2251 DEB",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 2909.432896917428,
+        "tca_utc": "2026-11-29T23:03:27.121807+00:00",
+        "miss_distance_km": 4.7278094895911975
+      },
+      "window_start_seconds": 2000,
+      "window_end_seconds": 3510,
+      "secondary_objects": [
+        {
+          "norad_id": 68366,
+          "object_name": "RASSVET-3 7",
+          "population": "active",
+          "estimated_baseline_miss_km": 20.587771961842726,
+          "estimated_tca_seconds": 2307.1084133785216
+        },
+        {
+          "norad_id": 68372,
+          "object_name": "RASSVET-3 13",
+          "population": "active",
+          "estimated_baseline_miss_km": 23.958701315688398,
+          "estimated_tca_seconds": 2763.869056125962
+        },
+        {
+          "norad_id": 68369,
+          "object_name": "RASSVET-3 10",
+          "population": "active",
+          "estimated_baseline_miss_km": 31.63779406787504,
+          "estimated_tca_seconds": 3158.356241614589
+        },
+        {
+          "norad_id": 68362,
+          "object_name": "RASSVET-3 3",
+          "population": "active",
+          "estimated_baseline_miss_km": 33.49511040527865,
+          "estimated_tca_seconds": 2208.525787580782
+        },
+        {
+          "norad_id": 55986,
+          "object_name": "STARLINK-5905",
+          "population": "active",
+          "estimated_baseline_miss_km": 47.09552907822414,
+          "estimated_tca_seconds": 2014.5917659658974
+        },
+        {
+          "norad_id": 68371,
+          "object_name": "RASSVET-3 12",
+          "population": "active",
+          "estimated_baseline_miss_km": 47.69955451776669,
+          "estimated_tca_seconds": 2583.349637816805
+        },
+        {
+          "norad_id": 62492,
+          "object_name": "STARLINK-32757",
+          "population": "active",
+          "estimated_baseline_miss_km": 47.849364090235326,
+          "estimated_tca_seconds": 2122.773486341411
+        },
+        {
+          "norad_id": 100920,
+          "object_name": "IRIDE-MS1-EAGLET 2-19",
+          "population": "active",
+          "estimated_baseline_miss_km": 48.15039605133265,
+          "estimated_tca_seconds": 3136.070187142639
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 2,
+      "secondary_within_50km": 9,
+      "nearest_excluded_km": 49.7990889251967,
+      "propagation_failures": 0
+    },
+    {
+      "scenario_id": "expanded-015",
+      "primary_encounter": {
+        "object_a": 59072,
+        "object_a_name": "MARAFON-D GVM",
+        "object_b": 33766,
+        "object_b_name": "COSMOS 2251 DEB",
+        "debris_population": "cosmos-2251-debris",
+        "tca_seconds": 1423.1550109754967,
+        "tca_utc": "2026-11-29T22:38:40.843921+00:00",
+        "miss_distance_km": 5.3587280011175995
+      },
+      "window_start_seconds": 520,
+      "window_end_seconds": 2030,
+      "secondary_objects": [
+        {
+          "norad_id": 34588,
+          "object_name": "COSMOS 2251 DEB",
+          "population": "cosmos-2251-debris",
+          "estimated_baseline_miss_km": 18.864670745644982,
+          "estimated_tca_seconds": 2027.6299181097297
+        },
+        {
+          "norad_id": 29773,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 58.21107827405628,
+          "estimated_tca_seconds": 1922.5452222591257
+        },
+        {
+          "norad_id": 61568,
+          "object_name": "QIANFAN-35",
+          "population": "active",
+          "estimated_baseline_miss_km": 66.9599760988046,
+          "estimated_tca_seconds": 1798.8419055618772
+        },
+        {
+          "norad_id": 29943,
+          "object_name": "FENGYUN 1C DEB",
+          "population": "fengyun-1c-debris",
+          "estimated_baseline_miss_km": 97.32492720063372,
+          "estimated_tca_seconds": 1593.5939933581283
+        },
+        {
+          "norad_id": 62934,
+          "object_name": "KINEIS-2B",
+          "population": "active",
+          "estimated_baseline_miss_km": 102.46154078863096,
+          "estimated_tca_seconds": 1606.1538080918574
+        },
+        {
+          "norad_id": 64510,
+          "object_name": "KUIPER-00050",
+          "population": "active",
+          "estimated_baseline_miss_km": 111.77441425087859,
+          "estimated_tca_seconds": 837.6208004773234
+        },
+        {
+          "norad_id": 41847,
+          "object_name": "CAS-2T & KS-1Q",
+          "population": "active",
+          "estimated_baseline_miss_km": 117.12072313251811,
+          "estimated_tca_seconds": 1553.0708904080352
+        },
+        {
+          "norad_id": 46479,
+          "object_name": "HJ-2B",
+          "population": "active",
+          "estimated_baseline_miss_km": 122.60604241995117,
+          "estimated_tca_seconds": 1532.9418013975292
+        }
+      ],
+      "secondary_within_10km": 0,
+      "secondary_within_30km": 1,
+      "secondary_within_50km": 1,
+      "nearest_excluded_km": 129.14496235951918,
+      "propagation_failures": 0
+    }
+  ]
+}
